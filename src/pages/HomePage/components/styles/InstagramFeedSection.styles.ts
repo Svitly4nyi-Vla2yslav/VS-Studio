@@ -19,7 +19,7 @@ export const InstagramFeedSectionScope = styled.div`
   .stories-block { margin-bottom: 28px; }
   .stories-label { display: block; margin-bottom: 12px; color: rgba(255,255,255,.72); font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
   .stories-row { display: flex; gap: 18px; overflow-x: auto; padding: 2px 2px 14px; scrollbar-width: thin; }
-  .story-link { position: relative; flex: 0 0 190px; overflow: hidden; border: 1px solid rgba(255,255,255,.16); border-radius: 20px; padding: 3px; cursor: pointer; color: #fff; background: linear-gradient(145deg,#feda75,#d62976 55%,#4f5bd5); box-shadow: 0 18px 42px rgba(0,0,0,.32); }
+  .story-link { position: relative; isolation: isolate; flex: 0 0 190px; overflow: hidden; border: 1px solid rgba(255,255,255,.16); border-radius: 20px; padding: 3px; cursor: pointer; touch-action: manipulation; pointer-events: auto; color: #fff; background: linear-gradient(145deg,#feda75,#d62976 55%,#4f5bd5); box-shadow: 0 18px 42px rgba(0,0,0,.32); }
   .story-ring { display: block; width: 100%; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 16px; background: #050507; transition: transform 220ms ease,filter 220ms ease; }
   .story-ring img { width: 100%; height: 100%; border: 0; border-radius: inherit; object-fit: contain; background: #050507; }
   .story-preview-meta { position: absolute; right: 3px; bottom: 3px; left: 3px; display: flex; align-items: center; gap: 9px; min-height: 66px; border-radius: 0 0 16px 16px; padding: 20px 12px 10px; text-align: left; background: linear-gradient(180deg,transparent,rgba(0,0,0,.9)); }
@@ -86,6 +86,8 @@ export const InstagramStoryViewer = styled.div`
   padding: 16px;
   background: rgba(0, 0, 0, .94);
   backdrop-filter: blur(18px);
+  isolation: isolate;
+  pointer-events: auto;
 
   .story-viewer-frame {
     position: relative;
@@ -185,6 +187,8 @@ export const InstagramStoryViewer = styled.div`
     background: #000;
   }
 
+  .story-viewer-media video { cursor: pointer; }
+
   .story-media-fallback { position: relative; width: 100%; height: 100%; }
   .story-media-fallback > a {
     position: absolute;
@@ -216,6 +220,44 @@ export const InstagramStoryViewer = styled.div`
 
   .story-nav-prev { left: 12px; }
   .story-nav-next { right: 12px; }
+
+  .story-sound-toggle {
+    position: absolute;
+    top: 82px;
+    right: 14px;
+    z-index: 5;
+    display: grid;
+    width: 44px;
+    height: 44px;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.22);
+    border-radius: 50%;
+    cursor: pointer;
+    color: #fff;
+    background: rgba(0,0,0,.58);
+    backdrop-filter: blur(10px);
+  }
+
+  .story-playback-prompt {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: 6;
+    display: inline-flex;
+    min-height: 52px;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 999px;
+    padding: 12px 18px;
+    transform: translate(-50%,-50%);
+    cursor: pointer;
+    color: #fff;
+    background: rgba(0,0,0,.78);
+    font-weight: 800;
+    white-space: nowrap;
+    backdrop-filter: blur(14px);
+  }
 
   .story-instagram-link {
     position: absolute;
@@ -261,4 +303,5 @@ export const InstagramStoryViewer = styled.div`
     .story-nav-next { right: 8px; }
   }
 `;
+
 

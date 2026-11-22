@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { createPortal } from 'react-dom';
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal, flushSync } from 'react-dom';
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import {
@@ -14,6 +14,8 @@ import {
   FaPlay,
   FaRegComment,
   FaTimes,
+  FaVolumeMute,
+  FaVolumeUp,
 } from 'react-icons/fa';
 import { fadeInUp } from '../../../components/Motion/reveal';
 import {
@@ -58,6 +60,9 @@ const InstagramFeedSection: React.FC = () => {
   const [loading, setLoading] = useState(true);
   const [visibleCount, setVisibleCount] = useState(INITIAL_POST_COUNT);
   const [activeStoryIndex, setActiveStoryIndex] = useState<number | null>(null);
+  const [storyMuted, setStoryMuted] = useState(false);
+  const [storyPlaybackBlocked, setStoryPlaybackBlocked] = useState(false);
+  const storyVideoRef = useRef<HTMLVideoElement | null>(null);
 
   // Один раз отримує feed; AbortController не дає завершеному запиту оновити розмонтований компонент.
   useEffect(() => {
@@ -83,6 +88,35 @@ const InstagramFeedSection: React.FC = () => {
   const username = feed?.profile?.username ?? 'vs.studio.anfrage';
   const activeStory = activeStoryIndex === null ? null : stories[activeStoryIndex];
 
+  const playActiveStory = useCallback(() => {
+    const video = storyVideoRef.current;
+    if (!video) return;
+
+    video.muted = false;
+    video.volume = 1;
+    setStoryMuted(false);
+    void video.play()
+      .then(() => setStoryPlaybackBlocked(false))
+      .catch(() => setStoryPlaybackBlocked(true));
+  }, []);
+
+  const showStory = useCallback((index: number) => {
+    setStoryPlaybackBlocked(false);
+    setStoryMuted(false);
+    flushSync(() => setActiveStoryIndex(index));
+    playActiveStory();
+  }, [playActiveStory]);
+
+  const showPreviousStory = useCallback(() => {
+    if (activeStoryIndex === null || stories.length === 0) return;
+    showStory((activeStoryIndex - 1 + stories.length) % stories.length);
+  }, [activeStoryIndex, showStory, stories.length]);
+
+  const showNextStory = useCallback(() => {
+    if (activeStoryIndex === null || stories.length === 0) return;
+    showStory((activeStoryIndex + 1) % stories.length);
+  }, [activeStoryIndex, showStory, stories.length]);
+
   // Відкритий переглядач блокує прокрутку сторінки та підтримує Escape і стрілки.
   // Cleanup повертає попереднє значення overflow і прибирає глобальний обробник клавіатури.
   useEffect(() => {
@@ -93,12 +127,8 @@ const InstagramFeedSection: React.FC = () => {
 
     const handleKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setActiveStoryIndex(null);
-      if (event.key === 'ArrowLeft') {
-        setActiveStoryIndex(index => index === null ? null : (index - 1 + stories.length) % stories.length);
-      }
-      if (event.key === 'ArrowRight') {
-        setActiveStoryIndex(index => index === null ? null : (index + 1) % stories.length);
-      }
+      if (event.key === 'ArrowLeft') showPreviousStory();
+      if (event.key === 'ArrowRight') showNextStory();
     };
 
     window.addEventListener('keydown', handleKeyDown);
@@ -106,7 +136,27 @@ const InstagramFeedSection: React.FC = () => {
       document.body.style.overflow = previousOverflow;
       window.removeEventListener('keydown', handleKeyDown);
     };
-  }, [activeStoryIndex, stories.length]);
+  }, [activeStoryIndex, showNextStory, showPreviousStory]);
+
+  useEffect(() => {
+    if (!activeStory || activeStory.media_type !== 'VIDEO') return undefined;
+    const animationFrame = window.requestAnimationFrame(playActiveStory);
+    return () => window.cancelAnimationFrame(animationFrame);
+  }, [activeStory, playActiveStory]);
+
+  const toggleStorySound = () => {
+    const video = storyVideoRef.current;
+    if (!video) return;
+    const nextMuted = !video.muted;
+    video.muted = nextMuted;
+    video.volume = 1;
+    setStoryMuted(nextMuted);
+    if (!nextMuted) {
+      void video.play()
+        .then(() => setStoryPlaybackBlocked(false))
+        .catch(() => setStoryPlaybackBlocked(true));
+    }
+  };
 
   const visiblePosts = posts.slice(0, visibleCount);
   const hasMorePosts = visibleCount < posts.length;
@@ -168,7 +218,7 @@ const InstagramFeedSection: React.FC = () => {
                   <button
                     className='story-link'
                     type='button'
-                    onClick={() => setActiveStoryIndex(index)}
+                    onClick={() => showStory(index)}
                     key={story.id}
                     aria-label={`${t('home.instagram.storyLabel')} ${index + 1}`}
                   >
@@ -289,7 +339,21 @@ const InstagramFeedSection: React.FC = () => {
             </header>
             <div className='story-viewer-media'>
               {activeStory.media_type === 'VIDEO' && activeStory.media_url ? (
-                <video key={activeStory.id} src={activeStory.media_url} poster={activeStory.thumbnail_url} autoPlay playsInline controls />
+                <video
+                  ref={storyVideoRef}
+                  key={activeStory.id}
+                  src={activeStory.media_url}
+                  poster={activeStory.thumbnail_url}
+                  autoPlay
+                  playsInline
+                  controls
+                  muted={storyMuted}
+                  preload='auto'
+                  onCanPlay={playActiveStory}
+                  onEnded={stories.length > 1 ? showNextStory : undefined}
+                  onPlay={() => setStoryPlaybackBlocked(false)}
+                  onVolumeChange={event => setStoryMuted(event.currentTarget.muted)}
+                />
               ) : (
                 <div className='story-media-fallback'>
                   <img src={activeStory.media_url ?? activeStory.thumbnail_url} alt={activeStory.caption ?? ''} />
@@ -301,12 +365,22 @@ const InstagramFeedSection: React.FC = () => {
                 </div>
               )}
             </div>
+            {activeStory.media_type === 'VIDEO' && activeStory.media_url && (
+              <button className='story-sound-toggle' type='button' onClick={toggleStorySound} aria-label={storyMuted ? 'Увімкнути звук' : 'Вимкнути звук'}>
+                {storyMuted ? <FaVolumeMute aria-hidden='true' /> : <FaVolumeUp aria-hidden='true' />}
+              </button>
+            )}
+            {storyPlaybackBlocked && (
+              <button className='story-playback-prompt' type='button' onClick={playActiveStory}>
+                <FaVolumeUp aria-hidden='true' /> Запустити історію зі звуком
+              </button>
+            )}
             {stories.length > 1 && (
               <>
-                <button className='story-nav story-nav-prev' type='button' onClick={() => setActiveStoryIndex(index => index === null ? null : (index - 1 + stories.length) % stories.length)} aria-label={t('common.previous', { defaultValue: 'Previous' })}>
+                <button className='story-nav story-nav-prev' type='button' onClick={showPreviousStory} aria-label={t('common.previous', { defaultValue: 'Previous' })}>
                   <FaChevronLeft aria-hidden='true' />
                 </button>
-                <button className='story-nav story-nav-next' type='button' onClick={() => setActiveStoryIndex(index => index === null ? null : (index + 1) % stories.length)} aria-label={t('common.next', { defaultValue: 'Next' })}>
+                <button className='story-nav story-nav-next' type='button' onClick={showNextStory} aria-label={t('common.next', { defaultValue: 'Next' })}>
                   <FaChevronRight aria-hidden='true' />
                 </button>
               </>
@@ -323,4 +397,5 @@ const InstagramFeedSection: React.FC = () => {
 };
 
 export default InstagramFeedSection;
+
 
