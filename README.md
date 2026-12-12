@@ -59,9 +59,12 @@ npm run check
 npm run lint
 npm run seo:generate
 npm run favicon
+npm run validate:analytics-seo
 ```
 
 `npm run check` runs the lint and production-build verification in sequence. `npm run build` runs the TypeScript/Vite application build first and then regenerates the SEO assets. This keeps production output and generated SEO files in sync.
+
+Run `npm run validate:analytics-seo` after `npm run build`, because the validator reads the generated `dist/` output. It verifies the sitemap, robots rules, prerendered `/danke` metadata, 404 redirect, analytics/lead tracking hooks and required translation keys.
 
 ## Verification baseline
 
