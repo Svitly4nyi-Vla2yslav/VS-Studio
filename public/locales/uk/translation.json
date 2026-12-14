@@ -430,8 +430,9 @@
       "empty": "Оберіть хоча б один варіант у кожному пункті. Можна обирати декілька позицій; для «Інше» доплата не додається.",
       "recommended": "Рекомендовано:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Орієнтовна вартість запуску:",
       "supportMonthly": "Хостинг і підтримка / місяць",
@@ -676,7 +677,7 @@
       },
       "coreTitle": "База",
       "plusTitle": "Додатково",
-      "subscriptionTitle": "Support Abo",
+      "subscriptionTitle": "Підписка на сайт (розробка включена)",
       "subscriptionIncludesTitle": "Входить",
       "outcomeLabel": "Результат:",
       "starter": {
@@ -751,17 +752,17 @@
       "no": "-",
       "headers": {
         "feature": "Функція",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Лендінгова сторінка",
+        "landing": "Адаптивний сайт",
         "multi": "Багатосторінковий сайт",
-        "crm": "CRM-інтеграція",
-        "ai": "AI-кваліфікація лідів",
-        "ads": "Ads setup",
-        "dashboard": "Аналітичний dashboard"
+        "crm": "Контактна форма",
+        "ai": "Блог або новини",
+        "ads": "Розширена SEO-структура",
+        "dashboard": "Галерея та послуги"
       }
     },
     "trust": {
