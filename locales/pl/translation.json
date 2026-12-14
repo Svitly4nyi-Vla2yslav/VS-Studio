@@ -344,12 +344,13 @@
       "empty": "Wybierz przynajmniej jedną opcję w każdym bloku. Możliwy jest wybór wielu opcji; przy „Inne” nie doliczamy dodatkowej opłaty.",
       "recommended": "Rekomendowane:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Cena startowa:",
-      "supportMonthly": "Wsparcie / miesiąc",
-      "supportYearly": "Wsparcie / rok (-30%)",
+      "supportMonthly": "Opcjonalna opieka miesięczna po zakupie, bez gwarantowanej godziny pracy",
+      "supportYearly": "Abonament na stronę (wykonanie i hosting)",
       "cta": "Zapytanie kontaktowe i dokładna wycena",
       "bullets": {
         "prototype": "Prototyp i struktura z naciskiem na zapytania",
@@ -379,7 +380,14 @@
         "launch_price": "Cena startowa: {{value}}",
         "support_monthly": "Wsparcie / miesiąc: {{value}}",
         "support_yearly": "Wsparcie / rok (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Abonament na stronę (wykonanie i hosting)",
+      "aboSetup": "Jednorazowa konfiguracja",
+      "aboChanges": "{{minutes}} minut miesięcznie na aktualizacje treści i regularne przeglądy",
+      "aboIncludes": "Abonament obejmuje stworzenie strony, standardowy hosting, dostępną domenę .de i opiekę techniczną",
+      "aboAfterYear": "Po 12 miesiącach można wypowiedzieć umowę co miesiąc. Hosting i opieka kończą się z umową; domenę i treści klienta można przenieść.",
+      "aboPurchase": "Przy zakupie jednorazowym klient płaci za hosting i domenę sam lub wybiera opcjonalną opiekę.",
+      "aboHourPolicy": "Co miesiąc rezerwujemy godzinę na Twoją stronę, elastycznie (np. 3 × 20 minut). Gdy nie ma poprawek, wykonujemy kontrolę techniczną i treści."
     },
     "trust": {
       "title": "Co otrzymasz w 14 dni",
@@ -608,7 +616,7 @@
     "hero": {
       "titleLine1": "Strona i system leadowy",
       "titleLine2": "dla lokalnych firm",
-      "titleLine3": "od 490 EUR",
+      "titleLine3": "EUR 269",
       "subtitle": "Premiumowy setup dla lokalnych firm w Niemczech: przejrzysty lejek, mierzalne leady i sprawne przekazanie do sprzedaży.",
       "cta": "Bezpłatna konsultacja wstępna",
       "metrics": {
@@ -647,102 +655,72 @@
       "subscriptionIncludesTitle": "W cenie",
       "outcomeLabel": "Rezultat:",
       "starter": {
-        "name": "Starter",
-        "desc": "Dla małych lokalnych firm, które chcą szybko i profesjonalnie zaistnieć online.",
-        "price": "od EUR 490",
-        "range": "zwykle EUR 490–590",
+        "name": "START",
+        "desc": "Przejrzyste pakiety stron internetowych dla małych firm.",
+        "price": "EUR 269",
+        "range": "Ceny obejmują podany standardowy zakres; reklamy, boty AI, sklepy i złożone API są wyceniane osobno.",
         "core": [
-          "Landing page",
-          "Formularz lead + sekcja kontaktowa",
-          "GA4 + podstawowa konfiguracja SEO"
+          "Strona jednostronicowa do 5 sekcji",
+          "Formularz kontaktowy, cennik i galeria",
+          "Responsywny projekt i podstawowe SEO"
         ],
         "plus": [
-          "Optymalizacja mobilna",
-          "Podstawowy tracking zgodny z DSGVO"
+          "Teksty i zdjęcia dostarcza klient",
+          "1 tura poprawek"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / miesiąc",
-            "meta": "Abonament wsparcia osobno od stworzenia strony"
-          },
-          "yearly": {
-            "price": "EUR 521 / rok",
-            "meta": "12 miesięcy z rabatem 30%"
-          },
-          "includes": [
-            "Aktualizacje techniczne i kopie zapasowe",
-            "Monitoring formularzy, konwersji i podstawowego trackingu",
-            "Do 1 małego bloku zmian miesięcznie"
-          ]
-        },
-        "outcome": "Profesjonalna obecność online dla pierwszych kwalifikowanych zapytań."
+        "outcome": "Przejrzyste pakiety stron internetowych dla małych firm."
       },
       "business": {
-        "name": "Business",
-        "desc": "Dla lokalnych firm, które potrzebują więcej zapytań, lepszej struktury i jasnej analityki.",
-        "price": "od EUR 590",
-        "range": "zwykle EUR 590–790",
+        "name": "PLUS",
+        "desc": "Przejrzyste pakiety stron internetowych dla małych firm.",
+        "price": "EUR 469",
+        "range": "Ceny obejmują podany standardowy zakres; reklamy, boty AI, sklepy i złożone API są wyceniane osobno.",
         "core": [
-          "Wielostronicowa strona do 5 podstron",
-          "Integracja CRM + lead tracking",
-          "Dashboard analityczny"
+          "Strona do 5 podstron",
+          "Formularz kontaktowy, cennik i galeria",
+          "Responsywny projekt i podstawowe SEO"
         ],
         "plus": [
-          "Struktura SEO według usług",
-          "Optymalizacja konwersji"
+          "Teksty i zdjęcia dostarcza klient",
+          "1 tura poprawek"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / miesiąc",
-            "meta": "Abonament wsparcia osobno od stworzenia strony"
-          },
-          "yearly": {
-            "price": "EUR 722 / rok",
-            "meta": "12 miesięcy z rabatem 30%"
-          },
-          "includes": [
-            "Regularne aktualizacje treści i stron",
-            "Kontrola CRM, lead trackingu i dashboardu",
-            "Do 2 zadań optymalizacyjnych miesięcznie"
-          ]
-        },
-        "outcome": "Planowalny przepływ leadów z jasną analityką."
+        "outcome": "Przejrzyste pakiety stron internetowych dla małych firm."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Dla firm, które chcą połączyć stronę, reklamy i automatyzację.",
-        "price": "od EUR 790",
-        "range": "zwykle EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Przejrzyste pakiety stron internetowych dla małych firm.",
+        "price": "EUR 769",
+        "range": "Ceny obejmują podany standardowy zakres; reklamy, boty AI, sklepy i złożone API są wyceniane osobno.",
         "core": [
-          "Strona + konfiguracja reklam",
-          "Google Ads lub Meta Ads",
-          "Dashboard marketingowy + tracking"
+          "Strona do 10 podstron",
+          "Formularz kontaktowy, cennik i galeria",
+          "Proste uzgodnione integracje i struktura SEO"
         ],
         "plus": [
-          "Kwalifikacja leadów przez AI",
-          "Workflow automatyzacji"
+          "Teksty i zdjęcia dostarcza klient",
+          "2 tury poprawek"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / miesiąc",
-            "meta": "Abonament wsparcia osobno od stworzenia strony"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / rok",
-            "meta": "12 miesięcy z rabatem 30%"
-          },
-          "includes": [
-            "Cotygodniowa kontrola strony, reklam i workflow automatyzacji",
-            "Optymalizacja CPL, funnelu i kwalifikacji leadów",
-            "Do 4 zadań growth miesięcznie plus priorytetowe wsparcie"
-          ]
-        },
-        "outcome": "Większy popyt przy kontrolowanym koszcie leada."
+        "outcome": "Przejrzyste pakiety stron internetowych dla małych firm."
       },
-      "subtitle": "Oferta startowa dla pierwszych klientów: jasne stworzenie strony i opcjonalne wsparcie.",
+      "subtitle": "Przejrzyste pakiety stron internetowych dla małych firm. Abonament na stronę (wykonanie i hosting)",
       "websiteCreationLabel": "Stworzenie strony",
-      "introOfferNote": "Cena startowa dla pierwszych klientów",
-      "optionalSupportLabel": "Opcjonalne wsparcie"
+      "introOfferNote": "Ceny obejmują podany standardowy zakres; reklamy, boty AI, sklepy i złożone API są wyceniane osobno.",
+      "optionalSupportLabel": "Opcjonalne wsparcie",
+      "websiteAboLabel": "Abonament na stronę (wykonanie i hosting)",
+      "websiteAboIntro": "Wykonanie i bieżąca opieka w abonamencie",
+      "aboIncludes": "Abonament obejmuje stworzenie strony, standardowy hosting, dostępną domenę .de i opiekę techniczną",
+      "includedChanges": "{{minutes}} minut miesięcznie na aktualizacje treści i regularne przeglądy",
+      "afterYear": "Po 12 miesiącach można wypowiedzieć umowę co miesiąc. Hosting i opieka kończą się z umową; domenę i treści klienta można przenieść.",
+      "purchaseNote": "Przy zakupie jednorazowym klient płaci za hosting i domenę sam lub wybiera opcjonalną opiekę.",
+      "maintenanceNote": "Opcjonalna opieka miesięczna po zakupie, bez gwarantowanej godziny pracy",
+      "maintenanceLabel": "Opcjonalna opieka miesięczna po zakupie, bez gwarantowanej godziny pracy",
+      "firstYearCost": "Łączny koszt pierwszych 12 miesięcy",
+      "includingSetup": "z jednorazową konfiguracją",
+      "perMonth": "miesiąc",
+      "minimumTerm": "Minimalny okres",
+      "months": "miesięcy",
+      "setupFee": "Jednorazowa konfiguracja",
+      "aboHourPolicy": "Co miesiąc rezerwujemy godzinę na Twoją stronę, elastycznie (np. 3 × 20 minut). Gdy nie ma poprawek, wykonujemy kontrolę techniczną i treści."
     },
     "comparison": {
       "title": "Porównanie funkcji",
@@ -750,17 +728,17 @@
       "no": "-",
       "headers": {
         "feature": "Funkcja",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing page",
-        "multi": "Strona wielopodstronowa",
-        "crm": "Integracja CRM",
-        "ai": "Kwalifikacja leadów przez AI",
-        "ads": "Konfiguracja Ads",
-        "dashboard": "Dashboard analityczny"
+        "landing": "Strona responsywna",
+        "multi": "Wiele podstron",
+        "crm": "Formularz kontaktowy",
+        "ai": "Blog lub aktualności",
+        "ads": "Rozszerzone SEO",
+        "dashboard": "Galeria i usługi"
       }
     },
     "trust": {
@@ -1649,4 +1627,3 @@
     }
   }
 }
-

@@ -341,12 +341,13 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
-      "supportMonthly": "Support / Monat",
-      "supportYearly": "Support / Jahr (-30%)",
+      "supportMonthly": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "supportYearly": "Suscripción web (creación y hosting)",
       "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
       "bullets": {
         "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
@@ -376,7 +377,14 @@
         "launch_price": "Startpreis: {{value}}",
         "support_monthly": "Support / Monat: {{value}}",
         "support_yearly": "Support / Jahr (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Suscripción web (creación y hosting)",
+      "aboSetup": "Configuración inicial única",
+      "aboChanges": "{{minutes}} minutos al mes para actualizar contenido y realizar controles",
+      "aboIncludes": "La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico",
+      "aboAfterYear": "Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.",
+      "aboPurchase": "Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.",
+      "aboHourPolicy": "Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."
     },
     "trust": {
       "title": "Lo que recibes en 14 dias",
@@ -605,7 +613,7 @@
     "hero": {
       "titleLine1": "Website and Lead System",
       "titleLine2": "para empresas locales",
-      "titleLine3": "desde EUR 490",
+      "titleLine3": "EUR 269",
       "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
       "cta": "Primera consulta gratuita",
       "metrics": {
@@ -644,102 +652,72 @@
       "subscriptionIncludesTitle": "Incluye",
       "outcomeLabel": "Resultado:",
       "starter": {
-        "name": "Starter",
-        "desc": "Para pequeños negocios locales que quieren aparecer online de forma rápida y profesional.",
-        "price": "desde EUR 490",
-        "range": "normalmente EUR 490–590",
+        "name": "START",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 269",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
         "core": [
-          "Landing page",
-          "Formulario de lead + área de contacto",
-          "GA4 + configuración SEO básica"
+          "Sitio de una página con hasta 5 secciones",
+          "Formulario, lista de precios y galería",
+          "Diseño adaptable y SEO básico"
         ],
         "plus": [
-          "Optimización móvil",
-          "Tracking básico conforme a DSGVO"
+          "El cliente aporta textos e imágenes",
+          "1 ronda de revisiones"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / mes",
-            "meta": "Suscripción de soporte separada de la creación del sitio"
-          },
-          "yearly": {
-            "price": "EUR 521 / año",
-            "meta": "12 meses con 30% de descuento"
-          },
-          "includes": [
-            "Actualizaciones técnicas y copias de seguridad",
-            "Monitoreo de formularios, conversiones y tracking básico",
-            "Hasta 1 pequeño bloque de cambios al mes"
-          ]
-        },
-        "outcome": "Presencia online profesional para las primeras solicitudes cualificadas."
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
       },
       "business": {
-        "name": "Business",
-        "desc": "Para negocios locales que necesitan más solicitudes, mejor estructura y análisis claro.",
-        "price": "desde EUR 590",
-        "range": "normalmente EUR 590–790",
+        "name": "PLUS",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 469",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
         "core": [
-          "Sitio multipágina hasta 5 páginas",
-          "Integración CRM + lead tracking",
-          "Dashboard de analítica"
+          "Sitio de hasta 5 páginas",
+          "Formulario, lista de precios y galería",
+          "Diseño adaptable y SEO básico"
         ],
         "plus": [
-          "Estructura SEO por servicios",
-          "Optimización de conversión"
+          "El cliente aporta textos e imágenes",
+          "1 ronda de revisiones"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / mes",
-            "meta": "Suscripción de soporte separada de la creación del sitio"
-          },
-          "yearly": {
-            "price": "EUR 722 / año",
-            "meta": "12 meses con 30% de descuento"
-          },
-          "includes": [
-            "Actualizaciones regulares de contenidos y páginas",
-            "Control de CRM, lead tracking y dashboard",
-            "Hasta 2 tareas de optimización al mes"
-          ]
-        },
-        "outcome": "Flujo de leads planificable con análisis claro."
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Para empresas que quieren conectar sitio web, publicidad y automatización.",
-        "price": "desde EUR 790",
-        "range": "normalmente EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 769",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
         "core": [
-          "Sitio + setup de ads",
-          "Google Ads o Meta Ads",
-          "Dashboard de marketing + tracking"
+          "Sitio de hasta 10 páginas",
+          "Formulario, lista de precios y galería",
+          "Integraciones sencillas acordadas y estructura SEO"
         ],
         "plus": [
-          "Cualificación de leads con AI",
-          "Workflows de automatización"
+          "El cliente aporta textos e imágenes",
+          "2 rondas de revisiones"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / mes",
-            "meta": "Suscripción de soporte separada de la creación del sitio"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / año",
-            "meta": "12 meses con 30% de descuento"
-          },
-          "includes": [
-            "Control semanal de sitio, ads y workflows de automatización",
-            "Optimización de CPL, funnel y cualificación de leads",
-            "Hasta 4 tareas growth al mes más soporte prioritario"
-          ]
-        },
-        "outcome": "Más demanda con costes por lead controlados."
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
       },
-      "subtitle": "Oferta inicial para los primeros clientes: creación clara del sitio y soporte opcional.",
+      "subtitle": "Paquetes claros de páginas web para pequeñas empresas. Suscripción web (creación y hosting)",
       "websiteCreationLabel": "Creación del sitio web",
-      "introOfferNote": "Precio inicial para los primeros clientes",
-      "optionalSupportLabel": "Soporte opcional"
+      "introOfferNote": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
+      "optionalSupportLabel": "Soporte opcional",
+      "websiteAboLabel": "Suscripción web (creación y hosting)",
+      "websiteAboIntro": "Creación y mantenimiento incluidos",
+      "aboIncludes": "La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico",
+      "includedChanges": "{{minutes}} minutos al mes para actualizar contenido y realizar controles",
+      "afterYear": "Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.",
+      "purchaseNote": "Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.",
+      "maintenanceNote": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "maintenanceLabel": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "firstYearCost": "Coste total de los primeros 12 meses",
+      "includingSetup": "incluye configuración inicial",
+      "perMonth": "mes",
+      "minimumTerm": "Duración mínima",
+      "months": "meses",
+      "setupFee": "Configuración inicial única",
+      "aboHourPolicy": "Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."
     },
     "comparison": {
       "title": "Feature Comparison",
@@ -747,17 +725,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Multi-page Website",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "landing": "Sitio adaptable",
+        "multi": "Sitio de varias páginas",
+        "crm": "Formulario de contacto",
+        "ai": "Blog o noticias",
+        "ads": "SEO avanzado",
+        "dashboard": "Galería y servicios"
       }
     },
     "trust": {
@@ -1577,4 +1555,3 @@
     }
   }
 }
-

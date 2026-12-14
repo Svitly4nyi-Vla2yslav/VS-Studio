@@ -1,8 +1,8 @@
-import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z,a2 as F,k as P,S as l,a3 as n,a4 as X,s as J,a5 as Q,a6 as Z,g as a,E as N,P as ii,b as ri}from"./dgrMu8qE.js";const ei="/assets/BuX8SAh9.webp",ai={hidden:{opacity:0,y:24},show:{opacity:1,y:0}},ni=N`
+import{u as W,a0 as c,a1 as M,a2 as D,j as i,a as q,y as X,o as p,F as I,K as $,h as F,i as A,a3 as P,k as z,S as x,a4 as n,s as J,a5 as Q,a6 as Z,g as a,E as G,P as ii,b as ri}from"./Bi0TTZc5.js";const ei="/assets/BuX8SAh9.webp",ai={hidden:{opacity:0,y:24},show:{opacity:1,y:0}},ni=G`
   0% { transform: translateY(0px); }
   50% { transform: translateY(-8px); }
   100% { transform: translateY(0px); }
-`,si=N`
+`,si=G`
   0%, 100% { box-shadow: 0 0 0 rgba(214, 165, 66, 0); }
   50% { box-shadow: var(--gold-glow-md); }
 `,ti=a(ii)`
@@ -68,7 +68,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   @media (max-width: 767px) {
     min-height: calc(100svh - 66px);
   }
-`,di=a.div`
+`,pi=a.div`
   h1 {
     font-size: var(--type-display-l);
     line-height: var(--leading-display);
@@ -90,7 +90,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
       max-width: 13ch;
     }
   }
-`,pi=a.span`
+`,di=a.span`
   color: transparent;
   background: var(--gold-metal);
   background-clip: text;
@@ -108,7 +108,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   &:focus-visible {
     box-shadow: 0 0 0 1px rgba(255, 213, 150, 0.55), 0 16px 30px rgba(255, 183, 77, 0.28);
   }
-`,li=a(o.div)`
+`,li=a(p.div)`
   position: relative;
   min-height: 340px;
   border-radius: 20px;
@@ -155,11 +155,11 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.08);
   overflow: hidden;
-`,j=a(o.div)`
+`,j=a(p.div)`
   height: 100%;
   border-radius: 999px;
   background: var(--gold-metal-soft);
-`,hi=a(o.div)`
+`,hi=a(p.div)`
   margin-top: 4px;
   border-radius: 14px;
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -169,7 +169,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   grid-template-columns: repeat(5, 1fr);
   gap: 8px;
   animation: ${ni} 5.2s ease-in-out infinite;
-`,p=a(o.div)`
+`,g=a(p.div)`
   border-radius: 10px;
   background: rgba(17, 27, 49, 0.84);
   border: 1px solid rgba(255, 255, 255, 0.12);
@@ -184,7 +184,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
     margin-bottom: 4px;
     color: #8dc4ff;
   }
-`,bi=a(l)`
+`,bi=a(x)`
   margin-top: 26px;
 `,mi=a.div`
   border-radius: 18px;
@@ -200,7 +200,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   @media (max-width: 900px) {
     grid-template-columns: 1fr;
   }
-`,g=a(o.div)`
+`,l=a(p.div)`
   position: relative;
   border-radius: 12px;
   padding: 14px;
@@ -228,7 +228,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
       background: linear-gradient(90deg, rgba(82, 156, 255, 0.85), rgba(82, 156, 255, 0));
     }
   }
-`,A=a.div`
+`,C=a.div`
   display: grid;
   gap: 14px;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -237,13 +237,13 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   @media (max-width: 980px) {
     grid-template-columns: 1fr;
   }
-`,C=a.p`
+`,L=a.p`
   max-width: 760px;
   margin: -4px 0 14px;
   color: var(--muted-gold-text);
   font-size: clamp(14px, 1.6vw, 16px);
   line-height: 1.55;
-`,L=a(o.article)`
+`,H=a(p.article)`
   position: relative;
   border-radius: 16px;
   border: 1px solid var(--obsidian-border);
@@ -269,19 +269,19 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   border-radius: 999px;
   background: linear-gradient(120deg, rgba(118, 182, 255, 0.24), rgba(255, 206, 132, 0.24));
   border: 1px solid rgba(153, 201, 255, 0.45);
-`,H=a.div`
+`,E=a.div`
   margin-top: 18px;
   color: rgba(255, 255, 255, 0.58);
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-`,E=a.div`
+`,B=a.div`
   font-size: 34px;
   font-weight: 800;
   line-height: 1;
   margin: 10px 0 3px;
   color: var(--gold-300);
-`,B=a.div`
+`,N=a.div`
   color: rgba(255, 255, 255, 0.66);
   font-size: 13px;
 `,ji=a.div`
@@ -289,7 +289,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   color: rgba(255, 208, 138, 0.86);
   font-size: 13px;
   line-height: 1.35;
-`,x=a.div`
+`,h=a.div`
   margin-top: 14px;
   margin-bottom: 8px;
   font-size: 12px;
@@ -314,7 +314,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
     color: #82beff;
     font-size: 13px;
   }
-`,G=a.div`
+`,Y=a.div`
   margin-top: 16px;
   padding-top: 12px;
   border-top: 1px solid rgba(255, 255, 255, 0.12);
@@ -328,12 +328,12 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   background:
     linear-gradient(180deg, rgba(17, 27, 49, 0.82), rgba(10, 16, 31, 0.84)),
     radial-gradient(circle at top right, rgba(255, 206, 132, 0.12), transparent 42%);
-`,vi=a.div`
+`,wi=a.div`
   font-size: 12px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: rgba(255, 255, 255, 0.58);
-`,wi=a.div`
+`,vi=a.div`
   margin-top: 4px;
   color: rgba(255, 255, 255, 0.9);
   font-size: 14px;
@@ -344,7 +344,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   line-height: 1.05;
   font-weight: 800;
   color: #8fc5ff;
-`,h=a.div`
+`,o=a.div`
   margin-top: 4px;
   color: rgba(255, 255, 255, 0.72);
   font-size: 13px;
@@ -354,7 +354,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   border: 1px solid rgba(255, 255, 255, 0.12);
   overflow: hidden;
   background: rgba(11, 17, 32, 0.7);
-`,Mi=a.div`
+`,Si=a.div`
   display: grid;
   grid-template-columns: 2fr 1fr 1fr 1fr;
   padding: 12px 16px;
@@ -390,7 +390,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   svg {
     color: #8ec4ff;
   }
-`,Si=a.div`
+`,Mi=a.div`
   margin-top: 12px;
   display: grid;
   gap: 12px;
@@ -399,7 +399,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
   @media (max-width: 900px) {
     grid-template-columns: 1fr;
   }
-`,v=a.div`
+`,w=a.div`
   border-radius: 14px;
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(11, 17, 32, 0.78);
@@ -417,7 +417,7 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
     margin: 0;
     color: rgba(255, 255, 255, 0.76);
   }
-`,$i=a.section`
+`,Ii=a.section`
   margin-top: 30px;
   border-radius: 20px;
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -439,9 +439,9 @@ import{u as U,a0 as c,a1 as W,j as i,a as D,y as q,o,F as S,K as $,h as I,i as z
     max-width: 64ch;
     color: rgba(255, 255, 255, 0.8);
   }
-`,Ii=a(R)`
+`,$i=a(R)`
   margin-top: 20px;
   min-height: 58px;
   padding: 0 32px;
   font-size: 16px;
-`,Fi=()=>{const{t:r,i18n:w}=U(),T=e=>new Intl.NumberFormat(w.resolvedLanguage||w.language).format(e),y=(e,t)=>{const b=T(t),k=e.replace(/(EUR\s*)[\d.,]+/,`$1${b}`);if(k!==e)return k;const M=e.replace(/[\d.,]+/,b);return M!==e?M:`EUR ${b}`},V=["starter","business","pro"],Y=["basic","standard","premium"],_=V.map(e=>({key:e,recommended:e==="business",name:r(`pricing.packages.${e}.name`),desc:r(`pricing.packages.${e}.desc`),price:y(r(`pricing.packages.${e}.price`),c[e].priceFrom),range:r(`pricing.packages.${e}.range`),core:r(`pricing.packages.${e}.core`,{returnObjects:!0}),plus:r(`pricing.packages.${e}.plus`,{returnObjects:!0}),outcome:r(`pricing.packages.${e}.outcome`),websiteAboMonthly:c[e].websiteAboMonthly,websiteAboSetup:c[e].websiteAboSetup,maintenanceMonthly:c[e].supportMonthly,changeMinutes:c[e].websiteAboChangeMinutes})),K=Y.map(e=>({key:e,recommended:e==="standard",name:r(`pricing.aiMusic.packages.${e}.name`),desc:r(`pricing.aiMusic.packages.${e}.desc`),price:r(`pricing.aiMusic.packages.${e}.price`,{defaultValue:`EUR ${W[e].price}`}),range:r(`pricing.aiMusic.packages.${e}.range`),includes:r(`pricing.aiMusic.packages.${e}.includes`,{returnObjects:!0}),outcome:r(`pricing.aiMusic.packages.${e}.outcome`)}));return i.jsx(ti,{children:i.jsx(D,{children:i.jsxs(oi,{children:[i.jsxs(ci,{as:o.section,initial:"hidden",animate:"show",variants:ai,transition:{duration:.64,ease:q},children:[i.jsxs(di,{children:[i.jsxs("h1",{children:[r("pricing.hero.titleLine1"),i.jsx("br",{}),r("pricing.hero.titleLine2"),i.jsx("br",{}),i.jsx(pi,{children:y(r("pricing.hero.titleLine3"),c.starter.priceFrom)})]}),i.jsx("p",{children:r("pricing.hero.subtitle")}),i.jsx(gi,{children:i.jsxs(R,{to:"/kontakt",children:[i.jsx(S,{})," ",r("pricing.hero.cta")]})})]}),i.jsx(li,{initial:{opacity:0,y:18},animate:{opacity:1,y:0},transition:{duration:.7,delay:.12},children:i.jsxs(xi,{children:[i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.leadVolume")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"22%"},animate:{width:["22%","72%","58%","72%"]},transition:{duration:6,delay:.35,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.qualifiedLeads")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"18%"},animate:{width:["18%","61%","49%","61%"]},transition:{duration:5.6,delay:.48,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.costPerLead")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"76%"},animate:{width:["76%","42%","54%","42%"]},transition:{duration:6.2,delay:.62,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(hi,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.6,delay:.7},children:[i.jsxs(p,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut"},children:[i.jsx($,{}),r("pricing.hero.funnel.traffic")]}),i.jsxs(p,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.25},children:[i.jsx(I,{}),r("pricing.hero.funnel.landing")]}),i.jsxs(p,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.5},children:[i.jsx(z,{}),r("pricing.hero.funnel.leads")]}),i.jsxs(p,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.75},children:[i.jsx(F,{}),r("pricing.hero.funnel.crm")]}),i.jsxs(p,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:1},children:[i.jsx(P,{}),r("pricing.hero.funnel.sales")]})]})]})})]}),i.jsxs(bi,{children:[i.jsx("h2",{children:r("pricing.flow.title")}),i.jsx(mi,{children:i.jsxs(ui,{children:[i.jsxs(g,{whileHover:{y:-3},children:[i.jsx($,{}),r("pricing.flow.steps.traffic")]}),i.jsxs(g,{whileHover:{y:-3},children:[i.jsx(I,{}),r("pricing.flow.steps.landing")]}),i.jsxs(g,{whileHover:{y:-3},children:[i.jsx(z,{}),r("pricing.flow.steps.capture")]}),i.jsxs(g,{whileHover:{y:-3},children:[i.jsx(F,{}),r("pricing.flow.steps.crm")]}),i.jsxs(g,{whileHover:{y:-3},children:[i.jsx(P,{}),r("pricing.flow.steps.sales")]})]})})]}),i.jsxs(l,{children:[i.jsx("h2",{children:r("pricing.packages.title")}),i.jsx(C,{children:r("pricing.packages.subtitle")}),i.jsx(A,{children:_.map(e=>i.jsxs(L,{$recommended:e.recommended,whileHover:{y:e.recommended?-6:-4},transition:{duration:.25},children:[e.recommended?i.jsx(O,{children:r("pricing.packages.badge")}):null,i.jsx("h3",{children:e.name}),i.jsx("p",{children:e.desc}),i.jsx(H,{children:r("pricing.packages.websiteCreationLabel")}),i.jsx(E,{children:e.price}),i.jsx(B,{children:e.range}),i.jsx(ji,{children:r("pricing.packages.introOfferNote")}),i.jsx(x,{children:r("pricing.packages.coreTitle")}),i.jsx(f,{children:e.core.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsx(x,{children:r("pricing.packages.plusTitle")}),i.jsx(f,{children:e.plus.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsxs(fi,{children:[i.jsx(vi,{children:r("pricing.packages.websiteAboLabel")}),i.jsx(wi,{children:r("pricing.packages.websiteAboIntro")}),i.jsxs(yi,{children:[e.websiteAboMonthly," € / ",r("pricing.packages.perMonth")]}),i.jsxs(h,{children:[r("pricing.packages.setupFee"),": ",e.websiteAboSetup," €"]}),i.jsxs(h,{children:[r("pricing.packages.minimumTerm"),": ",X," ",r("pricing.packages.months")]}),i.jsx(h,{children:r("pricing.packages.includedChanges",{minutes:e.changeMinutes})}),i.jsx(x,{children:r("pricing.packages.maintenanceLabel")}),i.jsxs(h,{children:[e.maintenanceMonthly," € / ",r("pricing.packages.perMonth")," · ",r("pricing.packages.maintenanceNote")]})]}),i.jsxs(G,{children:[i.jsx("strong",{children:r("pricing.packages.outcomeLabel")})," ",e.outcome]})]},e.key))})]}),i.jsxs(l,{children:[i.jsx("h2",{children:r("pricing.aiMusic.title")}),i.jsx(C,{children:r("pricing.aiMusic.subtitle")}),i.jsx(A,{children:K.map(e=>i.jsxs(L,{$recommended:e.recommended,whileHover:{y:e.recommended?-6:-4},transition:{duration:.25},children:[e.recommended?i.jsx(O,{children:r("pricing.packages.badge")}):null,i.jsx("h3",{children:e.name}),i.jsx("p",{children:e.desc}),i.jsx(H,{children:r("pricing.aiMusic.packageLabel")}),i.jsx(E,{children:e.price}),i.jsx(B,{children:e.range}),i.jsx(x,{children:r("pricing.packages.coreTitle")}),i.jsx(f,{children:e.includes.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsxs(G,{children:[i.jsx("strong",{children:r("pricing.packages.outcomeLabel")})," ",e.outcome]})]},e.key))})]}),i.jsxs(l,{children:[i.jsx("h2",{children:r("pricing.comparison.title")}),i.jsxs(ki,{children:[i.jsxs(Mi,{children:[i.jsx("span",{children:r("pricing.comparison.headers.feature")}),i.jsx("span",{children:r("pricing.comparison.headers.starter")}),i.jsx("span",{children:r("pricing.comparison.headers.business")}),i.jsx("span",{children:r("pricing.comparison.headers.pro")})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.landing")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.multi")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.crm")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.ai")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.ads")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.dashboard")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]})]})]}),i.jsxs(l,{children:[i.jsx("h2",{children:r("pricing.trust.title")}),i.jsxs(Si,{children:[i.jsxs(v,{children:[i.jsx(J,{}),i.jsx("strong",{children:r("pricing.trust.delivery.title")}),i.jsx("p",{children:r("pricing.trust.delivery.desc")})]}),i.jsxs(v,{children:[i.jsx(Q,{}),i.jsx("strong",{children:r("pricing.trust.support.title")}),i.jsx("p",{children:r("pricing.trust.support.desc")})]}),i.jsxs(v,{children:[i.jsx(Z,{}),i.jsx("strong",{children:r("pricing.trust.dsgvo.title")}),i.jsx("p",{children:r("pricing.trust.dsgvo.desc")})]})]})]}),i.jsxs($i,{children:[i.jsx("h2",{children:r("pricing.final.title")}),i.jsx("p",{children:r("pricing.final.subtitle")}),i.jsxs(Ii,{to:"/kontakt",children:[i.jsx(S,{})," ",r("pricing.final.cta")]})]})]})})})};export{Fi as default};
+`,Ai=()=>{const{t:r,i18n:v}=W(),T=e=>new Intl.NumberFormat(v.resolvedLanguage||v.language).format(e),y=(e,t)=>{const b=T(t),k=e.replace(/(EUR\s*)[\d.,]+/,`$1${b}`);if(k!==e)return k;const S=e.replace(/[\d.,]+/,b);return S!==e?S:`EUR ${b}`},V=["starter","business","pro"],_=["basic","standard","premium"],K=V.map(e=>({key:e,recommended:e==="business",name:r(`pricing.packages.${e}.name`),desc:r(`pricing.packages.${e}.desc`),price:y(r(`pricing.packages.${e}.price`),c[e].priceFrom),range:r(`pricing.packages.${e}.range`),core:r(`pricing.packages.${e}.core`,{returnObjects:!0}),plus:r(`pricing.packages.${e}.plus`,{returnObjects:!0}),outcome:r(`pricing.packages.${e}.outcome`),websiteAboMonthly:c[e].websiteAboMonthly,websiteAboSetup:c[e].websiteAboSetup,websiteAboFirstYear:M*c[e].websiteAboMonthly+c[e].websiteAboSetup,maintenanceMonthly:c[e].supportMonthly,changeMinutes:c[e].websiteAboChangeMinutes})),U=_.map(e=>({key:e,recommended:e==="standard",name:r(`pricing.aiMusic.packages.${e}.name`),desc:r(`pricing.aiMusic.packages.${e}.desc`),price:r(`pricing.aiMusic.packages.${e}.price`,{defaultValue:`EUR ${D[e].price}`}),range:r(`pricing.aiMusic.packages.${e}.range`),includes:r(`pricing.aiMusic.packages.${e}.includes`,{returnObjects:!0}),outcome:r(`pricing.aiMusic.packages.${e}.outcome`)}));return i.jsx(ti,{children:i.jsx(q,{children:i.jsxs(oi,{children:[i.jsxs(ci,{as:p.section,initial:"hidden",animate:"show",variants:ai,transition:{duration:.64,ease:X},children:[i.jsxs(pi,{children:[i.jsxs("h1",{children:[r("pricing.hero.titleLine1"),i.jsx("br",{}),r("pricing.hero.titleLine2"),i.jsx("br",{}),i.jsx(di,{children:y(r("pricing.hero.titleLine3"),c.starter.priceFrom)})]}),i.jsx("p",{children:r("pricing.hero.subtitle")}),i.jsx(gi,{children:i.jsxs(R,{to:"/kontakt",children:[i.jsx(I,{})," ",r("pricing.hero.cta")]})})]}),i.jsx(li,{initial:{opacity:0,y:18},animate:{opacity:1,y:0},transition:{duration:.7,delay:.12},children:i.jsxs(xi,{children:[i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.leadVolume")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"22%"},animate:{width:["22%","72%","58%","72%"]},transition:{duration:6,delay:.35,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.qualifiedLeads")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"18%"},animate:{width:["18%","61%","49%","61%"]},transition:{duration:5.6,delay:.48,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(m,{children:[i.jsx("strong",{children:r("pricing.hero.metrics.costPerLead")}),i.jsx(u,{children:i.jsx(j,{initial:{width:"76%"},animate:{width:["76%","42%","54%","42%"]},transition:{duration:6.2,delay:.62,repeat:1/0,ease:"easeInOut"}})})]}),i.jsxs(hi,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.6,delay:.7},children:[i.jsxs(g,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut"},children:[i.jsx($,{}),r("pricing.hero.funnel.traffic")]}),i.jsxs(g,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.25},children:[i.jsx(F,{}),r("pricing.hero.funnel.landing")]}),i.jsxs(g,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.5},children:[i.jsx(A,{}),r("pricing.hero.funnel.leads")]}),i.jsxs(g,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:.75},children:[i.jsx(P,{}),r("pricing.hero.funnel.crm")]}),i.jsxs(g,{animate:{y:[0,-3,0],boxShadow:["0 0 0 rgba(80,150,255,0)","0 0 16px rgba(80,150,255,0.2)","0 0 0 rgba(80,150,255,0)"]},transition:{duration:3.6,repeat:1/0,ease:"easeInOut",delay:1},children:[i.jsx(z,{}),r("pricing.hero.funnel.sales")]})]})]})})]}),i.jsxs(bi,{children:[i.jsx("h2",{children:r("pricing.flow.title")}),i.jsx(mi,{children:i.jsxs(ui,{children:[i.jsxs(l,{whileHover:{y:-3},children:[i.jsx($,{}),r("pricing.flow.steps.traffic")]}),i.jsxs(l,{whileHover:{y:-3},children:[i.jsx(F,{}),r("pricing.flow.steps.landing")]}),i.jsxs(l,{whileHover:{y:-3},children:[i.jsx(A,{}),r("pricing.flow.steps.capture")]}),i.jsxs(l,{whileHover:{y:-3},children:[i.jsx(P,{}),r("pricing.flow.steps.crm")]}),i.jsxs(l,{whileHover:{y:-3},children:[i.jsx(z,{}),r("pricing.flow.steps.sales")]})]})})]}),i.jsxs(x,{children:[i.jsx("h2",{children:r("pricing.packages.title")}),i.jsx(L,{children:r("pricing.packages.subtitle")}),i.jsx(C,{children:K.map(e=>i.jsxs(H,{$recommended:e.recommended,whileHover:{y:e.recommended?-6:-4},transition:{duration:.25},children:[e.recommended?i.jsx(O,{children:r("pricing.packages.badge")}):null,i.jsx("h3",{children:e.name}),i.jsx("p",{children:e.desc}),i.jsx(E,{children:r("pricing.packages.websiteCreationLabel")}),i.jsx(B,{children:e.price}),i.jsx(N,{children:e.range}),i.jsx(ji,{children:r("pricing.packages.introOfferNote")}),i.jsx(h,{children:r("pricing.packages.coreTitle")}),i.jsx(f,{children:e.core.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsx(h,{children:r("pricing.packages.plusTitle")}),i.jsx(f,{children:e.plus.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsxs(fi,{children:[i.jsx(wi,{children:r("pricing.packages.websiteAboLabel")}),i.jsx(vi,{children:r("pricing.packages.websiteAboIntro")}),i.jsxs(yi,{children:[e.websiteAboMonthly," € / ",r("pricing.packages.perMonth")]}),i.jsxs(o,{children:[r("pricing.packages.setupFee"),": ",e.websiteAboSetup," €"]}),i.jsxs(o,{children:[r("pricing.packages.minimumTerm"),": ",M," ",r("pricing.packages.months")]}),i.jsx(o,{children:r("pricing.packages.aboIncludes")}),i.jsx(o,{children:r("pricing.packages.includedChanges",{minutes:e.changeMinutes})}),i.jsx(o,{children:r("pricing.packages.aboHourPolicy")}),i.jsxs(o,{children:[r("pricing.packages.firstYearCost"),": ",e.websiteAboFirstYear," € ",r("pricing.packages.includingSetup")]}),i.jsx(o,{children:r("pricing.packages.afterYear")}),i.jsx(h,{children:r("pricing.packages.maintenanceLabel")}),i.jsxs(o,{children:[e.maintenanceMonthly," € / ",r("pricing.packages.perMonth")," · ",r("pricing.packages.maintenanceNote")]}),i.jsx(o,{children:r("pricing.packages.purchaseNote")})]}),i.jsxs(Y,{children:[i.jsx("strong",{children:r("pricing.packages.outcomeLabel")})," ",e.outcome]})]},e.key))})]}),i.jsxs(x,{children:[i.jsx("h2",{children:r("pricing.aiMusic.title")}),i.jsx(L,{children:r("pricing.aiMusic.subtitle")}),i.jsx(C,{children:U.map(e=>i.jsxs(H,{$recommended:e.recommended,whileHover:{y:e.recommended?-6:-4},transition:{duration:.25},children:[e.recommended?i.jsx(O,{children:r("pricing.packages.badge")}):null,i.jsx("h3",{children:e.name}),i.jsx("p",{children:e.desc}),i.jsx(E,{children:r("pricing.aiMusic.packageLabel")}),i.jsx(B,{children:e.price}),i.jsx(N,{children:e.range}),i.jsx(h,{children:r("pricing.packages.coreTitle")}),i.jsx(f,{children:e.includes.map(t=>i.jsxs("li",{children:[i.jsx(n,{})," ",t]},t))}),i.jsxs(Y,{children:[i.jsx("strong",{children:r("pricing.packages.outcomeLabel")})," ",e.outcome]})]},e.key))})]}),i.jsxs(x,{children:[i.jsx("h2",{children:r("pricing.comparison.title")}),i.jsxs(ki,{children:[i.jsxs(Si,{children:[i.jsx("span",{children:r("pricing.comparison.headers.feature")}),i.jsx("span",{children:r("pricing.comparison.headers.starter")}),i.jsx("span",{children:r("pricing.comparison.headers.business")}),i.jsx("span",{children:r("pricing.comparison.headers.pro")})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.landing")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.multi")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.crm")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.ai")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.ads")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsx("span",{children:r("pricing.comparison.no")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]}),i.jsxs(d,{children:[i.jsx("span",{children:r("pricing.comparison.rows.dashboard")}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]}),i.jsxs(s,{children:[i.jsx(n,{})," ",r("pricing.comparison.yes")]})]})]})]}),i.jsxs(x,{children:[i.jsx("h2",{children:r("pricing.trust.title")}),i.jsxs(Mi,{children:[i.jsxs(w,{children:[i.jsx(J,{}),i.jsx("strong",{children:r("pricing.trust.delivery.title")}),i.jsx("p",{children:r("pricing.trust.delivery.desc")})]}),i.jsxs(w,{children:[i.jsx(Q,{}),i.jsx("strong",{children:r("pricing.trust.support.title")}),i.jsx("p",{children:r("pricing.trust.support.desc")})]}),i.jsxs(w,{children:[i.jsx(Z,{}),i.jsx("strong",{children:r("pricing.trust.dsgvo.title")}),i.jsx("p",{children:r("pricing.trust.dsgvo.desc")})]})]})]}),i.jsxs(Ii,{children:[i.jsx("h2",{children:r("pricing.final.title")}),i.jsx("p",{children:r("pricing.final.subtitle")}),i.jsxs($i,{to:"/kontakt",children:[i.jsx(I,{})," ",r("pricing.final.cta")]})]})]})})})};export{Ai as default};

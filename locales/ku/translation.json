@@ -341,12 +341,13 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
-      "supportMonthly": "Support / Monat",
-      "supportYearly": "Support / Jahr (-30%)",
+      "supportMonthly": "Piştgiriya mehane ya bijarte piştî kirînê, bê garantîya 1 saetê",
+      "supportYearly": "Abonetîya malperê (çêkirin + hosting)",
       "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
       "bullets": {
         "prototype": "Prototîp û avahî bi fokusa li ser daxwazan",
@@ -376,7 +377,14 @@
         "launch_price": "Startpreis: {{value}}",
         "support_monthly": "Support / Monat: {{value}}",
         "support_yearly": "Support / Jahr (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Abonetîya malperê (çêkirin + hosting)",
+      "aboSetup": "Sazkirina yekcarî",
+      "aboChanges": "Her meh {{minutes}} deqe ji bo nûkirina naverokê û kontrolê hene",
+      "aboIncludes": "Abonetî çêkirina malperê, hosting-a standard, domaina .de ya berdest û lênihêrîna teknîkî digire nav xwe",
+      "aboAfterYear": "Piştî 12 mehan her meh dikare were betal kirin. Di dawiya peymanê de hosting û lênihêrîn disekinin; domain û naveroka mişterî dikarin werin veguhestin.",
+      "aboPurchase": "Di kirîna yekcarî de mişterî hosting û domainê bi xwe dide an jî piştgirî ya bijarte distîne.",
+      "aboHourPolicy": "Her meh saetek ji bo malpera we tê veqetandin, dikare bibe 3 × 20 deqeyan. Heke guherandin tune be, kontrolên teknîkî û naverokê têne kirin."
     },
     "trust": {
       "title": "Di 14 rojan de tu çi distînî",
@@ -612,7 +620,7 @@
     "hero": {
       "titleLine1": "Malper û Sîstema Lead",
       "titleLine2": "bo bazirganiyen heremi",
-      "titleLine3": "ji EUR 490 dest pe dike",
+      "titleLine3": "EUR 269",
       "subtitle": "Setup-a premium ji bo karsaziyên herêmî li Elmanyayê: funnel-a zelal, leadên pîvankirî û radestkirina paqij ji bo tîmê firotanê.",
       "cta": "Hevdîtina yekem a belaş",
       "metrics": {
@@ -651,102 +659,72 @@
       "subscriptionIncludesTitle": "Di nav de",
       "outcomeLabel": "Encam:",
       "starter": {
-        "name": "Starter",
-        "desc": "Ji bo karsaziyên herêmî yên biçûk ku dixwazin zû bi awayekî profesyonel li online xuya bin.",
-        "price": "ji EUR 490 dest pê dike",
-        "range": "bi gelemperî EUR 490–590",
+        "name": "START",
+        "desc": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk.",
+        "price": "EUR 269",
+        "range": "Bihayên ji bo karê standard in; reklam, chatbot, firotgeh û APIên aloz cuda tên nirxandin.",
         "core": [
-          "Landingpage",
-          "Forma lead + qada têkilî",
-          "GA4 + sazkarina SEO ya bingehîn"
+          "Malperek yek-rûpelî bi heta 5 beşan",
+          "Forma têkiliyê, lîsteya bihayan û galerî",
+          "Dîzayna mobîl û SEO ya bingehîn"
         ],
         "plus": [
-          "Optimîzekirina mobîl",
-          "Tracking bingehîn a li gor DSGVO"
+          "Nivîs û wêne ji aliyê mişterî ve tên dayîn",
+          "1 car guherandin"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / meh",
-            "meta": "Abonementa piştgiriyê ji çêkirina malperê cuda ye"
-          },
-          "yearly": {
-            "price": "EUR 521 / sal",
-            "meta": "12 meh bi 30% erzankirin"
-          },
-          "includes": [
-            "Nûvekirinên teknîkî û backup",
-            "Şopandina forman, conversion û tracking bingehîn",
-            "Heta 1 bloka guhartinê ya biçûk her meh"
-          ]
-        },
-        "outcome": "Hebûna online ya profesyonel ji bo daxwazên yekem ên kalîteyî."
+        "outcome": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk."
       },
       "business": {
-        "name": "Business",
-        "desc": "Ji bo karsaziyên herêmî ku daxwazên zêdetir, avahiyek baştir û nirxandina zelal dixwazin.",
-        "price": "ji EUR 590 dest pê dike",
-        "range": "bi gelemperî EUR 590–790",
+        "name": "PLUS",
+        "desc": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk.",
+        "price": "EUR 469",
+        "range": "Bihayên ji bo karê standard in; reklam, chatbot, firotgeh û APIên aloz cuda tên nirxandin.",
         "core": [
-          "Malpera pir-rûpelî heta 5 rûpelan",
-          "Entegrasyona CRM + lead tracking",
-          "Dashboarda analytics"
+          "Malper bi heta 5 rûpelan",
+          "Forma têkiliyê, lîsteya bihayan û galerî",
+          "Dîzayna mobîl û SEO ya bingehîn"
         ],
         "plus": [
-          "Avahiya SEO li gor xizmetan",
-          "Optimîzekirina conversion"
+          "Nivîs û wêne ji aliyê mişterî ve tên dayîn",
+          "1 car guherandin"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / meh",
-            "meta": "Abonementa piştgiriyê ji çêkirina malperê cuda ye"
-          },
-          "yearly": {
-            "price": "EUR 722 / sal",
-            "meta": "12 meh bi 30% erzankirin"
-          },
-          "includes": [
-            "Nûvekirinên birêkûpêk ji bo naverok û rûpelan",
-            "Kontrola CRM, lead tracking û dashboard",
-            "Heta 2 karên optimîzekirinê her meh"
-          ]
-        },
-        "outcome": "Herikîna lead ya plansazkirî bi nirxandina zelal."
+        "outcome": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Ji bo şirketên ku dixwazin malper, reklam û otomasyonê girêbidin.",
-        "price": "ji EUR 790 dest pê dike",
-        "range": "bi gelemperî EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk.",
+        "price": "EUR 769",
+        "range": "Bihayên ji bo karê standard in; reklam, chatbot, firotgeh û APIên aloz cuda tên nirxandin.",
         "core": [
-          "Malper + sazkarina reklamê",
-          "Google Ads an Meta Ads",
-          "Dashboarda marketing + tracking"
+          "Malper bi heta 10 rûpelan",
+          "Forma têkiliyê, lîsteya bihayan û galerî",
+          "Entegrasyonên hêsan ên li hev kirî û avahiya SEO"
         ],
         "plus": [
-          "Kalîfîkasyona lead bi AI",
-          "Workflowên otomasyonê"
+          "Nivîs û wêne ji aliyê mişterî ve tên dayîn",
+          "2 car guherandin"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / meh",
-            "meta": "Abonementa piştgiriyê ji çêkirina malperê cuda ye"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / sal",
-            "meta": "12 meh bi 30% erzankirin"
-          },
-          "includes": [
-            "Kontrola heftane ya malper, reklam û workflowên otomasyonê",
-            "Optimîzekirina CPL, funnel û kalîfîkasyona lead",
-            "Heta 4 karên growth her meh û piştgiriya pêşîn"
-          ]
-        },
-        "outcome": "Daxwazên zêdetir bi mesrefa lead ya kontrolkirî."
+        "outcome": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk."
       },
-      "subtitle": "Pêşniyara destpêkê ji bo mişteriyên yekem: çêkirina malperê ya zelal û piştgiriya bijarte.",
+      "subtitle": "Pakêtên zelal ên malperê ji bo karsaziyên biçûk. Abonetîya malperê (çêkirin + hosting)",
       "websiteCreationLabel": "Çêkirina malperê",
-      "introOfferNote": "Bihaya destpêkê ji bo mişteriyên yekem",
-      "optionalSupportLabel": "Piştgiriya bijarte"
+      "introOfferNote": "Bihayên ji bo karê standard in; reklam, chatbot, firotgeh û APIên aloz cuda tên nirxandin.",
+      "optionalSupportLabel": "Piştgiriya bijarte",
+      "websiteAboLabel": "Abonetîya malperê (çêkirin + hosting)",
+      "websiteAboIntro": "Çêkirin û lênihêrîn di abonetiyê de ne",
+      "aboIncludes": "Abonetî çêkirina malperê, hosting-a standard, domaina .de ya berdest û lênihêrîna teknîkî digire nav xwe",
+      "includedChanges": "Her meh {{minutes}} deqe ji bo nûkirina naverokê û kontrolê hene",
+      "afterYear": "Piştî 12 mehan her meh dikare were betal kirin. Di dawiya peymanê de hosting û lênihêrîn disekinin; domain û naveroka mişterî dikarin werin veguhestin.",
+      "purchaseNote": "Di kirîna yekcarî de mişterî hosting û domainê bi xwe dide an jî piştgirî ya bijarte distîne.",
+      "maintenanceNote": "Piştgiriya mehane ya bijarte piştî kirînê, bê garantîya 1 saetê",
+      "maintenanceLabel": "Piştgiriya mehane ya bijarte piştî kirînê, bê garantîya 1 saetê",
+      "firstYearCost": "Tevahiya lêçûna 12 mehên yekem",
+      "includingSetup": "bi sazkirina yekcarî",
+      "perMonth": "meh",
+      "minimumTerm": "Maweya herî kêm",
+      "months": "meh",
+      "setupFee": "Sazkirina yekcarî",
+      "aboHourPolicy": "Her meh saetek ji bo malpera we tê veqetandin, dikare bibe 3 × 20 deqeyan. Heke guherandin tune be, kontrolên teknîkî û naverokê têne kirin."
     },
     "comparison": {
       "title": "Berhevkirina taybetmendiyan",
@@ -754,17 +732,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing page",
-        "multi": "Malperek pir-rûpelî",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Dashboard-a analîtîkî"
+        "landing": "Malpera mobîl",
+        "multi": "Malpera gelek-rûpelî",
+        "crm": "Forma têkiliyê",
+        "ai": "Blog an nûçe",
+        "ads": "SEO ya berfireh",
+        "dashboard": "Galerî û xizmet"
       }
     },
     "trust": {
@@ -1589,4 +1567,3 @@
     }
   }
 }
-

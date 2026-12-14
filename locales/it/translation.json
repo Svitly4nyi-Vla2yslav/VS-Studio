@@ -341,12 +341,13 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
-      "supportMonthly": "Support / Monat",
-      "supportYearly": "Support / Jahr (-30%)",
+      "supportMonthly": "Manutenzione opzionale mensile dopo l'acquisto; non include un'ora garantita",
+      "supportYearly": "Abbonamento sito (creazione e hosting)",
       "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
       "bullets": {
         "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
@@ -376,7 +377,14 @@
         "launch_price": "Startpreis: {{value}}",
         "support_monthly": "Support / Monat: {{value}}",
         "support_yearly": "Support / Jahr (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Abbonamento sito (creazione e hosting)",
+      "aboSetup": "Configurazione una tantum",
+      "aboChanges": "{{minutes}} minuti al mese per aggiornamenti e controlli periodici",
+      "aboIncludes": "L'abbonamento include realizzazione del sito, hosting standard, un dominio .de disponibile e manutenzione tecnica",
+      "aboAfterYear": "Dopo 12 mesi si può disdire mensilmente. Hosting e manutenzione terminano con il contratto; dominio e contenuti del cliente possono essere trasferiti.",
+      "aboPurchase": "Con l'acquisto una tantum, il cliente paga dominio e hosting o sceglie la manutenzione facoltativa.",
+      "aboHourPolicy": "Riserviamo un'ora al mese al tuo sito, suddivisibile (ad es. 3 × 20 minuti). Senza richieste di modifica svolgiamo controlli tecnici e dei contenuti."
     },
     "trust": {
       "title": "Cosa ottieni in 14 giorni",
@@ -605,7 +613,7 @@
     "hero": {
       "titleLine1": "Website and Lead System",
       "titleLine2": "per aziende locali",
-      "titleLine3": "da EUR 490",
+      "titleLine3": "EUR 269",
       "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
       "cta": "Prima consulenza gratuita",
       "metrics": {
@@ -644,102 +652,72 @@
       "subscriptionIncludesTitle": "Incluso",
       "outcomeLabel": "Risultato:",
       "starter": {
-        "name": "Starter",
-        "desc": "Per piccole aziende locali che vogliono essere visibili online in modo rapido e professionale.",
-        "price": "da EUR 490",
-        "range": "di solito EUR 490–590",
+        "name": "START",
+        "desc": "Pacchetti per siti web chiari e accessibili alle piccole aziende.",
+        "price": "EUR 269",
+        "range": "Prezzi validi per le funzionalità standard indicate; pubblicità, chatbot AI, negozi e API complesse sono quotati a parte.",
         "core": [
-          "Landing page",
-          "Modulo lead + area contatto",
-          "GA4 + setup SEO di base"
+          "Sito one-page fino a 5 sezioni",
+          "Modulo contatti, listino e galleria",
+          "Design responsive e SEO di base"
         ],
         "plus": [
-          "Ottimizzazione mobile",
-          "Tracking base conforme DSGVO"
+          "Testi e foto forniti dal cliente",
+          "1 giro di revisioni"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / mese",
-            "meta": "Abbonamento supporto separato dalla creazione del sito"
-          },
-          "yearly": {
-            "price": "EUR 521 / anno",
-            "meta": "12 mesi con il 30% di sconto"
-          },
-          "includes": [
-            "Aggiornamenti tecnici e backup",
-            "Monitoraggio di moduli, conversioni e tracking base",
-            "Fino a 1 piccolo blocco modifiche al mese"
-          ]
-        },
-        "outcome": "Presenza online professionale per le prime richieste qualificate."
+        "outcome": "Pacchetti per siti web chiari e accessibili alle piccole aziende."
       },
       "business": {
-        "name": "Business",
-        "desc": "Per aziende locali che hanno bisogno di più richieste, struttura migliore e analisi chiara.",
-        "price": "da EUR 590",
-        "range": "di solito EUR 590–790",
+        "name": "PLUS",
+        "desc": "Pacchetti per siti web chiari e accessibili alle piccole aziende.",
+        "price": "EUR 469",
+        "range": "Prezzi validi per le funzionalità standard indicate; pubblicità, chatbot AI, negozi e API complesse sono quotati a parte.",
         "core": [
-          "Sito multipagina fino a 5 pagine",
-          "Integrazione CRM + lead tracking",
-          "Dashboard analytics"
+          "Sito fino a 5 pagine",
+          "Modulo contatti, listino e galleria",
+          "Design responsive e SEO di base"
         ],
         "plus": [
-          "Struttura SEO per servizi",
-          "Ottimizzazione conversioni"
+          "Testi e foto forniti dal cliente",
+          "1 giro di revisioni"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / mese",
-            "meta": "Abbonamento supporto separato dalla creazione del sito"
-          },
-          "yearly": {
-            "price": "EUR 722 / anno",
-            "meta": "12 mesi con il 30% di sconto"
-          },
-          "includes": [
-            "Aggiornamenti regolari per contenuti e pagine",
-            "Controllo di CRM, lead tracking e dashboard",
-            "Fino a 2 attività di ottimizzazione al mese"
-          ]
-        },
-        "outcome": "Flusso lead pianificabile con analisi chiara."
+        "outcome": "Pacchetti per siti web chiari e accessibili alle piccole aziende."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Per aziende che vogliono collegare sito, pubblicità e automazione.",
-        "price": "da EUR 790",
-        "range": "di solito EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Pacchetti per siti web chiari e accessibili alle piccole aziende.",
+        "price": "EUR 769",
+        "range": "Prezzi validi per le funzionalità standard indicate; pubblicità, chatbot AI, negozi e API complesse sono quotati a parte.",
         "core": [
-          "Sito + setup ads",
-          "Google Ads o Meta Ads",
-          "Dashboard marketing + tracking"
+          "Sito fino a 10 pagine",
+          "Modulo contatti, listino e galleria",
+          "Integrazioni semplici concordate e struttura SEO"
         ],
         "plus": [
-          "Qualificazione lead con AI",
-          "Workflow di automazione"
+          "Testi e foto forniti dal cliente",
+          "2 giri di revisioni"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / mese",
-            "meta": "Abbonamento supporto separato dalla creazione del sito"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / anno",
-            "meta": "12 mesi con il 30% di sconto"
-          },
-          "includes": [
-            "Controllo settimanale di sito, ads e workflow di automazione",
-            "Ottimizzazione di CPL, funnel e qualificazione lead",
-            "Fino a 4 attività growth al mese più supporto prioritario"
-          ]
-        },
-        "outcome": "Più domanda con costi per lead controllati."
+        "outcome": "Pacchetti per siti web chiari e accessibili alle piccole aziende."
       },
-      "subtitle": "Offerta introduttiva per i primi clienti: creazione chiara del sito e supporto opzionale.",
+      "subtitle": "Pacchetti per siti web chiari e accessibili alle piccole aziende. Abbonamento sito (creazione e hosting)",
       "websiteCreationLabel": "Creazione sito web",
-      "introOfferNote": "Prezzo introduttivo per i primi clienti",
-      "optionalSupportLabel": "Supporto opzionale"
+      "introOfferNote": "Prezzi validi per le funzionalità standard indicate; pubblicità, chatbot AI, negozi e API complesse sono quotati a parte.",
+      "optionalSupportLabel": "Supporto opzionale",
+      "websiteAboLabel": "Abbonamento sito (creazione e hosting)",
+      "websiteAboIntro": "Realizzazione e manutenzione incluse",
+      "aboIncludes": "L'abbonamento include realizzazione del sito, hosting standard, un dominio .de disponibile e manutenzione tecnica",
+      "includedChanges": "{{minutes}} minuti al mese per aggiornamenti e controlli periodici",
+      "afterYear": "Dopo 12 mesi si può disdire mensilmente. Hosting e manutenzione terminano con il contratto; dominio e contenuti del cliente possono essere trasferiti.",
+      "purchaseNote": "Con l'acquisto una tantum, il cliente paga dominio e hosting o sceglie la manutenzione facoltativa.",
+      "maintenanceNote": "Manutenzione opzionale mensile dopo l'acquisto; non include un'ora garantita",
+      "maintenanceLabel": "Manutenzione opzionale mensile dopo l'acquisto; non include un'ora garantita",
+      "firstYearCost": "Costo totale per i primi 12 mesi",
+      "includingSetup": "inclusa configurazione iniziale",
+      "perMonth": "mese",
+      "minimumTerm": "Durata minima",
+      "months": "mesi",
+      "setupFee": "Configurazione una tantum",
+      "aboHourPolicy": "Riserviamo un'ora al mese al tuo sito, suddivisibile (ad es. 3 × 20 minuti). Senza richieste di modifica svolgiamo controlli tecnici e dei contenuti."
     },
     "comparison": {
       "title": "Feature Comparison",
@@ -747,17 +725,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Multi-page Website",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "landing": "Sito responsive",
+        "multi": "Sito multipagina",
+        "crm": "Modulo contatti",
+        "ai": "Blog o notizie",
+        "ads": "SEO avanzata",
+        "dashboard": "Galleria e servizi"
       }
     },
     "trust": {
@@ -1577,4 +1555,3 @@
     }
   }
 }
-

@@ -344,12 +344,13 @@
       "empty": "Her blokta en az bir seçenek seçin. Çoklu seçim mümkündür; \"Diğer\" seçeneğinde ek ücret alınmaz.",
       "recommended": "Önerilen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Başlangıç fiyatı:",
-      "supportMonthly": "Destek / ay",
-      "supportYearly": "Destek / yıl (-30%)",
+      "supportMonthly": "Satın alma sonrası isteğe bağlı aylık bakım; bir saatlik hizmet dahil değildir",
+      "supportYearly": "Web sitesi aboneliği (kurulum + hosting)",
       "cta": "İletişim talebi ve net maliyet teklifi",
       "bullets": {
         "prototype": "Talep odaklı prototip ve yapı",
@@ -379,7 +380,14 @@
         "launch_price": "Başlangıç fiyatı: {{value}}",
         "support_monthly": "Destek / ay: {{value}}",
         "support_yearly": "Destek / yıl (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Web sitesi aboneliği (kurulum + hosting)",
+      "aboSetup": "Tek seferlik kurulum",
+      "aboChanges": "Her ay {{minutes}} dakika içerik güncellemesi ve düzenli kontrol dahildir",
+      "aboIncludes": "Web sitesi yapımı, standart hosting, uygun bir .de alan adı ve teknik bakım dahildir",
+      "aboAfterYear": "12 aydan sonra aylık iptal edilebilir. Sözleşme bitince hosting ve bakım sona erer; alan adı ve müşteri içeriği aktarılabilir.",
+      "aboPurchase": "Tek seferlik satın alımda alan adı ve hosting müşteri tarafından ödenir veya isteğe bağlı bakım seçilir.",
+      "aboHourPolicy": "Web siteniz için her ay bir saat ayırıyoruz. İstenirse 3 × 20 dakika bölünebilir; değişiklik yoksa teknik ve içerik kontrolleri yapılır."
     },
     "trust": {
       "title": "14 gunde alacaklariniz",
@@ -615,7 +623,7 @@
     "hero": {
       "titleLine1": "Web sitesi ve lead sistemi",
       "titleLine2": "yerel isletmeler icin",
-      "titleLine3": "490 EUR'dan itibaren",
+      "titleLine3": "EUR 269",
       "subtitle": "Almanya'daki yerel işletmeler için premium kurulum: net funnel, ölçülebilir lead'ler ve satış ekibine düzenli teslim.",
       "cta": "Ucretsiz ilk gorusme",
       "metrics": {
@@ -654,102 +662,72 @@
       "subscriptionIncludesTitle": "Dahil",
       "outcomeLabel": "Sonuç:",
       "starter": {
-        "name": "Starter",
-        "desc": "Hızlı ve profesyonel şekilde online görünür olmak isteyen küçük yerel işletmeler için.",
-        "price": "EUR 490'dan itibaren",
-        "range": "genelde EUR 490–590",
+        "name": "START",
+        "desc": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri.",
+        "price": "EUR 269",
+        "range": "Fiyatlar belirtilen standart kapsam içindir; reklam, yapay zeka botları, mağaza ve karmaşık API'ler ayrıca fiyatlandırılır.",
         "core": [
-          "Landing page",
-          "Lead formu + iletişim alanı",
-          "GA4 + temel SEO kurulumu"
+          "En fazla 5 bölümden oluşan tek sayfalık site",
+          "İletişim formu, fiyat listesi ve galeri",
+          "Mobil uyumlu tasarım ve temel SEO"
         ],
         "plus": [
-          "Mobil optimizasyon",
-          "DSGVO uyumlu temel tracking"
+          "Metin ve fotoğraflar müşteri tarafından sağlanır",
+          "1 revizyon turu"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / ay",
-            "meta": "Destek aboneliği web sitesi yapımından ayrıdır"
-          },
-          "yearly": {
-            "price": "EUR 521 / yıl",
-            "meta": "12 ay için %30 indirim"
-          },
-          "includes": [
-            "Teknik güncellemeler ve yedekler",
-            "Form, dönüşüm ve temel tracking takibi",
-            "Ayda 1 küçük değişiklik bloğuna kadar"
-          ]
-        },
-        "outcome": "İlk nitelikli talepler için profesyonel online görünüm."
+        "outcome": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri."
       },
       "business": {
-        "name": "Business",
-        "desc": "Daha fazla talep, daha iyi yapı ve net analiz isteyen yerel işletmeler için.",
-        "price": "EUR 590'dan itibaren",
-        "range": "genelde EUR 590–790",
+        "name": "PLUS",
+        "desc": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri.",
+        "price": "EUR 469",
+        "range": "Fiyatlar belirtilen standart kapsam içindir; reklam, yapay zeka botları, mağaza ve karmaşık API'ler ayrıca fiyatlandırılır.",
         "core": [
-          "5 sayfaya kadar çok sayfalı web sitesi",
-          "CRM entegrasyonu + lead tracking",
-          "Analitik dashboard"
+          "En fazla 5 sayfalı site",
+          "İletişim formu, fiyat listesi ve galeri",
+          "Mobil uyumlu tasarım ve temel SEO"
         ],
         "plus": [
-          "Hizmetlere göre SEO yapısı",
-          "Dönüşüm optimizasyonu"
+          "Metin ve fotoğraflar müşteri tarafından sağlanır",
+          "1 revizyon turu"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / ay",
-            "meta": "Destek aboneliği web sitesi yapımından ayrıdır"
-          },
-          "yearly": {
-            "price": "EUR 722 / yıl",
-            "meta": "12 ay için %30 indirim"
-          },
-          "includes": [
-            "İçerik ve sayfalar için düzenli güncellemeler",
-            "CRM, lead tracking ve dashboard kontrolü",
-            "Ayda 2 optimizasyon görevine kadar"
-          ]
-        },
-        "outcome": "Net analizle planlanabilir lead akışı."
+        "outcome": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Web sitesi, reklam ve otomasyonu birleştirmek isteyen şirketler için.",
-        "price": "EUR 790'dan itibaren",
-        "range": "genelde EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri.",
+        "price": "EUR 769",
+        "range": "Fiyatlar belirtilen standart kapsam içindir; reklam, yapay zeka botları, mağaza ve karmaşık API'ler ayrıca fiyatlandırılır.",
         "core": [
-          "Web sitesi + reklam kurulumu",
-          "Google Ads veya Meta Ads",
-          "Pazarlama dashboardu + tracking"
+          "En fazla 10 sayfalı site",
+          "İletişim formu, fiyat listesi ve galeri",
+          "Basit kararlaştırılmış entegrasyonlar ve SEO yapısı"
         ],
         "plus": [
-          "AI lead kalifikasyonu",
-          "Otomasyon workflows"
+          "Metin ve fotoğraflar müşteri tarafından sağlanır",
+          "2 revizyon turu"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / ay",
-            "meta": "Destek aboneliği web sitesi yapımından ayrıdır"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / yıl",
-            "meta": "12 ay için %30 indirim"
-          },
-          "includes": [
-            "Web sitesi, reklam ve otomasyon workflows için haftalık kontrol",
-            "CPL, funnel ve lead kalifikasyonu optimizasyonu",
-            "Ayda 4 growth görevine kadar ve öncelikli destek"
-          ]
-        },
-        "outcome": "Kontrollü lead maliyetiyle daha fazla talep."
+        "outcome": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri."
       },
-      "subtitle": "İlk müşteriler için başlangıç teklifi: net web sitesi kurulumu ve isteğe bağlı destek.",
+      "subtitle": "İşletmeler için net kapsamlı ve uygun fiyatlı web sitesi paketleri. Web sitesi aboneliği (kurulum + hosting)",
       "websiteCreationLabel": "Web sitesi oluşturma",
-      "introOfferNote": "İlk müşteriler için başlangıç fiyatı",
-      "optionalSupportLabel": "İsteğe bağlı destek"
+      "introOfferNote": "Fiyatlar belirtilen standart kapsam içindir; reklam, yapay zeka botları, mağaza ve karmaşık API'ler ayrıca fiyatlandırılır.",
+      "optionalSupportLabel": "İsteğe bağlı destek",
+      "websiteAboLabel": "Web sitesi aboneliği (kurulum + hosting)",
+      "websiteAboIntro": "Site yapımı ve bakım aboneliğe dahildir",
+      "aboIncludes": "Web sitesi yapımı, standart hosting, uygun bir .de alan adı ve teknik bakım dahildir",
+      "includedChanges": "Her ay {{minutes}} dakika içerik güncellemesi ve düzenli kontrol dahildir",
+      "afterYear": "12 aydan sonra aylık iptal edilebilir. Sözleşme bitince hosting ve bakım sona erer; alan adı ve müşteri içeriği aktarılabilir.",
+      "purchaseNote": "Tek seferlik satın alımda alan adı ve hosting müşteri tarafından ödenir veya isteğe bağlı bakım seçilir.",
+      "maintenanceNote": "Satın alma sonrası isteğe bağlı aylık bakım; bir saatlik hizmet dahil değildir",
+      "maintenanceLabel": "Satın alma sonrası isteğe bağlı aylık bakım; bir saatlik hizmet dahil değildir",
+      "firstYearCost": "İlk 12 ayın toplam maliyeti",
+      "includingSetup": "kurulum dahil",
+      "perMonth": "ay",
+      "minimumTerm": "Asgari süre",
+      "months": "ay",
+      "setupFee": "Tek seferlik kurulum",
+      "aboHourPolicy": "Web siteniz için her ay bir saat ayırıyoruz. İstenirse 3 × 20 dakika bölünebilir; değişiklik yoksa teknik ve içerik kontrolleri yapılır."
     },
     "comparison": {
       "title": "Ozellik karsilastirmasi",
@@ -757,17 +735,17 @@
       "no": "-",
       "headers": {
         "feature": "Ozellik",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Cok sayfali web sitesi",
-        "crm": "CRM entegrasyonu",
-        "ai": "AI lead kalifikasyonu",
-        "ads": "Reklam kurulumu",
-        "dashboard": "Analitik paneli"
+        "landing": "Mobil uyumlu web sitesi",
+        "multi": "Çok sayfalı site",
+        "crm": "İletişim formu",
+        "ai": "Blog veya haberler",
+        "ads": "Gelişmiş SEO",
+        "dashboard": "Galeri ve hizmetler"
       }
     },
     "trust": {
@@ -1596,4 +1574,3 @@
     }
   }
 }
-
