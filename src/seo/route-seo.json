@@ -23,7 +23,7 @@
       "postalCode": "31135",
       "addressCountry": "DE"
     },
-    "priceRange": "Preis auf Anfrage"
+    "priceRange": "Website-Kauf 269–769 EUR; Website-Abo ab 29 EUR/Monat zzgl. Einrichtung"
   },
   "homeFaq": [
     {
@@ -32,7 +32,7 @@
     },
     {
       "question": "Was kostet eine Website?",
-      "answer": "Ohne offiziellen Festpreis arbeitet VS Web Studio mit Preis auf Anfrage. Der Preis hängt von Seitenanzahl, Funktionen, Texten und Integrationen ab."
+      "answer": "Bei VS Web Studio kostet ein Standard-Onepager (START) 269 €, PLUS bis 5 Seiten 469 € und BUSINESS bis 10 Seiten 769 € einmalig. Alternativ gibt es Website-Abos ab 29 €/Monat zuzüglich einmaliger Einrichtung bei 12 Monaten Mindestlaufzeit."
     },
     {
       "question": "Ist SEO enthalten?",
@@ -49,19 +49,19 @@
   ],
   "pricingPackages": [
     {
-      "name": "Landingpage",
-      "price": "Preis auf Anfrage",
-      "description": "Für einzelne Leistungen, Kampagnen oder lokale Angebote."
+      "name": "START – Onepager",
+      "price": 269,
+      "description": "Einmaliger Standardpreis für einen Onepager mit bis zu 5 Abschnitten, Kontaktformular, Preisen und Galerie. Hosting und Domain nach Einmalkauf separat."
     },
     {
-      "name": "Business Website",
-      "price": "Preis auf Anfrage",
-      "description": "Für Unternehmen, die mehrere Leistungen, Vertrauen und professionelle Darstellung brauchen."
+      "name": "PLUS – Unternehmenswebsite",
+      "price": 469,
+      "description": "Einmaliger Standardpreis für bis zu 5 Seiten mit Kontaktformular, Galerie und SEO-Grundstruktur."
     },
     {
-      "name": "Website + Lead-System",
-      "price": "Preis auf Anfrage",
-      "description": "Für Unternehmen, die Anfragen strukturieren, automatisieren und besser nachverfolgen wollen."
+      "name": "BUSINESS – Website",
+      "price": 769,
+      "description": "Einmaliger Standardpreis für bis zu 10 Seiten und einfache vereinbarte Integrationen. Komplexe Funktionen separat."
     }
   ],
   "routes": [
@@ -76,7 +76,9 @@
       "priority": 1,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite"]
+      "breadcrumb": [
+        "Startseite"
+      ]
     },
     {
       "path": "/services",
@@ -89,7 +91,10 @@
       "priority": 0.9,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Leistungen"]
+      "breadcrumb": [
+        "Startseite",
+        "Leistungen"
+      ]
     },
     {
       "path": "/webdesign-hildesheim",
@@ -102,7 +107,10 @@
       "priority": 0.95,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Webdesign Hildesheim"]
+      "breadcrumb": [
+        "Startseite",
+        "Webdesign Hildesheim"
+      ]
     },
     {
       "path": "/website-erstellen-lassen",
@@ -115,7 +123,10 @@
       "priority": 0.92,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Website erstellen lassen"]
+      "breadcrumb": [
+        "Startseite",
+        "Website erstellen lassen"
+      ]
     },
     {
       "path": "/seo-hildesheim",
@@ -128,7 +139,10 @@
       "priority": 0.9,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "SEO Hildesheim"]
+      "breadcrumb": [
+        "Startseite",
+        "SEO Hildesheim"
+      ]
     },
     {
       "path": "/lead-systeme",
@@ -141,7 +155,10 @@
       "priority": 0.9,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Lead-Systeme"]
+      "breadcrumb": [
+        "Startseite",
+        "Lead-Systeme"
+      ]
     },
     {
       "path": "/websites-fuer-handwerker",
@@ -154,7 +171,10 @@
       "priority": 0.88,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Website für Handwerker"]
+      "breadcrumb": [
+        "Startseite",
+        "Website für Handwerker"
+      ]
     },
     {
       "path": "/portfolio",
@@ -167,20 +187,26 @@
       "priority": 0.86,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Portfolio"]
+      "breadcrumb": [
+        "Startseite",
+        "Portfolio"
+      ]
     },
     {
       "path": "/preise",
       "name": "Preise",
-      "title": "Preise | Website-Pakete von VS Web Studio",
-      "description": "Übersichtliche Website-Pakete für lokale Unternehmen: Landingpage, Unternehmenswebsite, SEO-Basis und optionale Lead-Systeme. Preis auf Anfrage.",
-      "keywords": "website preise, webdesign paket, landingpage paket, website preis auf anfrage",
+      "title": "Webdesign Preise ab 269 € | Website-Abo ab 29 € | VS Web Studio",
+      "description": "Website ab 269 € einmalig oder Abo ab 29 €/Monat plus Einrichtung: START, PLUS und BUSINESS mit 12 Monaten Mindestlaufzeit.",
+      "keywords": "website preise hildesheim, webdesign ab 269 euro, website abo 29 euro, günstiger onepager, homepage kosten",
       "pageKind": "pricing",
       "changeFrequency": "monthly",
       "priority": 0.86,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Preise"]
+      "breadcrumb": [
+        "Startseite",
+        "Preise"
+      ]
     },
     {
       "path": "/faq",
@@ -193,7 +219,10 @@
       "priority": 0.72,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "FAQ"]
+      "breadcrumb": [
+        "Startseite",
+        "FAQ"
+      ]
     },
     {
       "path": "/referenzen",
@@ -206,7 +235,10 @@
       "priority": 0.78,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Referenzen"]
+      "breadcrumb": [
+        "Startseite",
+        "Referenzen"
+      ]
     },
     {
       "path": "/ueber-uns",
@@ -219,7 +251,10 @@
       "priority": 0.76,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Über uns"]
+      "breadcrumb": [
+        "Startseite",
+        "Über uns"
+      ]
     },
     {
       "path": "/kontakt",
@@ -232,7 +267,10 @@
       "priority": 0.88,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Kontakt"]
+      "breadcrumb": [
+        "Startseite",
+        "Kontakt"
+      ]
     },
     {
       "path": "/danke",
@@ -245,7 +283,10 @@
       "priority": 0.1,
       "indexable": false,
       "sitemap": false,
-      "breadcrumb": ["Startseite", "Danke"]
+      "breadcrumb": [
+        "Startseite",
+        "Danke"
+      ]
     },
     {
       "path": "/blog",
@@ -258,7 +299,10 @@
       "priority": 0.56,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Blog"]
+      "breadcrumb": [
+        "Startseite",
+        "Blog"
+      ]
     },
     {
       "path": "/handwerker",
@@ -271,7 +315,10 @@
       "priority": 0.64,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Handwerker"]
+      "breadcrumb": [
+        "Startseite",
+        "Handwerker"
+      ]
     },
     {
       "path": "/praxis",
@@ -284,7 +331,10 @@
       "priority": 0.6,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Praxis"]
+      "breadcrumb": [
+        "Startseite",
+        "Praxis"
+      ]
     },
     {
       "path": "/werkstatt",
@@ -297,7 +347,10 @@
       "priority": 0.6,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Werkstatt"]
+      "breadcrumb": [
+        "Startseite",
+        "Werkstatt"
+      ]
     },
     {
       "path": "/impressum",
@@ -310,7 +363,10 @@
       "priority": 0.2,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Impressum"]
+      "breadcrumb": [
+        "Startseite",
+        "Impressum"
+      ]
     },
     {
       "path": "/datenschutz",
@@ -323,7 +379,10 @@
       "priority": 0.2,
       "indexable": true,
       "sitemap": true,
-      "breadcrumb": ["Startseite", "Datenschutz"]
+      "breadcrumb": [
+        "Startseite",
+        "Datenschutz"
+      ]
     },
     {
       "path": "/agb",
@@ -336,7 +395,10 @@
       "priority": 0.1,
       "indexable": false,
       "sitemap": false,
-      "breadcrumb": ["Startseite", "AGB"]
+      "breadcrumb": [
+        "Startseite",
+        "AGB"
+      ]
     },
     {
       "path": "/cookies",
@@ -349,7 +411,10 @@
       "priority": 0.1,
       "indexable": false,
       "sitemap": false,
-      "breadcrumb": ["Startseite", "Cookies"]
+      "breadcrumb": [
+        "Startseite",
+        "Cookies"
+      ]
     }
   ]
 }
