@@ -1,1 +1,1510 @@
-{"languages":{"de":"Deutsch","uk":"Українська","tr":"Türkçe","ar":"العربية","pl":"Polski","ku":"Kurmancî","fa":"فارسی","it":"Italiano","es":"Español","el":"Ελληνικά","ro":"Rom�n\u0003","bg":"Български"},"common":{"projectRequest":"�xои�\u0018�кай�\u0018�aе п�\u0018�\u001a�оек�\u0018�a","viewPrices":"��\"иж�\u0018�aе �\u0018 ени�\u0018�aе","cancel":"�~�\u0018�aказ"},"header":{"menu":"��\u001cен�\u0018}","menuAria":"�~�\u0018�aво�\u0018�\u001a�е�\u0018�aе мен�\u0018}�\u0018�aо за навига�\u0018 и�\u0018�","services":"У�\u0018�л�\u0018�\u0019ги","preise":"�\u0018 ени","referenzen":"Ре�\u0018�~е�\u0018�\u001a�ен�\u0018 ии","ueberUns":"��\u001dа на�\u0018�","kontakt":"�aон�\u0018�aак�\u0018�a","startseite":"Начало","webdesignHildesheim":"Уебдизайн Hildesheim","seo":"SEO","leadSysteme":"Lead системи","portfolio":"Портфолио"},"footer":{"tagline":"VS Studio �\u001a� Уеб �\u0018�ай�\u0018�aове, �\u0018�\u0019еб п�\u0018�\u001a�иложени�\u0018�, �\u0018�\u001a�еклами и ав�\u0018�aома�\u0018�aиза�\u0018 ии","impressum":"�~�\u0018�aпе�\u0018!а�\u0018�a�\u0018`к","datenschutz":"��\u001dа�\u00180и�\u0018�aа на данни�\u0018�aе","agb":"�x�\u0018�\u001a�авила и �\u0018�\u0019�\u0018�лови�\u0018�","cookies":"би�\u0018�кви�\u0018�aки","cookieSettings":"На�\u0018��\u0018�a�\u0018�\u001a�ойки за би�\u0018�кви�\u0018�aки","blog":"���лог","description":"Уебдизайн, сайтове, SEO и lead системи за местни компании в Hildesheim и Niedersachsen.","columns":{"services":"Услуги","regions":"Региони","legal":"Правна информация","contact":"Контакт"},"links":{"webdesign":"Уебдизайн Hildesheim","landingpages":"Landingpages","seoBase":"SEO","leadSystems":"Lead системи","aiContent":"AI Content","freeConsultation":"Безплатна консултация","faq":"FAQ","portfolio":"Портфолио"},"regions":{"hildesheim":"Hildesheim","hannover":"Hannover","braunschweig":"Braunschweig","niedersachsen":"Niedersachsen","onlineGermany":"Онлайн в цяла Германия"}},"cookie":{"aria":"Cookie-Einwilligung","bannerText":"Wir nutzen Cookies nach DSGVO/TTDSG: notwendige Cookies sind aktiv, optionale Cookies (Statistik/Marketing) nur mit Einwilligung. Mehr Infos in","onlyEssential":"Nur essenziell","settings":"Einstellungen","acceptAll":"Alle akzeptieren","modalTitle":"Datenschutz-Einstellungen","modalText":"Du kannst deine Einwilligung jederzeit in den Cookie-Einstellungen Ò¤ndern.","essential":"Essenzielle Cookies (immer aktiv)","statistics":"Statistik (z. B. Reichweite, Nutzung)","marketing":"Marketing (z. B. Social/Ads Tracking)","saveSelection":"Auswahl speichern"},"home":{"heroTitle":"Уеб�\u0018�ай�\u0018�aове, кои�\u0018�aо вод�\u0018��\u0018�a до запи�\u0018�aвани�\u0018�, вме�\u0018��\u0018�aо п�\u0018�\u001a�о�\u0018��\u0018�aо да изглежда�\u0018�a доб�\u0018�\u001a�е.","heroSubtitle":"Я�\u0018�но пози�\u0018 иони�\u0018�\u001a�ане, б�\u0018`�\u0018�\u001a�зо внед�\u0018�\u001a��\u0018�ване и п�\u0018�\u001a�оз�\u0018�\u001a�а�\u0018!ни паке�\u0018�aи за ме�\u0018��\u0018�aни до�\u0018��\u0018�aав�\u0018!и�\u0018 и на �\u0018�\u0019�\u0018�л�\u0018�\u0019ги в ��Sе�\u0018�\u001a�мани�\u0018�.","toFaq":"�~�\u0018�aиде�\u0018�aе на Ч��\u001d��\"","partnersTitle":"Ак�\u0018 ен�\u0018�aи, �\u0018 елеви г�\u0018�\u001a��\u0018�\u0019пи и �\u0018�\u0019�\u0018�л�\u0018�\u0019ги","groups":{"highlights":"Ак�\u0018 ен�\u0018�aи","forWhom":"��\u001dа кого","services":"У�\u0018�л�\u0018�\u0019ги"},"partners":{"fastLoad":{"title":"��\u001dа�\u0018�\u001a�ежда �\u0018�е б�\u0018`�\u0018�\u001a�зо","desc":"С�\u0018�a�\u0018�\u001a�ани�\u0018 а�\u0018�aа �\u0018�е за�\u0018�\u001a�ежда за �\u0018�ек�\u0018�\u0019нди"},"moreLeads":{"title":"�~�\u00180е запи�\u0018�aвани�\u0018�","desc":"�~�\u00180е кон�\u0018�aак�\u0018�aи �\u0018!�\u0018�\u001a�ез �\u0018�~о�\u0018�\u001a�м�\u0018�\u0019л�\u0018��\u0018�\u001a�и"},"clearPrices":{"title":"Я�\u0018�ни �\u0018 ени","desc":"��\u001dнае�\u0018�aе �\u0018�\u001a�аз�\u0018&оди�\u0018�aе п�\u0018�\u001a�едва�\u0018�\u001a�и�\u0018�aелно"},"personalHelp":{"title":"�:и�\u0018!на помо�\u00180","desc":"�\u001dи�\u0018�\u001a�ек�\u0018�aна подд�\u0018�\u001a��\u0018`жка без �\u0018!акане на опа�\u0018� ка"},"handwerker":{"title":"зана�\u0018��\u0018�a�\u0018!и�\u0018�","desc":"��\u001dа�\u0018�вки по г�\u0018�\u001a�ад и �\u0018�\u0019�\u0018�л�\u0018�\u0019га"},"praxen":{"title":"п�\u0018�\u001a�ак�\u0018�aики","desc":"�xа�\u0018 иен�\u0018�aи�\u0018�aе нами�\u0018�\u001a�а�\u0018�a �\u0018!а�\u0018� по-б�\u0018`�\u0018�\u001a�зо"},"werkstaetten":{"title":"�\u0018�\u001a�або�\u0018�aилни�\u0018 и","desc":"��Sз�\u0018!и�\u0018��\u0018�aване на �\u0018�л�\u0018�\u0019жебни�\u0018�aе �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и �\u0018� п�\u0018�\u001a�о�\u0018�лед�\u0018�ване"},"localServices":{"title":"��\u001cе�\u0018��\u0018�aни �\u0018�\u0019�\u0018�л�\u0018�\u0019ги","desc":"�xове�\u0018!е видимо�\u0018��\u0018�a на �\u0018�ай�\u0018�aа"},"websites":{"title":"�\u0018�\u0019еб�\u0018�ай�\u0018�aове","desc":"��\u001cоде�\u0018�\u001a�ен, б�\u0018`�\u0018�\u001a�з, оп�\u0018�aимизи�\u0018�\u001a�ан за мобилни �\u0018�\u0019�\u0018��\u0018�a�\u0018�\u001a�ой�\u0018��\u0018�aва"},"webApps":{"title":"Уеб п�\u0018�\u001a�иложени�\u0018�","desc":"��Sн�\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019мен�\u0018�aи за екип и клиен�\u0018�aи"},"aiIntegration":{"title":"AI ин�\u0018�aег�\u0018�\u001a�а�\u0018 и�\u0018�","desc":"Ча�\u0018�aбо�\u0018�a за в�\u0018`п�\u0018�\u001a�о�\u0018�и и по�\u0018�aен�\u0018 иални клиен�\u0018�aи"},"socialMedia":{"title":"Со�\u0018 иални медии","desc":"Св�\u0018`�\u0018�\u001a�зан �\u0018�\u0019еб�\u0018�ай�\u0018�a + Instagram/Meta"},"socialAds":{"title":"Со�\u0018 иални �\u0018�\u001a�еклами","desc":"Целена�\u0018�о�\u0018!ена �\u0018�\u001a�еклама �\u0018� изме�\u0018�\u001a�ими �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи"}},"trustTitle":"�\u001dове�\u0018�\u001a�ие �\u0018� конк�\u0018�\u001a�е�\u0018�aни �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи","trustDesc1":"о�\u00180е за�\u0018�вки за кон�\u0018�aак�\u0018�a за 60 дни.","trustDesc2":"по-ни�\u0018�ка �\u0018 ена на по�\u0018�aен�\u0018 иален клиен�\u0018�a �\u0018�лед ко�\u0018�\u001a�ек�\u0018 и�\u0018� на п�\u0018�\u001a�о�\u0018�лед�\u0018�ване�\u0018�aо.","trustDesc3":"�\u0018��\u0018�\u001a�едно в�\u0018�\u001a�еме за за�\u0018�\u001a�еждане на мобилно �\u0018�\u0019�\u0018��\u0018�a�\u0018�\u001a�ой�\u0018��\u0018�aво.","faqTitle":"Ч��\u001d��\"","faq":{"q1":"�aолко б�\u0018`�\u0018�\u001a�зо може�\u0018�aе да запо�\u0018!не�\u0018�aе?","a1":"�~бикновено запо�\u0018!ваме в �\u0018�\u001a�амки�\u0018�aе на 3-5 �\u0018�\u001a�або�\u0018�aни дни. ��\"еднага �\u0018�лед ва�\u0018� а�\u0018�aа за�\u0018�вка �\u00180е пол�\u0018�\u0019�\u0018!и�\u0018�aе к�\u0018�\u001a�а�\u0018�a�\u0018`к план �\u0018� п�\u0018`�\u0018�\u001a�ви�\u0018�aе �\u0018��\u0018�a�\u0018`пки.","q2":"�~�\u0018�a какво �\u0018�е н�\u0018�\u0019жда�\u0018� ка�\u0018�aо клиен�\u0018�a в на�\u0018!ало�\u0018�aо?","a2":"Само о�\u0018�новна ин�\u0018�~о�\u0018�\u001a�ма�\u0018 и�\u0018� за ва�\u0018� а�\u0018�aа о�\u0018�~е�\u0018�\u001a��\u0018�aа, �\u0018 елева г�\u0018�\u001a��\u0018�\u0019па и канали за кон�\u0018�aак�\u0018�a. След �\u0018�aова �\u00180е ви помогнем �\u0018��\u0018`�\u0018� �\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019к�\u0018�a�\u0018�\u0019�\u0018�\u001a�а�\u0018�aа, �\u0018�aек�\u0018��\u0018�aове�\u0018�aе и п�\u0018�\u001a�ио�\u0018�\u001a�и�\u0018�aе�\u0018�aи�\u0018�aе.","q3":"�aак �\u0018�\u001a�або�\u0018�aи �\u0018��\u0018`�\u0018�a�\u0018�\u001a��\u0018�\u0019дни�\u0018!е�\u0018��\u0018�aво�\u0018�aо?","a3":"Рабо�\u0018�aим на к�\u0018�\u001a�а�\u0018�aки е�\u0018�aапи: кон�\u0018 еп�\u0018 и�\u0018�, дизайн, �\u0018�\u001a�еализа�\u0018 и�\u0018�, �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане. Ще пол�\u0018�\u0019�\u0018!ава�\u0018�aе �\u0018��\u0018�ни ак�\u0018�a�\u0018�\u0019ализа�\u0018 ии, �\u0018�aака �\u0018!е винаги да знае�\u0018�aе какво �\u0018�е �\u0018�л�\u0018�\u0019�\u0018!ва по-на�\u0018�aа�\u0018�a�\u0018`к.","q4":"Това под�\u0018&од�\u0018��\u00180о ли е за малки п�\u0018�\u001a�едп�\u0018�\u001a�и�\u0018��\u0018�aи�\u0018�?","a4":"�\u001dа. На�\u0018� и�\u0018�aе паке�\u0018�aи �\u0018�а �\u0018��\u0018`зна�\u0018�aелно п�\u0018�\u001a�едназна�\u0018!ени за ме�\u0018��\u0018�aни �\u0018�~и�\u0018�\u001a�ми: �\u0018��\u0018�ни �\u0018 ени, б�\u0018`�\u0018�\u001a�з �\u0018��\u0018�aа�\u0018�\u001a��\u0018�a и �\u0018�~ок�\u0018�\u0019�\u0018� в�\u0018`�\u0018�\u001a��\u0018&�\u0018�\u0019 �\u0018�\u001a�еални запи�\u0018�aвани�\u0018�, вме�\u0018��\u0018�aо �\u0018�амо в�\u0018`�\u0018�\u001a��\u0018&�\u0018�\u0019 оп�\u0018�aика.","q5":"�aакво �\u0018�е �\u0018�л�\u0018�\u0019�\u0018!ва �\u0018�лед �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане�\u0018�aо?","a5":"След �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане�\u0018�aо ние п�\u0018�\u001a�ове�\u0018�\u001a��\u0018�ваме данни�\u0018�aе, подоб�\u0018�\u001a��\u0018�ваме �\u0018�aо�\u0018!ки�\u0018�aе за п�\u0018�\u001a�еоб�\u0018�\u001a�аз�\u0018�\u0019ване и ви подк�\u0018�\u001a�еп�\u0018�ме �\u0018� �\u0018�~ина на�\u0018��\u0018�a�\u0018�\u001a�ойка, �\u0018�aака �\u0018!е �\u0018�ай�\u0018�a�\u0018`�\u0018�a да �\u0018�\u001a�або�\u0018�aи по-доб�\u0018�\u001a�е в д�\u0018`лго�\u0018��\u0018�\u001a�о�\u0018!ен план.","desc":"Отговори на чести въпроси за срок, цена, стартиране и последваща поддръжка."},"hero":{"bento":{"speed":{"label":"Geschwindigkeit","value":"90+ Lighthouse"},"seo":{"label":"SEO","value":"Technisches Fundament"},"leads":{"label":"Anfragen","value":"Klare CTA und Formulare"},"support":{"label":"Support","value":"Nach dem Launch"}}},"partnersSection":{"title":"Предимства и посоки","desc":"Welche Aufgaben wir abdecken und für welche lokalen Unternehmen wir am häufigsten Websites und Lead-Funnels umsetzen."},"marquee":{"aria":"Branchen","title":"Ниши, с които работим","desc":"Wählen Sie eine Richtung und sehen Sie passende Stilbeispiele. So bauen wir schneller ein präzises Angebot für Ihr Unternehmen.","items":{"handwerk":"Handwerk","praxen":"Praxen","werkstaetten":"Werkstätten","gastronomie":"Gastronomie","beauty":"Beauty","immobilien":"Immobilien","kanzlei":"Kanzlei","fitness":"Fitness","reinigung":"Reinigung","transport":"Transport","coaching":"Coaching","bildung":"Bildung"}},"process":{"title":"Как работим","desc":"Ein transparenter Prozess ohne unnötige Schritte: vom kurzen Briefing bis zu Launch und Optimierung mit klaren Deadlines.","aria":"Projektphasen","stage":"Phase","nav":{"prev":"Zurück","next":"Weiter"},"steps":{"s1":{"title":"15-Minuten-Call","text":"Wir klären Aufgabe, KPI und Deadline und stimmen sofort das Launch-Format ab."},"s2":{"title":"Prototyp in 48h","text":"Wir zeigen Seitenstruktur, CTA und Lead-Flow vor der Entwicklung."},"s3":{"title":"Entwicklung in 7-14 Tagen","text":"Umsetzung, SEO-Basis, Integrationen und Analytics ohne unnötigen Overhead."},"s4":{"title":"Launch und Optimierung","text":"Wir gehen live, prüfen Conversion und liefern einen 30-Tage-Verbesserungsplan."}}},"projects":{"eyebrow":"Подбрани демо проекти","title":"Подбрани сайтове за локален бизнес","desc":"Тези демо проекти показват как изграждам сайтове за реален локален бизнес: ясно, балансирано и с фокус върху бърз контакт.","benefitLabel":"Полза за бизнеса","cta":{"livePreview":"Отвори демо","github":"GitHub","moreOnGithub":"Още проекти в GitHub"},"tags":{"localLeads":"Локални заявки","services":"Услуги","fastContact":"Бърз контакт","booking":"Записване","faq":"Чести въпроси","onePageWebsite":"Едностраничен сайт","trust":"Доверие"},"items":{"handwerk":{"title":"Сайт за отопление, ВиК и термопомпи","description":"Ясен сервизен сайт за локална компания. Посетителят веднага вижда какви услуги предлагате, къде работите и как може бързо да се свърже с вас.","benefit":"Помага по-бързо да получавате обаждания и заявки от хора, които вече търсят майстор."},"autoWorkshop":{"title":"Сайт за автосервиз","description":"Ясна сервизна страница с услуги, чести въпроси и бърз контакт. Без претоварване и без излишни кликове.","benefit":"Помага да превръщате посетителите в записвания и запитвания, вместо да ги губите след първото посещение."},"singlePageBeautySalon":{"title":"Сайт за салон за красота","description":"Визуално силен едностраничен сайт за представяне на услуги, изграждане на доверие и бързо записване на клиенти.","benefit":"Помага да създадете доверие още от първия екран и да увеличите броя на записванията."}}},"configurator":{"title":"Конфигуратор на оферта","desc":"Wählen Sie Projektparameter und erhalten Sie einen Startpreis sowie passende Support-Tarife.","labels":{"goal":"Ziel","integrations":"Integrationen","ads":"Werbung","term":"Zeitrahmen","content":"Content-Level","languages":"Sprachen","hosting":"Hosting","domain":"Domain","pages":"Seiten","seo":"SEO"},"options":{"common":{"other":"Andere"},"goal":{"leads":"Leads","calls":"Anrufe","booking":"Buchungen"},"integrations":{"booking":"Buchung","crm":"CRM","chat":"Chat","payments":"Zahlungen"},"ads":{"none":"Ohne Werbung","meta":"Meta","google":"Google"},"term":{"up_to_7":"Bis 1 Woche","from_7_to_14":"7-14 Tage","from_14_to_21":"14-21 Tage","from_21_to_30":"21-30 Tage"},"content":{"has":"Texte vorhanden","copy":"Copywriting nötig"},"languages":{"basic":"1 Sprache","multi":"2+ Sprachen"},"hosting":{"shared":"Shared Hosting","vps":"VPS","managed":"Managed Hosting"},"domain":{"new_domain":"Neue Domain","existing_domain":"Domain vorhanden","transfer":"Domain-Transfer"},"pages":{"one":"1 Seite","up_to_3":"Bis 3 Seiten","five_plus":"5+ Seiten"},"seo":{"base":"SEO Base","extended":"SEO Extended"}},"reset":"Alles zurücksetzen","empty":"Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.","recommended":"Empfohlen:","pack":{"starter":"START","business":"PLUS","pro":"BUSINESS"},"launchPrice":"Startpreis:","supportMonthly":"Допълнителна месечна поддръжка след покупка, без гарантиран час","supportYearly":"Абонамент за сайт (изграждане и хостинг)","cta":"Kontaktanfrage und exakter Kostenvoranschlag","bullets":{"prototype":"Prototyp und Struktur mit Fokus auf Anfragen","goal":"Ziele: {{value}}","integrations":"Integrationen: {{value}}","term":"Zeitrahmen: {{value}}","hosting":"Hosting: {{value}}","domain":"Domain: {{value}}","pages":"Seiten: {{value}}","analytics":"GA4 und Event-Tracking für Formulare/Kontakte","copy_true":"Unterstützung bei Texten und Offer","copy_false":"Wir arbeiten mit Ihren vorhandenen Texten","market_note":"Orientierungspreis unter marktüblichem Niveau für kleine Unternehmen"},"brief":{"title":"Brief aus dem Angebots-Konfigurator:","goal":"Ziel: {{value}}","integrations":"Integrationen: {{value}}","ads":"Werbung: {{value}}","term":"Zeitrahmen: {{value}}","content":"Content: {{value}}","languages":"Sprachen: {{value}}","hosting":"Hosting: {{value}}","domain":"Domain: {{value}}","pages":"Seiten: {{value}}","seo":"SEO: {{value}}","launch_price":"Startpreis: {{value}}","support_monthly":"Support / Monat: {{value}}","support_yearly":"Support / Jahr (-30%): {{value}}"},"websiteAboLabel":"Абонамент за сайт (изграждане и хостинг)","aboSetup":"Еднократна настройка","aboChanges":"{{minutes}} минути месечно за актуализация на съдържание и проверки","aboIncludes":"Абонаментът включва изграждане на сайта, стандартен хостинг, един наличен .de домейн и техническа поддръжка","aboAfterYear":"След 12 месеца абонаментът се прекратява месечно. Хостингът и поддръжката спират с договора; домейнът и клиентското съдържание могат да се прехвърлят.","aboPurchase":"При еднократна покупка клиентът плаща сам домейн и хостинг или избира допълнителна поддръжка.","aboHourPolicy":"Всеки месец отделяме един час за сайта, гъвкаво (напр. 3 × 20 минути). Ако няма промени, правим технически проверки и преглед на съдържанието."},"trust":{"title":"Какво получавате за 14 дни","desc":"Konkrete Start-Ergebnisse: eine anfrageorientierte Website, eingerichtete Analytics und ein Plan für weiteres Wachstum.","deliverables":{"d1":{"title":"Prototyp in 48h","text":"Wir zeigen Struktur und CTA vor dem Coding, damit Entscheidungen planbar bleiben."},"d2":{"title":"Website für Anfragen","text":"Formular, Anruf, Messenger und mobile Version für schnelle Kontaktaufnahme."},"d3":{"title":"Analytics und Tracking","text":"GA4 plus Events, damit sichtbar wird, wo Anfragen entstehen."},"d4":{"title":"30-Tage-Optimierungsplan","text":"Klare nächste Schritte zur Conversion-Steigerung nach Launch."}}},"aiAssistantWorkflow":{"header":{"eyebrow":"AI BUSINESS AUTOMATION","title":"Как работи вашият AI асистент","kicker":"Два пътя, една цел: нито едно запитване не се губи.","description":"Запитване от сайта или пропуснато обаждане - AI асистентът записва заявката, уточнява детайлите и подготвя следващата стъпка."},"flows":{"website":{"label":"Website flow","title":"Запитване от сайта","description":"Формуляр или имейл се превръща в ясна следваща стъпка.","steps":{"request":{"title":"Запитването пристига","description":"Формуляр или имейл."},"reaction":{"title":"AI реагира","description":"Заявката се разпознава."},"callback":{"title":"Обратно обаждане","description":"AI може да се свърже."},"details":{"title":"Уточняване на детайли","description":"Проблем, място, желан час."},"calendar":{"title":"Проверка на календар","description":"Търсене на свободни часове."},"result":{"title":"Подготовка на среща","description":"Следващата стъпка е готова."},"summary":{"title":"Обобщение","description":"Ясна информация за вас."}}},"missedCall":{"label":"Phone flow","title":"Пропуснато обаждане","description":"Неотговорено обаждане се превръща в подредена задача.","steps":{"start":{"title":"Клиентът звъни","description":"Постъпва ново обаждане."},"busy":{"title":"Никой не вдига","description":"Екипът е зает."},"forward":{"title":"Пренасочване","description":"Обаждането отива към AI."},"answer":{"title":"AI отговаря","description":"Клиентът е поздравен."},"details":{"title":"Записване на заявката","description":"Проблем и спешност."},"slot":{"title":"Намиране на час","description":"Търси се подходящ слот."},"task":{"title":"Създаване на задача","description":"Подготовка на обратно обаждане."},"summary":{"title":"Обобщение","description":"Всичко е видимо и подредено."}}}},"benefits":{"aria":"Ползи от AI асистента","items":{"lessMissed":"По-малко пропуснати запитвания","fasterCallbacks":"По-бързи обратни обаждания","structuredData":"Структурирани клиентски данни","fewerInterruptions":"По-малко прекъсвания","professionalImpression":"Професионално първо впечатление"}},"cta":"Заявете безплатна консултация","legal":"Забележка: Интеграциите с телефон, календар и CRM се настройват индивидуално. Защитата на данните, съгласието и техническите изисквания се проверяват според всяка компания."},"heroSupporting":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","heroPrimaryCta":"Безплатна консултация","heroPortfolioCta":"Вижте примери","heroTrustline":"Уебдизайн · SEO основа · Мобилна оптимизация · Контактна форма · Google Business","localSeo":{"audienceTitle":"Сайтове за местни компании","audienceLead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","industries":[{"title":"Уебдизайн Hildesheim","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания."},{"title":"SEO","text":"Уебдизайн · SEO основа · Мобилна оптимизация · Контактна форма · Google Business"},{"title":"Lead системи","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания."},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка."}],"industryCtaTitle":"Безплатна консултация","industryCtaText":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","industryCta":"Изпрати запитване","includedTitle":"Сайтове за местни компании","includedItems":["Hildesheim","SEO основа","ясни услуги","повече запитвания"],"includedCtaTitle":"Безплатна консултация","includedCtaText":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","includedCta":"Изпрати запитване","processTitle":"Услуги","processSteps":[["SEO основа","Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания."],["ясни услуги","За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания."],["повече запитвания","Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка."]],"processCtaTitle":"Безплатна консултация","processCtaText":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","processCta":"Изпрати запитване","whyTitle":"VS Web Studio","whyLead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","whyItems":["Hildesheim","SEO основа","ясни услуги","повече запитвания"]}},"services":{"h1":"Leistungen mit klarem Ergebnis und Zeitplan.","subtitle":"Wir bauen nicht nur Seiten, sondern einen funktionierenden Lead-Prozess.","cards":{"websites":{"title":"Websites","desc":"Inhalt: Positionierung, UX, technische Umsetzung, Tracking."},"webAppsAi":{"title":"Web-Apps & AI","desc":"Inhalt: interne Workflows, AI-Assistenten, Formulare, Prozesse."},"ads":{"title":"Ads & Auswertung","desc":"Kampagnenaufbau, Creatives, Conversion-Tracking."},"social":{"title":"Social Integration","desc":"Plattform-Integration, DM-Flows, Retargeting."}},"deliverablesTitle":"Deliverables","deliverables":{"i1":"Strategie-Call + klarer Umsetzungsplan","i2":"Design in responsiven Breakpoints","i3":"Technische Umsetzung + Performance","i4":"Formulare, Tracking, Analytics Dashboard"},"aiSocialAdsTitle":"AI, Social, Werbung","aiCards":{"ai":{"title":"KI-Integration","desc":"Chatbots, automatische Antworten, Lead-Priorisierung."},"social":{"title":"Social Media","desc":"Content-Module, Channel-VerknÒ¼pfung, Kontaktpfade."},"ads":{"title":"Social Ads","desc":"Meta/TikTok/LinkedIn Kampagnen mit Tracking."}},"ctaTitle":"Angebot erhalten","ctaButton":"Angebot erhalten"},"pricing":{"hero":{"titleLine1":"Website and Lead System","titleLine2":"za lokalni biznesi","titleLine3":"EUR 269","subtitle":"Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.","cta":"Bezplatna parva konsultatsiya","metrics":{"leadVolume":"Lead Volume","qualifiedLeads":"Qualified Leads","costPerLead":"Cost per Lead"},"funnel":{"traffic":"Traffic","landing":"Landing","leads":"Leads","crm":"CRM","sales":"Sales"}},"flow":{"title":"Lead System Potok","steps":{"traffic":"Traffic","landing":"Landing Page","capture":"Lead Capture","crm":"CRM","sales":"Sales"}},"packages":{"title":"Пакети и цени","badge":"Препоръчано","billing":{"monthly":"Месец","yearly":"Година"},"coreTitle":"База","plusTitle":"Допълнително","subscriptionTitle":"Абонамент за поддръжка","subscriptionIncludesTitle":"Включено","outcomeLabel":"Резултат:","starter":{"name":"START","desc":"Ясни пакети за уебсайт за малки фирми.","price":"EUR 269","range":"Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.","core":["Едностраничен сайт с до 5 секции","Контактна форма, ценоразпис и галерия","Адаптивен дизайн и базово SEO"],"plus":["Текстовете и снимките се предоставят от клиента","1 кръг корекции"],"outcome":"Ясни пакети за уебсайт за малки фирми."},"business":{"name":"PLUS","desc":"Ясни пакети за уебсайт за малки фирми.","price":"EUR 469","range":"Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.","core":["Сайт с до 5 страници","Контактна форма, ценоразпис и галерия","Адаптивен дизайн и базово SEO"],"plus":["Текстовете и снимките се предоставят от клиента","1 кръг корекции"],"outcome":"Ясни пакети за уебсайт за малки фирми."},"pro":{"name":"BUSINESS","desc":"Ясни пакети за уебсайт за малки фирми.","price":"EUR 769","range":"Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.","core":["Сайт с до 10 страници","Контактна форма, ценоразпис и галерия","Прости договорени интеграции и SEO структура"],"plus":["Текстовете и снимките се предоставят от клиента","2 кръга корекции"],"outcome":"Ясни пакети за уебсайт за малки фирми."},"subtitle":"Ясни пакети за уебсайт за малки фирми. Абонамент за сайт (изграждане и хостинг)","websiteCreationLabel":"Изработка на сайт","introOfferNote":"Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.","optionalSupportLabel":"Опционална поддръжка","websiteAboLabel":"Абонамент за сайт (изграждане и хостинг)","websiteAboIntro":"Изграждане и поддръжка в абонамента","aboIncludes":"Абонаментът включва изграждане на сайта, стандартен хостинг, един наличен .de домейн и техническа поддръжка","includedChanges":"{{minutes}} минути месечно за актуализация на съдържание и проверки","afterYear":"След 12 месеца абонаментът се прекратява месечно. Хостингът и поддръжката спират с договора; домейнът и клиентското съдържание могат да се прехвърлят.","purchaseNote":"При еднократна покупка клиентът плаща сам домейн и хостинг или избира допълнителна поддръжка.","maintenanceNote":"Допълнителна месечна поддръжка след покупка, без гарантиран час","maintenanceLabel":"Допълнителна месечна поддръжка след покупка, без гарантиран час","firstYearCost":"Обща цена за първите 12 месеца","includingSetup":"с включена първоначална настройка","perMonth":"месец","minimumTerm":"Минимален срок","months":"месеца","setupFee":"Еднократна настройка","aboHourPolicy":"Всеки месец отделяме един час за сайта, гъвкаво (напр. 3 × 20 минути). Ако няма промени, правим технически проверки и преглед на съдържанието."},"comparison":{"title":"Feature Comparison","yes":"Da","no":"-","headers":{"feature":"Feature","starter":"START","business":"PLUS","pro":"BUSINESS"},"rows":{"landing":"Адаптивен сайт","multi":"Многостраничен сайт","crm":"Контактна форма","ai":"Блог или новини","ads":"Разширено SEO","dashboard":"Галерия и услуги"}},"trust":{"title":"Doverie i ramka","delivery":{"title":"Delivery 7-14 days","desc":"Clear timeline with fixed approval steps."},"support":{"title":"Support after launch","desc":"Support for handover, team setup and fine-tuning."},"dsgvo":{"title":"DSGVO Tracking","desc":"Privacy-compliant measurement with consent setup."}},"final":{"title":"Startirajte s bezplatna parva konsultatsiya.","subtitle":"In 30 minutes we show the right package and build plan for your lead system.","cta":"Bezplatna parva konsultatsiya"}},"references":{"h1":"Ре�\u0018�~е�\u0018�\u001a�ен�\u0018 ии �\u0018� изме�\u0018�\u001a�им �\u0018�\u001a�а�\u0018��\u0018�aеж.","subtitle":"�xоказваме �\u0018��\u0018�но какво �\u0018�е е пови�\u0018� ило: запи�\u0018�aвани�\u0018�, �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии, обаждани�\u0018� и лийдове.","trustline":"��\"�\u0018�и�\u0018!ки показа�\u0018�aели �\u0018� кон�\u0018�aек�\u0018��\u0018�a: пе�\u0018�\u001a�иод и изме�\u0018�\u001a�ване.","filterTitle":"��Sзбе�\u0018�\u001a�е�\u0018�aе ни�\u0018� а","filterAria":"Фил�\u0018�a�\u0018`�\u0018�\u001a� по ни�\u0018� и","counter":"{{count}} под�\u0018&од�\u0018��\u00180и �\u0018�л�\u0018�\u0019�\u0018!а�\u0018�","growthByNiche":"Ра�\u0018��\u0018�aеж по �\u0018�ек�\u0018�aо�\u0018�\u001a�и","selectedCases":"��Sзб�\u0018�\u001a�ани �\u0018�л�\u0018�\u0019�\u0018!аи","challengeLabel":"��Sз�\u0018&одна �\u0018�и�\u0018�a�\u0018�\u0019а�\u0018 и�\u0018�","solutionLabel":"Ре�\u0018� ение","periodLabel":"�xе�\u0018�\u001a�иод","measurementLabel":"��Sзме�\u0018�\u001a�ване","emptyTitle":"Следва�\u00180и�\u0018��\u0018�a �\u0018�л�\u0018�\u0019�\u0018!ай за �\u0018�aази ни�\u0018� а �\u00180е б�\u0018`де добавен �\u0018�ко�\u0018�\u001a�о.","emptyText":"�xоказваме �\u0018�амо �\u0018�л�\u0018�\u0019�\u0018!аи �\u0018� надеждно изме�\u0018�\u001a�ване и �\u0018��\u0018�ен пе�\u0018�\u001a�иод.","beforeAfter":"�x�\u0018�\u001a�еди / След","before":"�x�\u0018�\u001a�еди","after":"След","beforeAlt":"��Sзглед п�\u0018�\u001a�еди","afterAlt":"��Sзглед �\u0018�лед","sliderAria":"�x�\u0018�\u001a�еме�\u0018��\u0018�aи �\u0018��\u0018�\u001a�авнение п�\u0018�\u001a�еди/�\u0018�лед","sliderHint":"�xл�\u0018`зне�\u0018�aе за �\u0018��\u0018�\u001a�авнение.","ctaTitle":"��S�\u0018�ка�\u0018�aе подобни �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи?","ctaText":"Анализи�\u0018�\u001a�аме �\u0018�aек�\u0018�\u0019�\u00180а�\u0018�aа ви �\u0018�и�\u0018�a�\u0018�\u0019а�\u0018 и�\u0018� и показваме �\u0018�\u001a�еали�\u0018��\u0018�aи�\u0018!ен план за 30-90 дни.","cta":"��\u001dа�\u0018�ве�\u0018�aе подобен п�\u0018�\u001a�оек�\u0018�a","filters":{"all":"��\"�\u0018�и�\u0018!ки"},"niches":{"handwerk":"Handwerk","praxen":"Praxen","werkstatt":"Werkstatt","gastronomie":"Gastronomie","beauty":"Beauty","immobilien":"Immobilien","kanzlei":"Kanzlei","fitnessPhysio":"Fitness/Physio","reinigung":"Reinigung","umzugTransport":"Umzug/Transport","coachingBeratung":"Coaching/Beratung","bildungKurse":"Bildung/Kurse"},"metrics":{"moreRequests":"�xове�\u0018!е запи�\u0018�aвани�\u0018�","moreAppointments":"�xове�\u0018!е запи�\u0018�ани �\u0018!а�\u0018�ове","moreCalls":"�xове�\u0018!е обаждани�\u0018�","moreReservations":"�xове�\u0018!е �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии","moreBookings":"�xове�\u0018!е �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии на �\u0018�\u0019�\u0018�л�\u0018�\u0019ги","moreLeads":"�xове�\u0018!е лийдове","moreIntroCalls":"�xове�\u0018!е п�\u0018`�\u0018�\u001a�ви�\u0018!ни �\u0018�\u001a�азгово�\u0018�\u001a�и","moreTrialSessions":"�xове�\u0018!е п�\u0018�\u001a�обни �\u0018�е�\u0018�ии","moreOffers":"�xове�\u0018!е запи�\u0018�aвани�\u0018� за о�\u0018�~е�\u0018�\u001a��\u0018�aа","moreQualifiedLeads":"�xове�\u0018!е квали�\u0018�~и�\u0018 и�\u0018�\u001a�ани лийдове","moreFirstContacts":"�xове�\u0018!е п�\u0018`�\u0018�\u001a�ви кон�\u0018�aак�\u0018�aи","moreCourseSignups":"�xове�\u0018!е запи�\u0018�вани�\u0018� за к�\u0018�\u0019�\u0018�\u001a��\u0018�ове","budgetEfficiency":"�\"�\u0018�~ек�\u0018�aивно�\u0018��\u0018�a на б�\u0018}дже�\u0018�aа","moreInteractions":"�xове�\u0018!е взаимодей�\u0018��\u0018�aви�\u0018�","moreLeadsPerBudget":"�xове�\u0018!е лийдове за �\u0018��\u0018`�\u00180и�\u0018� б�\u0018}дже�\u0018�a","moreConsultations":"�xове�\u0018!е кон�\u0018��\u0018�\u0019л�\u0018�aа�\u0018 ии"},"cases":{"c1":{"title":"��\"и�a �\u0018�~и�\u0018�\u001a�ма (�\u0018�\u001a�егион Ханове�\u0018�\u001a�)","challenge":"Тв�\u0018`�\u0018�\u001a�де малко запи�\u0018�aвани�\u0018� в�\u0018`п�\u0018�\u001a�еки доб�\u0018`�\u0018�\u001a� об�\u0018&ва�\u0018�a.","solution":"�x�\u0018�\u001a�е�\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019к�\u0018�a�\u0018�\u0019�\u0018�\u001a�и�\u0018�\u001a�ани �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и �\u0018�\u0019�\u0018�л�\u0018�\u0019ги, оп�\u0018�aимизи�\u0018�\u001a�ани CTA и ак�\u0018�aиви�\u0018�\u001a�ано п�\u0018�\u001a�о�\u0018�лед�\u0018�ване на кон�\u0018�aак�\u0018�aи�\u0018�aе."},"c2":{"title":"Физио�\u0018�aе�\u0018�\u001a�апев�\u0018�aи�\u0018!на п�\u0018�\u001a�ак�\u0018�aика (Хилде�\u0018��\u0018&айм)","challenge":"Тв�\u0018`�\u0018�\u001a�де малко онлайн запи�\u0018�вани�\u0018�.","solution":"�~п�\u0018�\u001a�о�\u0018��\u0018�aен по�\u0018�aок за запи�\u0018�ване, �\u0018�\u0019�\u0018�ко�\u0018�\u001a�ени мобилни �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и и �\u0018��\u0018�ни канали за кон�\u0018�aак�\u0018�a."},"c3":{"title":"Ав�\u0018�aо�\u0018�е�\u0018�\u001a�виз ка�\u0018�\u001a�о�\u0018�е�\u0018�\u001a�и�\u0018� (�\u0018�\u001a�айон Ха�\u0018�\u001a�б�\u0018�\u0019�\u0018�\u001a�г)","challenge":"��\u001cного кон�\u0018�aак�\u0018�aи, но малко под�\u0018&од�\u0018��\u00180и по�\u0018�\u001a��\u0018`�\u0018!ки.","solution":"�\u001dобавена квали�\u0018�~ика�\u0018 и�\u0018� на лийдове�\u0018�aе в�\u0018`в �\u0018�~о�\u0018�\u001a�ма�\u0018�aа и service landing page."},"c4":{"title":"Ре�\u0018��\u0018�aо�\u0018�\u001a�ан�\u0018�a (�\u001dолна Сак�\u0018�они�\u0018�)","challenge":"��\u001cалко �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии п�\u0018�\u001a�ез делни�\u0018!ни дни.","solution":"�~п�\u0018�\u001a�о�\u0018��\u0018�aен п�\u0018�\u001a�о�\u0018 е�\u0018� на �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 и�\u0018� и �\u0018�\u001a�е�\u0018��\u0018�aа�\u0018�\u001a��\u0018�a на локални�\u0018�aе кампании."},"c5":{"title":"Аген�\u0018 и�\u0018� за имо�\u0018�aи (�\u001dолна Сак�\u0018�они�\u0018�)","challenge":"��\u001cалко квали�\u0018�~и�\u0018 и�\u0018�\u001a�ани лийдове о�\u0018�a �\u0018�об�\u0018��\u0018�aвени�\u0018 и.","solution":"С�\u0018�a�\u0018�\u001a�ани�\u0018 и за имо�\u0018�aи �\u0018�по�\u0018�\u001a�ед �\u0018�a�\u0018`�\u0018�\u001a��\u0018�е�\u00180о�\u0018�aо наме�\u0018�\u001a�ение и �\u0018��\u0018`к�\u0018�\u001a�а�\u0018�aен п�\u0018`�\u0018�a за запи�\u0018�aване."},"c6":{"title":"�\u001dан�\u0018`�\u0018!на кан�\u0018�aо�\u0018�\u001a�а (�\u0018�\u001a�егион Ханове�\u0018�\u001a�)","challenge":"Ни�\u0018�ка конве�\u0018�\u001a��\u0018�и�\u0018� на �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и�\u0018�aе �\u0018�\u0019�\u0018�л�\u0018�\u0019ги.","solution":"�~п�\u0018�\u001a�о�\u0018��\u0018�aено �\u0018��\u0018`д�\u0018`�\u0018�\u001a�жание, добавени елемен�\u0018�aи на дове�\u0018�\u001a�ие и под�\u0018!е�\u0018�\u001a��\u0018�aан п�\u0018`�\u0018�\u001a�ви кон�\u0018�aак�\u0018�a."}},"performanceDashboard":"Табло за е�\u0018�~ек�\u0018�aивно�\u0018��\u0018�a","growthCurve90":"90-дневна к�\u0018�\u001a�ива на �\u0018�\u001a�а�\u0018��\u0018�aеж","growthChartAria":"��S�\u0018�\u001a�а�\u0018�~ика на �\u0018�\u001a�а�\u0018��\u0018�aежа","resultLabel":"Рез�\u0018�\u0019л�\u0018�aа�\u0018�a","trendAria":"Тенден�\u0018 и�\u0018�: {{niche}}","compareGraphAria":"��S�\u0018�\u001a�а�\u0018�~ика п�\u0018�\u001a�еди и �\u0018�лед","dayLabel":"�\u001dен {{day}}","beforeLegend":"�x�\u0018�\u001a�еди: �\u0018�лаба динамика","afterLegend":"След: �\u0018��\u0018�aабилен �\u0018�\u001a�а�\u0018��\u0018�aеж","filterGroups":{"all":"��\"�\u0018�и�\u0018!ки","localServices":"�:окални �\u0018�\u0019�\u0018�л�\u0018�\u0019ги","healthBeauty":"��\u001dд�\u0018�\u001a�аве и к�\u0018�\u001a�а�\u0018�о�\u0018�aа","professional":"�x�\u0018�\u001a�о�\u0018�~е�\u0018�ионални"},"kpis":{"traffic":"Т�\u0018�\u001a�а�\u0018�~ик","leads":"�:ийдове","conversion":"�aонве�\u0018�\u001a��\u0018�и�\u0018�"},"daysUnit":"дни"},"about":{"h1":"Ò�\u001cber uns","subtitle":"Wir sind ein kleines Umsetzungsteam fÒ¼r lokale Unternehmen.","cards":{"work":{"title":"Wie wir arbeiten","desc":"Kurze Wege, klare Verantwortungen."},"ai":{"title":"AI First","desc":"Automationen dort, wo sie Zeit sparen."},"leads":{"title":"Lead Focus","desc":"Design und Marketing arbeiten zusammen."}},"ctaTitle":"Kontakt","photoPlaceholder":"Foto: PortrÒ¤t des GrÒ¼nders von VS Web Studio (Vladyslav)","photoCaption":"Vladyslav, GrÒ¼nder von VS Web Studio. Hildesheim.","photoAlt":"Vladyslav, Webentwickler von VS Web Studio aus Hildesheim","geo":{"local":"Wir arbeiten hier: Hildesheim","region":"Hauptregion: Niedersachsen","country":"MÒ¶glich: ganz Deutschland"},"intro1":"Ich bin Vladyslav, GrÒ¼nder von VS Web Studio. Ich arbeite aus Hildesheim und unterstÒ¼tze zuerst Unternehmen direkt in der Stadt und Umgebung. ZusÒ¤tzlich betreue ich Projekte in ganz Niedersachsen und bei Bedarf in ganz Deutschland.","intro2":"Mein Ziel ist einfach: nicht nur eine schÒ¶ne Website, sondern eine Website, die verkauft und neue Kunden bringt. Deshalb fokussieren wir Struktur, Geschwindigkeit, Vertrauen, Tracking und klare Kontaktwege (Anruf, Formular, Messenger, Termin).","intro3":"Wir sind ein kleines Team mit bewÒ¤hrten Partnern (Design, Content, Werbung). Dadurch arbeiten wir schnell, ohne unnÒ¶tige BÒ¼rokratie, und bringen Projekte bis zum Ergebnis.","localPriority":"Hildesheim ist unser Fokus: Lokale Betriebe brauchen schnelle Kommunikation und ein echtes VerstÒ¤ndnis fÒ¼r den Markt vor Ort.","miniFactsTitle":"Was wir konkret machen","miniFacts":{"i1":"Klare Schritte ohne Fachchinesisch","i2":"Transparente Updates in jeder Projektphase","i3":"Launch und laufende Optimierung nach Daten"},"whatYouGetTitle":"Was Sie konkret erhalten","whatYouGet":{"i1":"Eine schnelle Website, die auf dem Smartphone sauber funktioniert","i2":"Klare Seitenstruktur mit starken CTA-Elementen","i3":"Eingerichtetes Tracking, damit Sie die Quellen Ihrer Anfragen sehen","i4":"Automationen, die Zeit sparen und die Conversion erhÒ¶hen"},"contactTitle":"Kontakt","contactText":"Schreiben Sie uns, welches GeschÒ¤ft Sie in Hildesheim oder der Region haben und was verbessert werden soll (Anfragen, Werbung, Website). Sie erhalten einen klaren Plan mit Zeitrahmen.","contactButton":"Projekt anfragen"},"contact":{"h1":"Контакт и запитване за вашия проект","responseTime":"Текущо време за отговор:","quickContacts":"Бързи контакти","form":{"name":"Име","business":"Бизнес","need":"От какво точно имате нужда?","submit":"Изпрати запитване"}},"blog":{"h1":"Blog / Insights","subtitle":"Artikel zu Website, Leads, SEO, Ads und Automationen.","cards":{"c1":"AI-Workflows im Website Funnel","c2":"Social-Prozesse ohne Chaos","c3":"Social Ads mit sauberem Tracking","c4":"Automationen fÒ¼r Erstkontakt"},"leadMagnet":"Lead Magnet","emailPlaceholder":"E-Mail fÒ¼r den Guide","getGuide":"Guide erhalten"},"niche":{"handwerker":{"h1":"Websites fÒ¼r Handwerker: mehr passende Anfragen.","p":"Klare Leistungen, lokale Sichtbarkeit, einfache Kontaktwege."},"praxis":{"h1":"Websites fÒ¼r Praxen: weniger RÒ¼ckfragen, mehr Terminanfragen.","p":"Patientenfreundliche Struktur und klarer Online-Erstkontakt."},"werkstatt":{"h1":"Websites fÒ¼r WerkstÒ¤tten: planbare Leads statt Zufall.","p":"Service-orientierte Seiten mit messbarer Conversion."}},"legal":{"impressum":{"h1":"Impressum","subtitle":"Angaben gemÒ¤ÒŸ �\u001a§ 5 TMG.","l1":"VS Studio","l2":"MusterstraÒŸe 10, 10115 Berlin, Deutschland","l3":"E-Mail: kontakt@vs-web-studio.de","l4":"Telefon: +49 30 1234567","l5":"Vertreten durch: Vladyslav"},"datenschutz":{"h1":"DatenschutzerklÒ¤rung","subtitle":"Kurzinformation zur Verarbeitung personenbezogener Daten.","l1":"Wir verarbeiten Daten nur zweckgebunden (Kontaktanfragen, Angebotserstellung, Statistik).","l2":"Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO.","l3":"Betroffene Rechte: Auskunft, Berichtigung, LÒ¶schung, EinschrÒ¤nkung, Widerspruch.","l4":"Kontakt fÒ¼r Datenschutz: datenschutz@vs-web-studio.de"},"agb":{"h1":"AGB","subtitle":"Optionale allgemeine GeschÒ¤ftsbedingungen.","l1":"Leistungen werden gemÒ¤ÒŸ Angebot und vereinbartem Umfang erbracht.","l2":"Zahlungsbedingungen, Nutzungsrechte und GewÒ¤hrleistung richten sich nach dem Vertrag."},"cookies":{"h1":"Cookie-Hinweise","subtitle":"Informationen zu eingesetzten Cookies und Messdiensten.","l1":"Technisch notwendige Cookies sichern die FunktionalitÒ¤t der Website.","l2":"Optionale Analyse-Cookies helfen bei der Optimierung von Inhalten und Kampagnen."}},"alert":{"success":"Erfolg! Deine Anfrage wurde gesendet.","error":"Fehler! Bitte versuche es spaeter erneut."},"contact2":{"form":{"success":"Danke! Wir melden uns bald bei dir.","error":"Senden fehlgeschlagen. Bitte erneut versuchen."}},"feedback2":{"form":{"success":"Danke für dein Feedback!","error":"Feedback konnte nicht gesendet werden."}},"aboutPage":{"heroEyebrow":"VS Studio | Hildesheim | Niedersachsen | Германия","heroTitleLine1":"Уебсайтове и","heroTitleLine2":"lead системи","heroTitleLine3":"за локален бизнес","heroTitleLine4":"в Hildesheim","heroSubtitle":"Повече качествени запитвания чрез бързи сайтове, ясни пътища за контакт и измерим маркетинг.","heroTrustline":"Локално в Hildesheim. Стратегически в Niedersachsen. Приложимо в цяла Германия.","primaryCta":"Безплатен анализ на сайт","section":{"about":"За нас","localAdvantages":"Локални предимства","how":"Как работим","value":"Стойност","trust":"Доверие"},"blocks":{"who":{"title":"За локален бизнес","text":"Уебсайтове, lead системи и маркетинг за компании, които искат предвидимо повече запитвания."},"focus":{"title":"Една система вместо отделни решения","text":"Сайтът, каналите за контакт, кампаниите и tracking-ът работят като един ясен процес."},"locality":{"title":"Локалната близост като предимство","subtitle":"Бърза координация, ясни приоритети и измерими резултати.","text1":"Работим директно с локални компании без дълги агентски вериги и излишна бюрокрация.","i1":"Директна комуникация без посредници","i2":"Бързо изпълнение вместо дълги съгласувания","i3":"Разбиране за локални пазари и бюджети","text2":"Решенията се вземат по-бързо, а проектите не висят със седмици в одобрения.","text3":"Това спестява време, намалява разходите и ускорява резултатите.","text4":"Познаваме реалността на малкия и средния бизнес: ограничени бюджети, малко време и нужда от ясен резултат.","text5":"Затова работим прагматично и структурирано - от анализа до оптимизацията."}},"photoAlt":"Владислав, основател на VS Web Studio от Hildesheim","photoCaption":"Владислав - основател на VS Web Studio","photoFacts":{"f1":"Фокус: локален бизнес","f2":"Локация: Hildesheim","f3":"Проекти: в цяла Германия"},"geo":{"local":"Hildesheim","region":"Niedersachsen","country":"В цяла Германия"},"localPriority":"Кратки пътища. Ясни приоритети. Фокус върху резултата.","how":{"s1":{"title":"1. Разбираме","text":"Анализираме аудиторията, офертата и пазара."},"s2":{"title":"2. Изпълняваме","text":"Пускаме сайта, lead системата и кампаниите."},"s3":{"title":"3. Оптимизираме","text":"Анализираме данните и подобряваме резултатите."}},"cards":{"work":{"title":"Ясни процеси","desc":"Кратки пътища. Ясна отговорност."},"ai":{"title":"AI First","desc":"Автоматизация там, където спестява време."},"leads":{"title":"Фокус върху lead-ите","desc":"Дизайнът и маркетингът работят заедно."}},"results":{"title":"Какво получават клиентите","i1":"Бърз сайт, който работи добре на всеки смартфон","i2":"Ясни начини за контакт: обаждане, форма, записване","i3":"Измерими запитвания с tracking и маркетингови данни"},"trust":{"projects":{"label":"Брой проекти","value":"120+","text":"Сайтове, lead funnel-и и relaunch проекти."},"industries":{"label":"Ниши","value":"12","text":"Занаятчии, практики, гастрономия, beauty, образование и локални услуги."},"focus":{"label":"Фокус","value":"Локално + Измеримо","text":"Hildesheim, Niedersachsen и Германия с ясен lead фокус."}},"cta":{"title":"Готови ли сте за предвидими запитвания?","text":"В безплатния първи разговор ще покажем най-силните лостове за вашия сайт, lead процеси и реклама."},"visual":{"productBadge":"Lead System","flowLabel":"Поток","flowValue":"От before към система и резултат","before":{"label":"Преди","title":"Много кликове, малко яснота","i1":"Бавни страници","i2":"Неясни пътища за контакт","i3":"Нечисти данни"},"system":{"label":"Система","phoneBadge":"Сайт","cta":"Заяви среща","pill1":"Сайт","pill2":"Контакт","pill3":"Tracking"},"result":{"label":"Резултат","title":"Квалифицирани запитвания","text":"Измерими, по-бързо обработвани и ясно видими във funnel-а."},"anchor":{"label":"Резултат","value":"Повече квалифицирани запитвания вместо само трафик"}}},"seoLanding":{"signalsAria":"Области на услугите","signals":["Hildesheim","SEO основа","ясни услуги","повече запитвания"],"finalCta":{"title":"Безплатна консултация","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","button":"Изпрати запитване"},"pages":{"webdesign-hildesheim":{"eyebrow":"Уебдизайн Hildesheim","h1":"Уебдизайн Hildesheim за местни компании","lead":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]},"website-erstellen-lassen":{"eyebrow":"Уебдизайн Hildesheim","h1":"Уебдизайн Hildesheim","lead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]},"seo-hildesheim":{"eyebrow":"SEO Hildesheim","h1":"SEO Hildesheim","lead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]},"lead-systeme":{"eyebrow":"Lead системи","h1":"Lead системи","lead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]},"websites-fuer-handwerker":{"eyebrow":"Уебдизайн Hildesheim","h1":"Уебдизайн Hildesheim","lead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]},"faq":{"eyebrow":"FAQ","h1":"Често задавани въпроси","lead":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","cta":"Безплатна консултация","sections":[{"title":"ясни услуги","text":"Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.","points":["SEO основа","ясни услуги","повече запитвания"]},{"title":"Услуги","text":"За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.","points":["Уебдизайн Hildesheim","SEO","Lead системи"]},{"title":"Контакт","text":"Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.","points":["Изпрати запитване","Безплатна консултация","Онлайн в цяла Германия"]}]}}},"portfolioPage":{"hero":{"imageAlt":"Уебсайтовете са само началото. Изграждам свързани дигитални системи — от CRM и автоматизация на лийдове до социални мрежи, AI ботове и интелигентни клиентски процеси.","eyebrow":"Hildesheim · Digital Growth Portfolio","title":"Дигитални решения, които превръщат","accent":"вниманието в растеж.","description":"Уебсайтовете са само началото. Изграждам свързани дигитални системи — от CRM и автоматизация на лийдове до социални мрежи, AI ботове и интелигентни клиентски процеси.","primary":"Вижте 10 проекта","secondary":"Обсъдете решение","scroll":"↓","stats":{"projects":"реални проекта","areas":"области на решения","goal":"цел: повече клиенти"}},"industries":{"aria":"Industries we want to support digitally","label":"Създаваме решения за тези сфери","note":"Примерни целеви сфери — без твърдение за съществуващи клиентски отношения.","items":{"handwerk":"Handwerk","practices":"Praxen","workshops":"Werkstätten","gastronomy":"Gastronomie","beauty":"Beauty","realEstate":"Immobilien","lawFirms":"Kanzlei","fitness":"Fitness","coaching":"Coaching","retail":"��\u001cе�\u0018��\u0018�aни �\u0018�\u0019�\u0018�л�\u0018�\u0019ги"}},"projects":{"eyebrow":"Selected work / 2025—2026","title":"Опит, който се вижда.","description":"Подбрани реални проекти от моя GitHub с активен сайт, код, целева аудитория, задача и конкретна бизнес стойност.","previewAlt":"Опит, който се вижда.: {{title}}","impact":"Бизнес ефект","live":"Активен проект","source":"GitHub","github":"GitHub","items":{"handwerk":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"workshop":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"beauty":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"studio":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"sabsus":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"airtexno":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"srm":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"meterflow":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"healthai":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."},"photography":{"sector":"Активен проект","description":"Дигитално решение, проектирано и разработено за реален бизнес сценарий.","impact":"Опростява пътя на клиента и помага на екипа да работи по-ефективно."}}},"capabilities":{"eyebrow":"Beyond websites","title":"Една дигитална система вместо отделни инструменти.","intro":"Всяко решение започва с вашите процеси, клиенти и ясна бизнес цел.","items":{"websites":{"title":"Уебсайтове за конверсии","description":"Уточняваме цели, аудитория, услуги, съдържание и желани запитвания, след което изграждаме структура, прототип, responsive разработка, форми, анализи, тестове и пускане."},"crm":{"title":"CRM и потоци от лийдове","description":"CRM събира контакти, запитвания, задачи, оферти и последващи действия на едно място, за да не се губят информация и възможности."},"ai":{"title":"AI агенти и чатботове","description":"Отговарят на въпроси, квалифицират лийдове, записват часове и помагат на клиентите в сайта, WhatsApp и други канали с предаване към човек."},"social":{"title":"Системи за социални мрежи","description":"Подреждаме профили, съдържателен план, одобрение и публикуване, свързваме кампании с landing страници и интегрираме ботове за чести въпроси."},"automation":{"title":"Бизнес автоматизация","description":"Свързваме форми, имейл, календари, CRM, фактури и известия, така че данните да се движат автоматично и рутинната работа да намалее."},"analytics":{"title":"Анализи и растеж","description":"Настройваме събития, табла и отчети, които показват кои канали и процеси носят запитвания, продажби и растеж."}}},"cta":{"eyebrow":"От Хилдесхайм до вашия бизнес","title":"Какво трябва да работи автоматично във вашата компания?","description":"Започваме от целта, а не от инструмента: по-подходящи клиенти, по-малко рутина и система, която расте с компанията.","button":"Безплатна първа консултация"}}}
+{
+  "languages": {
+    "de": "Deutsch",
+    "uk": "Українська",
+    "tr": "Türkçe",
+    "ar": "العربية",
+    "pl": "Polski",
+    "ku": "Kurmancî",
+    "fa": "فارسی",
+    "it": "Italiano",
+    "es": "Español",
+    "el": "Ελληνικά",
+    "ro": "Rom�n\u0003",
+    "bg": "Български"
+  },
+  "common": {
+    "projectRequest": "�xои�\u0018�кай�\u0018�aе п�\u0018�\u001a�оек�\u0018�a",
+    "viewPrices": "��\"иж�\u0018�aе �\u0018 ени�\u0018�aе",
+    "cancel": "�~�\u0018�aказ"
+  },
+  "header": {
+    "menu": "��\u001cен�\u0018}",
+    "menuAria": "�~�\u0018�aво�\u0018�\u001a�е�\u0018�aе мен�\u0018}�\u0018�aо за навига�\u0018 и�\u0018�",
+    "services": "У�\u0018�л�\u0018�\u0019ги",
+    "preise": "�\u0018 ени",
+    "referenzen": "Ре�\u0018�~е�\u0018�\u001a�ен�\u0018 ии",
+    "ueberUns": "��\u001dа на�\u0018�",
+    "kontakt": "�aон�\u0018�aак�\u0018�a",
+    "startseite": "Начало",
+    "webdesignHildesheim": "Уебдизайн Hildesheim",
+    "seo": "SEO",
+    "leadSysteme": "Lead системи",
+    "portfolio": "Портфолио"
+  },
+  "footer": {
+    "tagline": "VS Studio �\u001a� Уеб �\u0018�ай�\u0018�aове, �\u0018�\u0019еб п�\u0018�\u001a�иложени�\u0018�, �\u0018�\u001a�еклами и ав�\u0018�aома�\u0018�aиза�\u0018 ии",
+    "impressum": "�~�\u0018�aпе�\u0018!а�\u0018�a�\u0018`к",
+    "datenschutz": "��\u001dа�\u00180и�\u0018�aа на данни�\u0018�aе",
+    "agb": "�x�\u0018�\u001a�авила и �\u0018�\u0019�\u0018�лови�\u0018�",
+    "cookies": "би�\u0018�кви�\u0018�aки",
+    "cookieSettings": "На�\u0018��\u0018�a�\u0018�\u001a�ойки за би�\u0018�кви�\u0018�aки",
+    "blog": "���лог",
+    "description": "Уебдизайн, сайтове, SEO и lead системи за местни компании в Hildesheim и Niedersachsen.",
+    "columns": {
+      "services": "Услуги",
+      "regions": "Региони",
+      "legal": "Правна информация",
+      "contact": "Контакт"
+    },
+    "links": {
+      "webdesign": "Уебдизайн Hildesheim",
+      "landingpages": "Landingpages",
+      "seoBase": "SEO",
+      "leadSystems": "Lead системи",
+      "aiContent": "AI Content",
+      "freeConsultation": "Безплатна консултация",
+      "faq": "FAQ",
+      "portfolio": "Портфолио"
+    },
+    "regions": {
+      "hildesheim": "Hildesheim",
+      "hannover": "Hannover",
+      "braunschweig": "Braunschweig",
+      "niedersachsen": "Niedersachsen",
+      "onlineGermany": "Онлайн в цяла Германия"
+    }
+  },
+  "cookie": {
+    "aria": "Cookie-Einwilligung",
+    "bannerText": "Wir nutzen Cookies nach DSGVO/TTDSG: notwendige Cookies sind aktiv, optionale Cookies (Statistik/Marketing) nur mit Einwilligung. Mehr Infos in",
+    "onlyEssential": "Nur essenziell",
+    "settings": "Einstellungen",
+    "acceptAll": "Alle akzeptieren",
+    "modalTitle": "Datenschutz-Einstellungen",
+    "modalText": "Du kannst deine Einwilligung jederzeit in den Cookie-Einstellungen Ò¤ndern.",
+    "essential": "Essenzielle Cookies (immer aktiv)",
+    "statistics": "Statistik (z. B. Reichweite, Nutzung)",
+    "marketing": "Marketing (z. B. Social/Ads Tracking)",
+    "saveSelection": "Auswahl speichern"
+  },
+  "home": {
+    "heroTitle": "Уеб�\u0018�ай�\u0018�aове, кои�\u0018�aо вод�\u0018��\u0018�a до запи�\u0018�aвани�\u0018�, вме�\u0018��\u0018�aо п�\u0018�\u001a�о�\u0018��\u0018�aо да изглежда�\u0018�a доб�\u0018�\u001a�е.",
+    "heroSubtitle": "Я�\u0018�но пози�\u0018 иони�\u0018�\u001a�ане, б�\u0018`�\u0018�\u001a�зо внед�\u0018�\u001a��\u0018�ване и п�\u0018�\u001a�оз�\u0018�\u001a�а�\u0018!ни паке�\u0018�aи за ме�\u0018��\u0018�aни до�\u0018��\u0018�aав�\u0018!и�\u0018 и на �\u0018�\u0019�\u0018�л�\u0018�\u0019ги в ��Sе�\u0018�\u001a�мани�\u0018�.",
+    "toFaq": "�~�\u0018�aиде�\u0018�aе на Ч��\u001d��\"",
+    "partnersTitle": "Ак�\u0018 ен�\u0018�aи, �\u0018 елеви г�\u0018�\u001a��\u0018�\u0019пи и �\u0018�\u0019�\u0018�л�\u0018�\u0019ги",
+    "groups": {
+      "highlights": "Ак�\u0018 ен�\u0018�aи",
+      "forWhom": "��\u001dа кого",
+      "services": "У�\u0018�л�\u0018�\u0019ги"
+    },
+    "partners": {
+      "fastLoad": {
+        "title": "��\u001dа�\u0018�\u001a�ежда �\u0018�е б�\u0018`�\u0018�\u001a�зо",
+        "desc": "С�\u0018�a�\u0018�\u001a�ани�\u0018 а�\u0018�aа �\u0018�е за�\u0018�\u001a�ежда за �\u0018�ек�\u0018�\u0019нди"
+      },
+      "moreLeads": {
+        "title": "�~�\u00180е запи�\u0018�aвани�\u0018�",
+        "desc": "�~�\u00180е кон�\u0018�aак�\u0018�aи �\u0018!�\u0018�\u001a�ез �\u0018�~о�\u0018�\u001a�м�\u0018�\u0019л�\u0018��\u0018�\u001a�и"
+      },
+      "clearPrices": {
+        "title": "Я�\u0018�ни �\u0018 ени",
+        "desc": "��\u001dнае�\u0018�aе �\u0018�\u001a�аз�\u0018&оди�\u0018�aе п�\u0018�\u001a�едва�\u0018�\u001a�и�\u0018�aелно"
+      },
+      "personalHelp": {
+        "title": "�:и�\u0018!на помо�\u00180",
+        "desc": "�\u001dи�\u0018�\u001a�ек�\u0018�aна подд�\u0018�\u001a��\u0018`жка без �\u0018!акане на опа�\u0018� ка"
+      },
+      "handwerker": {
+        "title": "зана�\u0018��\u0018�a�\u0018!и�\u0018�",
+        "desc": "��\u001dа�\u0018�вки по г�\u0018�\u001a�ад и �\u0018�\u0019�\u0018�л�\u0018�\u0019га"
+      },
+      "praxen": {
+        "title": "п�\u0018�\u001a�ак�\u0018�aики",
+        "desc": "�xа�\u0018 иен�\u0018�aи�\u0018�aе нами�\u0018�\u001a�а�\u0018�a �\u0018!а�\u0018� по-б�\u0018`�\u0018�\u001a�зо"
+      },
+      "werkstaetten": {
+        "title": "�\u0018�\u001a�або�\u0018�aилни�\u0018 и",
+        "desc": "��Sз�\u0018!и�\u0018��\u0018�aване на �\u0018�л�\u0018�\u0019жебни�\u0018�aе �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и �\u0018� п�\u0018�\u001a�о�\u0018�лед�\u0018�ване"
+      },
+      "localServices": {
+        "title": "��\u001cе�\u0018��\u0018�aни �\u0018�\u0019�\u0018�л�\u0018�\u0019ги",
+        "desc": "�xове�\u0018!е видимо�\u0018��\u0018�a на �\u0018�ай�\u0018�aа"
+      },
+      "websites": {
+        "title": "�\u0018�\u0019еб�\u0018�ай�\u0018�aове",
+        "desc": "��\u001cоде�\u0018�\u001a�ен, б�\u0018`�\u0018�\u001a�з, оп�\u0018�aимизи�\u0018�\u001a�ан за мобилни �\u0018�\u0019�\u0018��\u0018�a�\u0018�\u001a�ой�\u0018��\u0018�aва"
+      },
+      "webApps": {
+        "title": "Уеб п�\u0018�\u001a�иложени�\u0018�",
+        "desc": "��Sн�\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019мен�\u0018�aи за екип и клиен�\u0018�aи"
+      },
+      "aiIntegration": {
+        "title": "AI ин�\u0018�aег�\u0018�\u001a�а�\u0018 и�\u0018�",
+        "desc": "Ча�\u0018�aбо�\u0018�a за в�\u0018`п�\u0018�\u001a�о�\u0018�и и по�\u0018�aен�\u0018 иални клиен�\u0018�aи"
+      },
+      "socialMedia": {
+        "title": "Со�\u0018 иални медии",
+        "desc": "Св�\u0018`�\u0018�\u001a�зан �\u0018�\u0019еб�\u0018�ай�\u0018�a + Instagram/Meta"
+      },
+      "socialAds": {
+        "title": "Со�\u0018 иални �\u0018�\u001a�еклами",
+        "desc": "Целена�\u0018�о�\u0018!ена �\u0018�\u001a�еклама �\u0018� изме�\u0018�\u001a�ими �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи"
+      }
+    },
+    "trustTitle": "�\u001dове�\u0018�\u001a�ие �\u0018� конк�\u0018�\u001a�е�\u0018�aни �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи",
+    "trustDesc1": "о�\u00180е за�\u0018�вки за кон�\u0018�aак�\u0018�a за 60 дни.",
+    "trustDesc2": "по-ни�\u0018�ка �\u0018 ена на по�\u0018�aен�\u0018 иален клиен�\u0018�a �\u0018�лед ко�\u0018�\u001a�ек�\u0018 и�\u0018� на п�\u0018�\u001a�о�\u0018�лед�\u0018�ване�\u0018�aо.",
+    "trustDesc3": "�\u0018��\u0018�\u001a�едно в�\u0018�\u001a�еме за за�\u0018�\u001a�еждане на мобилно �\u0018�\u0019�\u0018��\u0018�a�\u0018�\u001a�ой�\u0018��\u0018�aво.",
+    "faqTitle": "Ч��\u001d��\"",
+    "faq": {
+      "q1": "�aолко б�\u0018`�\u0018�\u001a�зо може�\u0018�aе да запо�\u0018!не�\u0018�aе?",
+      "a1": "�~бикновено запо�\u0018!ваме в �\u0018�\u001a�амки�\u0018�aе на 3-5 �\u0018�\u001a�або�\u0018�aни дни. ��\"еднага �\u0018�лед ва�\u0018� а�\u0018�aа за�\u0018�вка �\u00180е пол�\u0018�\u0019�\u0018!и�\u0018�aе к�\u0018�\u001a�а�\u0018�a�\u0018`к план �\u0018� п�\u0018`�\u0018�\u001a�ви�\u0018�aе �\u0018��\u0018�a�\u0018`пки.",
+      "q2": "�~�\u0018�a какво �\u0018�е н�\u0018�\u0019жда�\u0018� ка�\u0018�aо клиен�\u0018�a в на�\u0018!ало�\u0018�aо?",
+      "a2": "Само о�\u0018�новна ин�\u0018�~о�\u0018�\u001a�ма�\u0018 и�\u0018� за ва�\u0018� а�\u0018�aа о�\u0018�~е�\u0018�\u001a��\u0018�aа, �\u0018 елева г�\u0018�\u001a��\u0018�\u0019па и канали за кон�\u0018�aак�\u0018�a. След �\u0018�aова �\u00180е ви помогнем �\u0018��\u0018`�\u0018� �\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019к�\u0018�a�\u0018�\u0019�\u0018�\u001a�а�\u0018�aа, �\u0018�aек�\u0018��\u0018�aове�\u0018�aе и п�\u0018�\u001a�ио�\u0018�\u001a�и�\u0018�aе�\u0018�aи�\u0018�aе.",
+      "q3": "�aак �\u0018�\u001a�або�\u0018�aи �\u0018��\u0018`�\u0018�a�\u0018�\u001a��\u0018�\u0019дни�\u0018!е�\u0018��\u0018�aво�\u0018�aо?",
+      "a3": "Рабо�\u0018�aим на к�\u0018�\u001a�а�\u0018�aки е�\u0018�aапи: кон�\u0018 еп�\u0018 и�\u0018�, дизайн, �\u0018�\u001a�еализа�\u0018 и�\u0018�, �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане. Ще пол�\u0018�\u0019�\u0018!ава�\u0018�aе �\u0018��\u0018�ни ак�\u0018�a�\u0018�\u0019ализа�\u0018 ии, �\u0018�aака �\u0018!е винаги да знае�\u0018�aе какво �\u0018�е �\u0018�л�\u0018�\u0019�\u0018!ва по-на�\u0018�aа�\u0018�a�\u0018`к.",
+      "q4": "Това под�\u0018&од�\u0018��\u00180о ли е за малки п�\u0018�\u001a�едп�\u0018�\u001a�и�\u0018��\u0018�aи�\u0018�?",
+      "a4": "�\u001dа. На�\u0018� и�\u0018�aе паке�\u0018�aи �\u0018�а �\u0018��\u0018`зна�\u0018�aелно п�\u0018�\u001a�едназна�\u0018!ени за ме�\u0018��\u0018�aни �\u0018�~и�\u0018�\u001a�ми: �\u0018��\u0018�ни �\u0018 ени, б�\u0018`�\u0018�\u001a�з �\u0018��\u0018�aа�\u0018�\u001a��\u0018�a и �\u0018�~ок�\u0018�\u0019�\u0018� в�\u0018`�\u0018�\u001a��\u0018&�\u0018�\u0019 �\u0018�\u001a�еални запи�\u0018�aвани�\u0018�, вме�\u0018��\u0018�aо �\u0018�амо в�\u0018`�\u0018�\u001a��\u0018&�\u0018�\u0019 оп�\u0018�aика.",
+      "q5": "�aакво �\u0018�е �\u0018�л�\u0018�\u0019�\u0018!ва �\u0018�лед �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане�\u0018�aо?",
+      "a5": "След �\u0018��\u0018�aа�\u0018�\u001a��\u0018�aи�\u0018�\u001a�ане�\u0018�aо ние п�\u0018�\u001a�ове�\u0018�\u001a��\u0018�ваме данни�\u0018�aе, подоб�\u0018�\u001a��\u0018�ваме �\u0018�aо�\u0018!ки�\u0018�aе за п�\u0018�\u001a�еоб�\u0018�\u001a�аз�\u0018�\u0019ване и ви подк�\u0018�\u001a�еп�\u0018�ме �\u0018� �\u0018�~ина на�\u0018��\u0018�a�\u0018�\u001a�ойка, �\u0018�aака �\u0018!е �\u0018�ай�\u0018�a�\u0018`�\u0018�a да �\u0018�\u001a�або�\u0018�aи по-доб�\u0018�\u001a�е в д�\u0018`лго�\u0018��\u0018�\u001a�о�\u0018!ен план.",
+      "desc": "Отговори на чести въпроси за срок, цена, стартиране и последваща поддръжка."
+    },
+    "hero": {
+      "bento": {
+        "speed": {
+          "label": "Geschwindigkeit",
+          "value": "90+ Lighthouse"
+        },
+        "seo": {
+          "label": "SEO",
+          "value": "Technisches Fundament"
+        },
+        "leads": {
+          "label": "Anfragen",
+          "value": "Klare CTA und Formulare"
+        },
+        "support": {
+          "label": "Support",
+          "value": "Nach dem Launch"
+        }
+      }
+    },
+    "partnersSection": {
+      "title": "Предимства и посоки",
+      "desc": "Welche Aufgaben wir abdecken und für welche lokalen Unternehmen wir am häufigsten Websites und Lead-Funnels umsetzen."
+    },
+    "marquee": {
+      "aria": "Branchen",
+      "title": "Ниши, с които работим",
+      "desc": "Wählen Sie eine Richtung und sehen Sie passende Stilbeispiele. So bauen wir schneller ein präzises Angebot für Ihr Unternehmen.",
+      "items": {
+        "handwerk": "Handwerk",
+        "praxen": "Praxen",
+        "werkstaetten": "Werkstätten",
+        "gastronomie": "Gastronomie",
+        "beauty": "Beauty",
+        "immobilien": "Immobilien",
+        "kanzlei": "Kanzlei",
+        "fitness": "Fitness",
+        "reinigung": "Reinigung",
+        "transport": "Transport",
+        "coaching": "Coaching",
+        "bildung": "Bildung"
+      }
+    },
+    "process": {
+      "title": "Как работим",
+      "desc": "Ein transparenter Prozess ohne unnötige Schritte: vom kurzen Briefing bis zu Launch und Optimierung mit klaren Deadlines.",
+      "aria": "Projektphasen",
+      "stage": "Phase",
+      "nav": {
+        "prev": "Zurück",
+        "next": "Weiter"
+      },
+      "steps": {
+        "s1": {
+          "title": "15-Minuten-Call",
+          "text": "Wir klären Aufgabe, KPI und Deadline und stimmen sofort das Launch-Format ab."
+        },
+        "s2": {
+          "title": "Prototyp in 48h",
+          "text": "Wir zeigen Seitenstruktur, CTA und Lead-Flow vor der Entwicklung."
+        },
+        "s3": {
+          "title": "Entwicklung in 7-14 Tagen",
+          "text": "Umsetzung, SEO-Basis, Integrationen und Analytics ohne unnötigen Overhead."
+        },
+        "s4": {
+          "title": "Launch und Optimierung",
+          "text": "Wir gehen live, prüfen Conversion und liefern einen 30-Tage-Verbesserungsplan."
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Подбрани демо проекти",
+      "title": "Подбрани сайтове за локален бизнес",
+      "desc": "Тези демо проекти показват как изграждам сайтове за реален локален бизнес: ясно, балансирано и с фокус върху бърз контакт.",
+      "benefitLabel": "Полза за бизнеса",
+      "cta": {
+        "livePreview": "Отвори демо",
+        "github": "GitHub",
+        "moreOnGithub": "Още проекти в GitHub"
+      },
+      "tags": {
+        "localLeads": "Локални заявки",
+        "services": "Услуги",
+        "fastContact": "Бърз контакт",
+        "booking": "Записване",
+        "faq": "Чести въпроси",
+        "onePageWebsite": "Едностраничен сайт",
+        "trust": "Доверие"
+      },
+      "items": {
+        "handwerk": {
+          "title": "Сайт за отопление, ВиК и термопомпи",
+          "description": "Ясен сервизен сайт за локална компания. Посетителят веднага вижда какви услуги предлагате, къде работите и как може бързо да се свърже с вас.",
+          "benefit": "Помага по-бързо да получавате обаждания и заявки от хора, които вече търсят майстор."
+        },
+        "autoWorkshop": {
+          "title": "Сайт за автосервиз",
+          "description": "Ясна сервизна страница с услуги, чести въпроси и бърз контакт. Без претоварване и без излишни кликове.",
+          "benefit": "Помага да превръщате посетителите в записвания и запитвания, вместо да ги губите след първото посещение."
+        },
+        "singlePageBeautySalon": {
+          "title": "Сайт за салон за красота",
+          "description": "Визуално силен едностраничен сайт за представяне на услуги, изграждане на доверие и бързо записване на клиенти.",
+          "benefit": "Помага да създадете доверие още от първия екран и да увеличите броя на записванията."
+        }
+      }
+    },
+    "configurator": {
+      "title": "Конфигуратор на оферта",
+      "desc": "Wählen Sie Projektparameter und erhalten Sie einen Startpreis sowie passende Support-Tarife.",
+      "labels": {
+        "goal": "Ziel",
+        "integrations": "Integrationen",
+        "ads": "Werbung",
+        "term": "Zeitrahmen",
+        "content": "Content-Level",
+        "languages": "Sprachen",
+        "hosting": "Hosting",
+        "domain": "Domain",
+        "pages": "Seiten",
+        "seo": "SEO"
+      },
+      "options": {
+        "common": {
+          "other": "Andere"
+        },
+        "goal": {
+          "leads": "Leads",
+          "calls": "Anrufe",
+          "booking": "Buchungen"
+        },
+        "integrations": {
+          "booking": "Buchung",
+          "crm": "CRM",
+          "chat": "Chat",
+          "payments": "Zahlungen"
+        },
+        "ads": {
+          "none": "Ohne Werbung",
+          "meta": "Meta",
+          "google": "Google"
+        },
+        "term": {
+          "up_to_7": "Bis 1 Woche",
+          "from_7_to_14": "7-14 Tage",
+          "from_14_to_21": "14-21 Tage",
+          "from_21_to_30": "21-30 Tage"
+        },
+        "content": {
+          "has": "Texte vorhanden",
+          "copy": "Copywriting nötig"
+        },
+        "languages": {
+          "basic": "1 Sprache",
+          "multi": "2+ Sprachen"
+        },
+        "hosting": {
+          "shared": "Shared Hosting",
+          "vps": "VPS",
+          "managed": "Managed Hosting"
+        },
+        "domain": {
+          "new_domain": "Neue Domain",
+          "existing_domain": "Domain vorhanden",
+          "transfer": "Domain-Transfer"
+        },
+        "pages": {
+          "one": "1 Seite",
+          "up_to_3": "Bis 3 Seiten",
+          "five_plus": "5+ Seiten"
+        },
+        "seo": {
+          "base": "SEO Base",
+          "extended": "SEO Extended"
+        }
+      },
+      "reset": "Alles zurücksetzen",
+      "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
+      "recommended": "Empfohlen:",
+      "pack": {
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
+      },
+      "launchPrice": "Startpreis:",
+      "supportMonthly": "Допълнителна месечна поддръжка след покупка, без гарантиран час",
+      "supportYearly": "Абонамент за сайт (изграждане и хостинг)",
+      "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
+      "bullets": {
+        "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
+        "goal": "Ziele: {{value}}",
+        "integrations": "Integrationen: {{value}}",
+        "term": "Zeitrahmen: {{value}}",
+        "hosting": "Hosting: {{value}}",
+        "domain": "Domain: {{value}}",
+        "pages": "Seiten: {{value}}",
+        "analytics": "GA4 und Event-Tracking für Formulare/Kontakte",
+        "copy_true": "Unterstützung bei Texten und Offer",
+        "copy_false": "Wir arbeiten mit Ihren vorhandenen Texten",
+        "market_note": "Orientierungspreis unter marktüblichem Niveau für kleine Unternehmen"
+      },
+      "brief": {
+        "title": "Brief aus dem Angebots-Konfigurator:",
+        "goal": "Ziel: {{value}}",
+        "integrations": "Integrationen: {{value}}",
+        "ads": "Werbung: {{value}}",
+        "term": "Zeitrahmen: {{value}}",
+        "content": "Content: {{value}}",
+        "languages": "Sprachen: {{value}}",
+        "hosting": "Hosting: {{value}}",
+        "domain": "Domain: {{value}}",
+        "pages": "Seiten: {{value}}",
+        "seo": "SEO: {{value}}",
+        "launch_price": "Startpreis: {{value}}",
+        "support_monthly": "Support / Monat: {{value}}",
+        "support_yearly": "Support / Jahr (-30%): {{value}}"
+      },
+      "websiteAboLabel": "Абонамент за сайт (изграждане и хостинг)",
+      "aboSetup": "Еднократна настройка",
+      "aboChanges": "{{minutes}} минути месечно за актуализация на съдържание и проверки",
+      "aboIncludes": "Абонаментът включва изграждане на сайта, стандартен хостинг, един наличен .de домейн и техническа поддръжка",
+      "aboAfterYear": "След 12 месеца абонаментът се прекратява месечно. Хостингът и поддръжката спират с договора; домейнът и клиентското съдържание могат да се прехвърлят.",
+      "aboPurchase": "При еднократна покупка клиентът плаща сам домейн и хостинг или избира допълнителна поддръжка.",
+      "aboHourPolicy": "Всеки месец отделяме един час за сайта, гъвкаво (напр. 3 × 20 минути). Ако няма промени, правим технически проверки и преглед на съдържанието."
+    },
+    "trust": {
+      "title": "Какво получавате за 14 дни",
+      "desc": "Konkrete Start-Ergebnisse: eine anfrageorientierte Website, eingerichtete Analytics und ein Plan für weiteres Wachstum.",
+      "deliverables": {
+        "d1": {
+          "title": "Prototyp in 48h",
+          "text": "Wir zeigen Struktur und CTA vor dem Coding, damit Entscheidungen planbar bleiben."
+        },
+        "d2": {
+          "title": "Website für Anfragen",
+          "text": "Formular, Anruf, Messenger und mobile Version für schnelle Kontaktaufnahme."
+        },
+        "d3": {
+          "title": "Analytics und Tracking",
+          "text": "GA4 plus Events, damit sichtbar wird, wo Anfragen entstehen."
+        },
+        "d4": {
+          "title": "30-Tage-Optimierungsplan",
+          "text": "Klare nächste Schritte zur Conversion-Steigerung nach Launch."
+        }
+      }
+    },
+    "aiAssistantWorkflow": {
+      "header": {
+        "eyebrow": "AI BUSINESS AUTOMATION",
+        "title": "Как работи вашият AI асистент",
+        "kicker": "Два пътя, една цел: нито едно запитване не се губи.",
+        "description": "Запитване от сайта или пропуснато обаждане - AI асистентът записва заявката, уточнява детайлите и подготвя следващата стъпка."
+      },
+      "flows": {
+        "website": {
+          "label": "Website flow",
+          "title": "Запитване от сайта",
+          "description": "Формуляр или имейл се превръща в ясна следваща стъпка.",
+          "steps": {
+            "request": {
+              "title": "Запитването пристига",
+              "description": "Формуляр или имейл."
+            },
+            "reaction": {
+              "title": "AI реагира",
+              "description": "Заявката се разпознава."
+            },
+            "callback": {
+              "title": "Обратно обаждане",
+              "description": "AI може да се свърже."
+            },
+            "details": {
+              "title": "Уточняване на детайли",
+              "description": "Проблем, място, желан час."
+            },
+            "calendar": {
+              "title": "Проверка на календар",
+              "description": "Търсене на свободни часове."
+            },
+            "result": {
+              "title": "Подготовка на среща",
+              "description": "Следващата стъпка е готова."
+            },
+            "summary": {
+              "title": "Обобщение",
+              "description": "Ясна информация за вас."
+            }
+          }
+        },
+        "missedCall": {
+          "label": "Phone flow",
+          "title": "Пропуснато обаждане",
+          "description": "Неотговорено обаждане се превръща в подредена задача.",
+          "steps": {
+            "start": {
+              "title": "Клиентът звъни",
+              "description": "Постъпва ново обаждане."
+            },
+            "busy": {
+              "title": "Никой не вдига",
+              "description": "Екипът е зает."
+            },
+            "forward": {
+              "title": "Пренасочване",
+              "description": "Обаждането отива към AI."
+            },
+            "answer": {
+              "title": "AI отговаря",
+              "description": "Клиентът е поздравен."
+            },
+            "details": {
+              "title": "Записване на заявката",
+              "description": "Проблем и спешност."
+            },
+            "slot": {
+              "title": "Намиране на час",
+              "description": "Търси се подходящ слот."
+            },
+            "task": {
+              "title": "Създаване на задача",
+              "description": "Подготовка на обратно обаждане."
+            },
+            "summary": {
+              "title": "Обобщение",
+              "description": "Всичко е видимо и подредено."
+            }
+          }
+        }
+      },
+      "benefits": {
+        "aria": "Ползи от AI асистента",
+        "items": {
+          "lessMissed": "По-малко пропуснати запитвания",
+          "fasterCallbacks": "По-бързи обратни обаждания",
+          "structuredData": "Структурирани клиентски данни",
+          "fewerInterruptions": "По-малко прекъсвания",
+          "professionalImpression": "Професионално първо впечатление"
+        }
+      },
+      "cta": "Заявете безплатна консултация",
+      "legal": "Забележка: Интеграциите с телефон, календар и CRM се настройват индивидуално. Защитата на данните, съгласието и техническите изисквания се проверяват според всяка компания."
+    },
+    "heroSupporting": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+    "heroPrimaryCta": "Безплатна консултация",
+    "heroPortfolioCta": "Вижте примери",
+    "heroTrustline": "Уебдизайн · SEO основа · Мобилна оптимизация · Контактна форма · Google Business",
+    "localSeo": {
+      "audienceTitle": "Сайтове за местни компании",
+      "audienceLead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+      "industries": [
+        {
+          "title": "Уебдизайн Hildesheim",
+          "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания."
+        },
+        {
+          "title": "SEO",
+          "text": "Уебдизайн · SEO основа · Мобилна оптимизация · Контактна форма · Google Business"
+        },
+        {
+          "title": "Lead системи",
+          "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания."
+        },
+        {
+          "title": "Контакт",
+          "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка."
+        }
+      ],
+      "industryCtaTitle": "Безплатна консултация",
+      "industryCtaText": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+      "industryCta": "Изпрати запитване",
+      "includedTitle": "Сайтове за местни компании",
+      "includedItems": [
+        "Hildesheim",
+        "SEO основа",
+        "ясни услуги",
+        "повече запитвания"
+      ],
+      "includedCtaTitle": "Безплатна консултация",
+      "includedCtaText": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+      "includedCta": "Изпрати запитване",
+      "processTitle": "Услуги",
+      "processSteps": [
+        [
+          "SEO основа",
+          "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания."
+        ],
+        [
+          "ясни услуги",
+          "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания."
+        ],
+        [
+          "повече запитвания",
+          "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка."
+        ]
+      ],
+      "processCtaTitle": "Безплатна консултация",
+      "processCtaText": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+      "processCta": "Изпрати запитване",
+      "whyTitle": "VS Web Studio",
+      "whyLead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+      "whyItems": [
+        "Hildesheim",
+        "SEO основа",
+        "ясни услуги",
+        "повече запитвания"
+      ]
+    }
+  },
+  "services": {
+    "h1": "Leistungen mit klarem Ergebnis und Zeitplan.",
+    "subtitle": "Wir bauen nicht nur Seiten, sondern einen funktionierenden Lead-Prozess.",
+    "cards": {
+      "websites": {
+        "title": "Websites",
+        "desc": "Inhalt: Positionierung, UX, technische Umsetzung, Tracking."
+      },
+      "webAppsAi": {
+        "title": "Web-Apps & AI",
+        "desc": "Inhalt: interne Workflows, AI-Assistenten, Formulare, Prozesse."
+      },
+      "ads": {
+        "title": "Ads & Auswertung",
+        "desc": "Kampagnenaufbau, Creatives, Conversion-Tracking."
+      },
+      "social": {
+        "title": "Social Integration",
+        "desc": "Plattform-Integration, DM-Flows, Retargeting."
+      }
+    },
+    "deliverablesTitle": "Deliverables",
+    "deliverables": {
+      "i1": "Strategie-Call + klarer Umsetzungsplan",
+      "i2": "Design in responsiven Breakpoints",
+      "i3": "Technische Umsetzung + Performance",
+      "i4": "Formulare, Tracking, Analytics Dashboard"
+    },
+    "aiSocialAdsTitle": "AI, Social, Werbung",
+    "aiCards": {
+      "ai": {
+        "title": "KI-Integration",
+        "desc": "Chatbots, automatische Antworten, Lead-Priorisierung."
+      },
+      "social": {
+        "title": "Social Media",
+        "desc": "Content-Module, Channel-VerknÒ¼pfung, Kontaktpfade."
+      },
+      "ads": {
+        "title": "Social Ads",
+        "desc": "Meta/TikTok/LinkedIn Kampagnen mit Tracking."
+      }
+    },
+    "ctaTitle": "Angebot erhalten",
+    "ctaButton": "Angebot erhalten"
+  },
+  "pricing": {
+    "hero": {
+      "titleLine1": "Website and Lead System",
+      "titleLine2": "za lokalni biznesi",
+      "titleLine3": "EUR 269",
+      "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
+      "cta": "Bezplatna parva konsultatsiya",
+      "metrics": {
+        "leadVolume": "Lead Volume",
+        "qualifiedLeads": "Qualified Leads",
+        "costPerLead": "Cost per Lead"
+      },
+      "funnel": {
+        "traffic": "Traffic",
+        "landing": "Landing",
+        "leads": "Leads",
+        "crm": "CRM",
+        "sales": "Sales"
+      }
+    },
+    "flow": {
+      "title": "Lead System Potok",
+      "steps": {
+        "traffic": "Traffic",
+        "landing": "Landing Page",
+        "capture": "Lead Capture",
+        "crm": "CRM",
+        "sales": "Sales"
+      }
+    },
+    "packages": {
+      "title": "Пакети и цени",
+      "badge": "Препоръчано",
+      "billing": {
+        "monthly": "Месец",
+        "yearly": "Година"
+      },
+      "coreTitle": "База",
+      "plusTitle": "Допълнително",
+      "subscriptionTitle": "Абонамент за поддръжка",
+      "subscriptionIncludesTitle": "Включено",
+      "outcomeLabel": "Резултат:",
+      "starter": {
+        "name": "START",
+        "desc": "Ясни пакети за уебсайт за малки фирми.",
+        "price": "EUR 269",
+        "range": "Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.",
+        "core": [
+          "Едностраничен сайт с до 5 секции",
+          "Контактна форма, ценоразпис и галерия",
+          "Адаптивен дизайн и базово SEO"
+        ],
+        "plus": [
+          "Текстовете и снимките се предоставят от клиента",
+          "1 кръг корекции"
+        ],
+        "outcome": "Ясни пакети за уебсайт за малки фирми."
+      },
+      "business": {
+        "name": "PLUS",
+        "desc": "Ясни пакети за уебсайт за малки фирми.",
+        "price": "EUR 469",
+        "range": "Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.",
+        "core": [
+          "Сайт с до 5 страници",
+          "Контактна форма, ценоразпис и галерия",
+          "Адаптивен дизайн и базово SEO"
+        ],
+        "plus": [
+          "Текстовете и снимките се предоставят от клиента",
+          "1 кръг корекции"
+        ],
+        "outcome": "Ясни пакети за уебсайт за малки фирми."
+      },
+      "pro": {
+        "name": "BUSINESS",
+        "desc": "Ясни пакети за уебсайт за малки фирми.",
+        "price": "EUR 769",
+        "range": "Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.",
+        "core": [
+          "Сайт с до 10 страници",
+          "Контактна форма, ценоразпис и галерия",
+          "Прости договорени интеграции и SEO структура"
+        ],
+        "plus": [
+          "Текстовете и снимките се предоставят от клиента",
+          "2 кръга корекции"
+        ],
+        "outcome": "Ясни пакети за уебсайт за малки фирми."
+      },
+      "subtitle": "Ясни пакети за уебсайт за малки фирми. Абонамент за сайт (изграждане и хостинг)",
+      "websiteCreationLabel": "Изработка на сайт",
+      "introOfferNote": "Цените са за посочения стандартен обхват; реклами, AI чатботове, магазини и сложни API се оферират отделно.",
+      "optionalSupportLabel": "Опционална поддръжка",
+      "websiteAboLabel": "Абонамент за сайт (изграждане и хостинг)",
+      "websiteAboIntro": "Изграждане и поддръжка в абонамента",
+      "aboIncludes": "Абонаментът включва изграждане на сайта, стандартен хостинг, един наличен .de домейн и техническа поддръжка",
+      "includedChanges": "{{minutes}} минути месечно за актуализация на съдържание и проверки",
+      "afterYear": "След 12 месеца абонаментът се прекратява месечно. Хостингът и поддръжката спират с договора; домейнът и клиентското съдържание могат да се прехвърлят.",
+      "purchaseNote": "При еднократна покупка клиентът плаща сам домейн и хостинг или избира допълнителна поддръжка.",
+      "maintenanceNote": "Допълнителна месечна поддръжка след покупка, без гарантиран час",
+      "maintenanceLabel": "Допълнителна месечна поддръжка след покупка, без гарантиран час",
+      "firstYearCost": "Обща цена за първите 12 месеца",
+      "includingSetup": "с включена първоначална настройка",
+      "perMonth": "месец",
+      "minimumTerm": "Минимален срок",
+      "months": "месеца",
+      "setupFee": "Еднократна настройка",
+      "aboHourPolicy": "Всеки месец отделяме един час за сайта, гъвкаво (напр. 3 × 20 минути). Ако няма промени, правим технически проверки и преглед на съдържанието."
+    },
+    "comparison": {
+      "title": "Feature Comparison",
+      "yes": "Da",
+      "no": "-",
+      "headers": {
+        "feature": "Feature",
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
+      },
+      "rows": {
+        "landing": "Адаптивен сайт",
+        "multi": "Многостраничен сайт",
+        "crm": "Контактна форма",
+        "ai": "Блог или новини",
+        "ads": "Разширено SEO",
+        "dashboard": "Галерия и услуги"
+      }
+    },
+    "trust": {
+      "title": "Doverie i ramka",
+      "delivery": {
+        "title": "Delivery 7-14 days",
+        "desc": "Clear timeline with fixed approval steps."
+      },
+      "support": {
+        "title": "Support after launch",
+        "desc": "Support for handover, team setup and fine-tuning."
+      },
+      "dsgvo": {
+        "title": "DSGVO Tracking",
+        "desc": "Privacy-compliant measurement with consent setup."
+      }
+    },
+    "final": {
+      "title": "Startirajte s bezplatna parva konsultatsiya.",
+      "subtitle": "In 30 minutes we show the right package and build plan for your lead system.",
+      "cta": "Bezplatna parva konsultatsiya"
+    }
+  },
+  "references": {
+    "h1": "Ре�\u0018�~е�\u0018�\u001a�ен�\u0018 ии �\u0018� изме�\u0018�\u001a�им �\u0018�\u001a�а�\u0018��\u0018�aеж.",
+    "subtitle": "�xоказваме �\u0018��\u0018�но какво �\u0018�е е пови�\u0018� ило: запи�\u0018�aвани�\u0018�, �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии, обаждани�\u0018� и лийдове.",
+    "trustline": "��\"�\u0018�и�\u0018!ки показа�\u0018�aели �\u0018� кон�\u0018�aек�\u0018��\u0018�a: пе�\u0018�\u001a�иод и изме�\u0018�\u001a�ване.",
+    "filterTitle": "��Sзбе�\u0018�\u001a�е�\u0018�aе ни�\u0018� а",
+    "filterAria": "Фил�\u0018�a�\u0018`�\u0018�\u001a� по ни�\u0018� и",
+    "counter": "{{count}} под�\u0018&од�\u0018��\u00180и �\u0018�л�\u0018�\u0019�\u0018!а�\u0018�",
+    "growthByNiche": "Ра�\u0018��\u0018�aеж по �\u0018�ек�\u0018�aо�\u0018�\u001a�и",
+    "selectedCases": "��Sзб�\u0018�\u001a�ани �\u0018�л�\u0018�\u0019�\u0018!аи",
+    "challengeLabel": "��Sз�\u0018&одна �\u0018�и�\u0018�a�\u0018�\u0019а�\u0018 и�\u0018�",
+    "solutionLabel": "Ре�\u0018� ение",
+    "periodLabel": "�xе�\u0018�\u001a�иод",
+    "measurementLabel": "��Sзме�\u0018�\u001a�ване",
+    "emptyTitle": "Следва�\u00180и�\u0018��\u0018�a �\u0018�л�\u0018�\u0019�\u0018!ай за �\u0018�aази ни�\u0018� а �\u00180е б�\u0018`де добавен �\u0018�ко�\u0018�\u001a�о.",
+    "emptyText": "�xоказваме �\u0018�амо �\u0018�л�\u0018�\u0019�\u0018!аи �\u0018� надеждно изме�\u0018�\u001a�ване и �\u0018��\u0018�ен пе�\u0018�\u001a�иод.",
+    "beforeAfter": "�x�\u0018�\u001a�еди / След",
+    "before": "�x�\u0018�\u001a�еди",
+    "after": "След",
+    "beforeAlt": "��Sзглед п�\u0018�\u001a�еди",
+    "afterAlt": "��Sзглед �\u0018�лед",
+    "sliderAria": "�x�\u0018�\u001a�еме�\u0018��\u0018�aи �\u0018��\u0018�\u001a�авнение п�\u0018�\u001a�еди/�\u0018�лед",
+    "sliderHint": "�xл�\u0018`зне�\u0018�aе за �\u0018��\u0018�\u001a�авнение.",
+    "ctaTitle": "��S�\u0018�ка�\u0018�aе подобни �\u0018�\u001a�ез�\u0018�\u0019л�\u0018�aа�\u0018�aи?",
+    "ctaText": "Анализи�\u0018�\u001a�аме �\u0018�aек�\u0018�\u0019�\u00180а�\u0018�aа ви �\u0018�и�\u0018�a�\u0018�\u0019а�\u0018 и�\u0018� и показваме �\u0018�\u001a�еали�\u0018��\u0018�aи�\u0018!ен план за 30-90 дни.",
+    "cta": "��\u001dа�\u0018�ве�\u0018�aе подобен п�\u0018�\u001a�оек�\u0018�a",
+    "filters": {
+      "all": "��\"�\u0018�и�\u0018!ки"
+    },
+    "niches": {
+      "handwerk": "Handwerk",
+      "praxen": "Praxen",
+      "werkstatt": "Werkstatt",
+      "gastronomie": "Gastronomie",
+      "beauty": "Beauty",
+      "immobilien": "Immobilien",
+      "kanzlei": "Kanzlei",
+      "fitnessPhysio": "Fitness/Physio",
+      "reinigung": "Reinigung",
+      "umzugTransport": "Umzug/Transport",
+      "coachingBeratung": "Coaching/Beratung",
+      "bildungKurse": "Bildung/Kurse"
+    },
+    "metrics": {
+      "moreRequests": "�xове�\u0018!е запи�\u0018�aвани�\u0018�",
+      "moreAppointments": "�xове�\u0018!е запи�\u0018�ани �\u0018!а�\u0018�ове",
+      "moreCalls": "�xове�\u0018!е обаждани�\u0018�",
+      "moreReservations": "�xове�\u0018!е �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии",
+      "moreBookings": "�xове�\u0018!е �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии на �\u0018�\u0019�\u0018�л�\u0018�\u0019ги",
+      "moreLeads": "�xове�\u0018!е лийдове",
+      "moreIntroCalls": "�xове�\u0018!е п�\u0018`�\u0018�\u001a�ви�\u0018!ни �\u0018�\u001a�азгово�\u0018�\u001a�и",
+      "moreTrialSessions": "�xове�\u0018!е п�\u0018�\u001a�обни �\u0018�е�\u0018�ии",
+      "moreOffers": "�xове�\u0018!е запи�\u0018�aвани�\u0018� за о�\u0018�~е�\u0018�\u001a��\u0018�aа",
+      "moreQualifiedLeads": "�xове�\u0018!е квали�\u0018�~и�\u0018 и�\u0018�\u001a�ани лийдове",
+      "moreFirstContacts": "�xове�\u0018!е п�\u0018`�\u0018�\u001a�ви кон�\u0018�aак�\u0018�aи",
+      "moreCourseSignups": "�xове�\u0018!е запи�\u0018�вани�\u0018� за к�\u0018�\u0019�\u0018�\u001a��\u0018�ове",
+      "budgetEfficiency": "�\"�\u0018�~ек�\u0018�aивно�\u0018��\u0018�a на б�\u0018}дже�\u0018�aа",
+      "moreInteractions": "�xове�\u0018!е взаимодей�\u0018��\u0018�aви�\u0018�",
+      "moreLeadsPerBudget": "�xове�\u0018!е лийдове за �\u0018��\u0018`�\u00180и�\u0018� б�\u0018}дже�\u0018�a",
+      "moreConsultations": "�xове�\u0018!е кон�\u0018��\u0018�\u0019л�\u0018�aа�\u0018 ии"
+    },
+    "cases": {
+      "c1": {
+        "title": "��\"и�a �\u0018�~и�\u0018�\u001a�ма (�\u0018�\u001a�егион Ханове�\u0018�\u001a�)",
+        "challenge": "Тв�\u0018`�\u0018�\u001a�де малко запи�\u0018�aвани�\u0018� в�\u0018`п�\u0018�\u001a�еки доб�\u0018`�\u0018�\u001a� об�\u0018&ва�\u0018�a.",
+        "solution": "�x�\u0018�\u001a�е�\u0018��\u0018�a�\u0018�\u001a��\u0018�\u0019к�\u0018�a�\u0018�\u0019�\u0018�\u001a�и�\u0018�\u001a�ани �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и �\u0018�\u0019�\u0018�л�\u0018�\u0019ги, оп�\u0018�aимизи�\u0018�\u001a�ани CTA и ак�\u0018�aиви�\u0018�\u001a�ано п�\u0018�\u001a�о�\u0018�лед�\u0018�ване на кон�\u0018�aак�\u0018�aи�\u0018�aе."
+      },
+      "c2": {
+        "title": "Физио�\u0018�aе�\u0018�\u001a�апев�\u0018�aи�\u0018!на п�\u0018�\u001a�ак�\u0018�aика (Хилде�\u0018��\u0018&айм)",
+        "challenge": "Тв�\u0018`�\u0018�\u001a�де малко онлайн запи�\u0018�вани�\u0018�.",
+        "solution": "�~п�\u0018�\u001a�о�\u0018��\u0018�aен по�\u0018�aок за запи�\u0018�ване, �\u0018�\u0019�\u0018�ко�\u0018�\u001a�ени мобилни �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и и �\u0018��\u0018�ни канали за кон�\u0018�aак�\u0018�a."
+      },
+      "c3": {
+        "title": "Ав�\u0018�aо�\u0018�е�\u0018�\u001a�виз ка�\u0018�\u001a�о�\u0018�е�\u0018�\u001a�и�\u0018� (�\u0018�\u001a�айон Ха�\u0018�\u001a�б�\u0018�\u0019�\u0018�\u001a�г)",
+        "challenge": "��\u001cного кон�\u0018�aак�\u0018�aи, но малко под�\u0018&од�\u0018��\u00180и по�\u0018�\u001a��\u0018`�\u0018!ки.",
+        "solution": "�\u001dобавена квали�\u0018�~ика�\u0018 и�\u0018� на лийдове�\u0018�aе в�\u0018`в �\u0018�~о�\u0018�\u001a�ма�\u0018�aа и service landing page."
+      },
+      "c4": {
+        "title": "Ре�\u0018��\u0018�aо�\u0018�\u001a�ан�\u0018�a (�\u001dолна Сак�\u0018�они�\u0018�)",
+        "challenge": "��\u001cалко �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 ии п�\u0018�\u001a�ез делни�\u0018!ни дни.",
+        "solution": "�~п�\u0018�\u001a�о�\u0018��\u0018�aен п�\u0018�\u001a�о�\u0018 е�\u0018� на �\u0018�\u001a�езе�\u0018�\u001a�ва�\u0018 и�\u0018� и �\u0018�\u001a�е�\u0018��\u0018�aа�\u0018�\u001a��\u0018�a на локални�\u0018�aе кампании."
+      },
+      "c5": {
+        "title": "Аген�\u0018 и�\u0018� за имо�\u0018�aи (�\u001dолна Сак�\u0018�они�\u0018�)",
+        "challenge": "��\u001cалко квали�\u0018�~и�\u0018 и�\u0018�\u001a�ани лийдове о�\u0018�a �\u0018�об�\u0018��\u0018�aвени�\u0018 и.",
+        "solution": "С�\u0018�a�\u0018�\u001a�ани�\u0018 и за имо�\u0018�aи �\u0018�по�\u0018�\u001a�ед �\u0018�a�\u0018`�\u0018�\u001a��\u0018�е�\u00180о�\u0018�aо наме�\u0018�\u001a�ение и �\u0018��\u0018`к�\u0018�\u001a�а�\u0018�aен п�\u0018`�\u0018�a за запи�\u0018�aване."
+      },
+      "c6": {
+        "title": "�\u001dан�\u0018`�\u0018!на кан�\u0018�aо�\u0018�\u001a�а (�\u0018�\u001a�егион Ханове�\u0018�\u001a�)",
+        "challenge": "Ни�\u0018�ка конве�\u0018�\u001a��\u0018�и�\u0018� на �\u0018��\u0018�a�\u0018�\u001a�ани�\u0018 и�\u0018�aе �\u0018�\u0019�\u0018�л�\u0018�\u0019ги.",
+        "solution": "�~п�\u0018�\u001a�о�\u0018��\u0018�aено �\u0018��\u0018`д�\u0018`�\u0018�\u001a�жание, добавени елемен�\u0018�aи на дове�\u0018�\u001a�ие и под�\u0018!е�\u0018�\u001a��\u0018�aан п�\u0018`�\u0018�\u001a�ви кон�\u0018�aак�\u0018�a."
+      }
+    },
+    "performanceDashboard": "Табло за е�\u0018�~ек�\u0018�aивно�\u0018��\u0018�a",
+    "growthCurve90": "90-дневна к�\u0018�\u001a�ива на �\u0018�\u001a�а�\u0018��\u0018�aеж",
+    "growthChartAria": "��S�\u0018�\u001a�а�\u0018�~ика на �\u0018�\u001a�а�\u0018��\u0018�aежа",
+    "resultLabel": "Рез�\u0018�\u0019л�\u0018�aа�\u0018�a",
+    "trendAria": "Тенден�\u0018 и�\u0018�: {{niche}}",
+    "compareGraphAria": "��S�\u0018�\u001a�а�\u0018�~ика п�\u0018�\u001a�еди и �\u0018�лед",
+    "dayLabel": "�\u001dен {{day}}",
+    "beforeLegend": "�x�\u0018�\u001a�еди: �\u0018�лаба динамика",
+    "afterLegend": "След: �\u0018��\u0018�aабилен �\u0018�\u001a�а�\u0018��\u0018�aеж",
+    "filterGroups": {
+      "all": "��\"�\u0018�и�\u0018!ки",
+      "localServices": "�:окални �\u0018�\u0019�\u0018�л�\u0018�\u0019ги",
+      "healthBeauty": "��\u001dд�\u0018�\u001a�аве и к�\u0018�\u001a�а�\u0018�о�\u0018�aа",
+      "professional": "�x�\u0018�\u001a�о�\u0018�~е�\u0018�ионални"
+    },
+    "kpis": {
+      "traffic": "Т�\u0018�\u001a�а�\u0018�~ик",
+      "leads": "�:ийдове",
+      "conversion": "�aонве�\u0018�\u001a��\u0018�и�\u0018�"
+    },
+    "daysUnit": "дни"
+  },
+  "about": {
+    "h1": "Ò�\u001cber uns",
+    "subtitle": "Wir sind ein kleines Umsetzungsteam fÒ¼r lokale Unternehmen.",
+    "cards": {
+      "work": {
+        "title": "Wie wir arbeiten",
+        "desc": "Kurze Wege, klare Verantwortungen."
+      },
+      "ai": {
+        "title": "AI First",
+        "desc": "Automationen dort, wo sie Zeit sparen."
+      },
+      "leads": {
+        "title": "Lead Focus",
+        "desc": "Design und Marketing arbeiten zusammen."
+      }
+    },
+    "ctaTitle": "Kontakt",
+    "photoPlaceholder": "Foto: PortrÒ¤t des GrÒ¼nders von VS Web Studio (Vladyslav)",
+    "photoCaption": "Vladyslav, GrÒ¼nder von VS Web Studio. Hildesheim.",
+    "photoAlt": "Vladyslav, Webentwickler von VS Web Studio aus Hildesheim",
+    "geo": {
+      "local": "Wir arbeiten hier: Hildesheim",
+      "region": "Hauptregion: Niedersachsen",
+      "country": "MÒ¶glich: ganz Deutschland"
+    },
+    "intro1": "Ich bin Vladyslav, GrÒ¼nder von VS Web Studio. Ich arbeite aus Hildesheim und unterstÒ¼tze zuerst Unternehmen direkt in der Stadt und Umgebung. ZusÒ¤tzlich betreue ich Projekte in ganz Niedersachsen und bei Bedarf in ganz Deutschland.",
+    "intro2": "Mein Ziel ist einfach: nicht nur eine schÒ¶ne Website, sondern eine Website, die verkauft und neue Kunden bringt. Deshalb fokussieren wir Struktur, Geschwindigkeit, Vertrauen, Tracking und klare Kontaktwege (Anruf, Formular, Messenger, Termin).",
+    "intro3": "Wir sind ein kleines Team mit bewÒ¤hrten Partnern (Design, Content, Werbung). Dadurch arbeiten wir schnell, ohne unnÒ¶tige BÒ¼rokratie, und bringen Projekte bis zum Ergebnis.",
+    "localPriority": "Hildesheim ist unser Fokus: Lokale Betriebe brauchen schnelle Kommunikation und ein echtes VerstÒ¤ndnis fÒ¼r den Markt vor Ort.",
+    "miniFactsTitle": "Was wir konkret machen",
+    "miniFacts": {
+      "i1": "Klare Schritte ohne Fachchinesisch",
+      "i2": "Transparente Updates in jeder Projektphase",
+      "i3": "Launch und laufende Optimierung nach Daten"
+    },
+    "whatYouGetTitle": "Was Sie konkret erhalten",
+    "whatYouGet": {
+      "i1": "Eine schnelle Website, die auf dem Smartphone sauber funktioniert",
+      "i2": "Klare Seitenstruktur mit starken CTA-Elementen",
+      "i3": "Eingerichtetes Tracking, damit Sie die Quellen Ihrer Anfragen sehen",
+      "i4": "Automationen, die Zeit sparen und die Conversion erhÒ¶hen"
+    },
+    "contactTitle": "Kontakt",
+    "contactText": "Schreiben Sie uns, welches GeschÒ¤ft Sie in Hildesheim oder der Region haben und was verbessert werden soll (Anfragen, Werbung, Website). Sie erhalten einen klaren Plan mit Zeitrahmen.",
+    "contactButton": "Projekt anfragen"
+  },
+  "contact": {
+    "h1": "Контакт и запитване за вашия проект",
+    "responseTime": "Текущо време за отговор:",
+    "quickContacts": "Бързи контакти",
+    "form": {
+      "name": "Име",
+      "business": "Бизнес",
+      "need": "От какво точно имате нужда?",
+      "submit": "Изпрати запитване"
+    }
+  },
+  "blog": {
+    "h1": "Blog / Insights",
+    "subtitle": "Artikel zu Website, Leads, SEO, Ads und Automationen.",
+    "cards": {
+      "c1": "AI-Workflows im Website Funnel",
+      "c2": "Social-Prozesse ohne Chaos",
+      "c3": "Social Ads mit sauberem Tracking",
+      "c4": "Automationen fÒ¼r Erstkontakt"
+    },
+    "leadMagnet": "Lead Magnet",
+    "emailPlaceholder": "E-Mail fÒ¼r den Guide",
+    "getGuide": "Guide erhalten"
+  },
+  "niche": {
+    "handwerker": {
+      "h1": "Websites fÒ¼r Handwerker: mehr passende Anfragen.",
+      "p": "Klare Leistungen, lokale Sichtbarkeit, einfache Kontaktwege."
+    },
+    "praxis": {
+      "h1": "Websites fÒ¼r Praxen: weniger RÒ¼ckfragen, mehr Terminanfragen.",
+      "p": "Patientenfreundliche Struktur und klarer Online-Erstkontakt."
+    },
+    "werkstatt": {
+      "h1": "Websites fÒ¼r WerkstÒ¤tten: planbare Leads statt Zufall.",
+      "p": "Service-orientierte Seiten mit messbarer Conversion."
+    }
+  },
+  "legal": {
+    "impressum": {
+      "h1": "Impressum",
+      "subtitle": "Angaben gemÒ¤ÒŸ �\u001a§ 5 TMG.",
+      "l1": "VS Studio",
+      "l2": "MusterstraÒŸe 10, 10115 Berlin, Deutschland",
+      "l3": "E-Mail: kontakt@vs-web-studio.de",
+      "l4": "Telefon: +49 30 1234567",
+      "l5": "Vertreten durch: Vladyslav"
+    },
+    "datenschutz": {
+      "h1": "DatenschutzerklÒ¤rung",
+      "subtitle": "Kurzinformation zur Verarbeitung personenbezogener Daten.",
+      "l1": "Wir verarbeiten Daten nur zweckgebunden (Kontaktanfragen, Angebotserstellung, Statistik).",
+      "l2": "Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO.",
+      "l3": "Betroffene Rechte: Auskunft, Berichtigung, LÒ¶schung, EinschrÒ¤nkung, Widerspruch.",
+      "l4": "Kontakt fÒ¼r Datenschutz: datenschutz@vs-web-studio.de"
+    },
+    "agb": {
+      "h1": "AGB",
+      "subtitle": "Optionale allgemeine GeschÒ¤ftsbedingungen.",
+      "l1": "Leistungen werden gemÒ¤ÒŸ Angebot und vereinbartem Umfang erbracht.",
+      "l2": "Zahlungsbedingungen, Nutzungsrechte und GewÒ¤hrleistung richten sich nach dem Vertrag."
+    },
+    "cookies": {
+      "h1": "Cookie-Hinweise",
+      "subtitle": "Informationen zu eingesetzten Cookies und Messdiensten.",
+      "l1": "Technisch notwendige Cookies sichern die FunktionalitÒ¤t der Website.",
+      "l2": "Optionale Analyse-Cookies helfen bei der Optimierung von Inhalten und Kampagnen."
+    }
+  },
+  "alert": {
+    "success": "Erfolg! Deine Anfrage wurde gesendet.",
+    "error": "Fehler! Bitte versuche es spaeter erneut."
+  },
+  "contact2": {
+    "form": {
+      "success": "Danke! Wir melden uns bald bei dir.",
+      "error": "Senden fehlgeschlagen. Bitte erneut versuchen."
+    }
+  },
+  "feedback2": {
+    "form": {
+      "success": "Danke für dein Feedback!",
+      "error": "Feedback konnte nicht gesendet werden."
+    }
+  },
+  "aboutPage": {
+    "heroEyebrow": "VS Studio | Hildesheim | Niedersachsen | Германия",
+    "heroTitleLine1": "Уебсайтове и",
+    "heroTitleLine2": "lead системи",
+    "heroTitleLine3": "за локален бизнес",
+    "heroTitleLine4": "в Hildesheim",
+    "heroSubtitle": "Повече качествени запитвания чрез бързи сайтове, ясни пътища за контакт и измерим маркетинг.",
+    "heroTrustline": "Локално в Hildesheim. Стратегически в Niedersachsen. Приложимо в цяла Германия.",
+    "primaryCta": "Безплатен анализ на сайт",
+    "section": {
+      "about": "За нас",
+      "localAdvantages": "Локални предимства",
+      "how": "Как работим",
+      "value": "Стойност",
+      "trust": "Доверие"
+    },
+    "blocks": {
+      "who": {
+        "title": "За локален бизнес",
+        "text": "Уебсайтове, lead системи и маркетинг за компании, които искат предвидимо повече запитвания."
+      },
+      "focus": {
+        "title": "Една система вместо отделни решения",
+        "text": "Сайтът, каналите за контакт, кампаниите и tracking-ът работят като един ясен процес."
+      },
+      "locality": {
+        "title": "Локалната близост като предимство",
+        "subtitle": "Бърза координация, ясни приоритети и измерими резултати.",
+        "text1": "Работим директно с локални компании без дълги агентски вериги и излишна бюрокрация.",
+        "i1": "Директна комуникация без посредници",
+        "i2": "Бързо изпълнение вместо дълги съгласувания",
+        "i3": "Разбиране за локални пазари и бюджети",
+        "text2": "Решенията се вземат по-бързо, а проектите не висят със седмици в одобрения.",
+        "text3": "Това спестява време, намалява разходите и ускорява резултатите.",
+        "text4": "Познаваме реалността на малкия и средния бизнес: ограничени бюджети, малко време и нужда от ясен резултат.",
+        "text5": "Затова работим прагматично и структурирано - от анализа до оптимизацията."
+      }
+    },
+    "photoAlt": "Владислав, основател на VS Web Studio от Hildesheim",
+    "photoCaption": "Владислав - основател на VS Web Studio",
+    "photoFacts": {
+      "f1": "Фокус: локален бизнес",
+      "f2": "Локация: Hildesheim",
+      "f3": "Проекти: в цяла Германия"
+    },
+    "geo": {
+      "local": "Hildesheim",
+      "region": "Niedersachsen",
+      "country": "В цяла Германия"
+    },
+    "localPriority": "Кратки пътища. Ясни приоритети. Фокус върху резултата.",
+    "how": {
+      "s1": {
+        "title": "1. Разбираме",
+        "text": "Анализираме аудиторията, офертата и пазара."
+      },
+      "s2": {
+        "title": "2. Изпълняваме",
+        "text": "Пускаме сайта, lead системата и кампаниите."
+      },
+      "s3": {
+        "title": "3. Оптимизираме",
+        "text": "Анализираме данните и подобряваме резултатите."
+      }
+    },
+    "cards": {
+      "work": {
+        "title": "Ясни процеси",
+        "desc": "Кратки пътища. Ясна отговорност."
+      },
+      "ai": {
+        "title": "AI First",
+        "desc": "Автоматизация там, където спестява време."
+      },
+      "leads": {
+        "title": "Фокус върху lead-ите",
+        "desc": "Дизайнът и маркетингът работят заедно."
+      }
+    },
+    "results": {
+      "title": "Какво получават клиентите",
+      "i1": "Бърз сайт, който работи добре на всеки смартфон",
+      "i2": "Ясни начини за контакт: обаждане, форма, записване",
+      "i3": "Измерими запитвания с tracking и маркетингови данни"
+    },
+    "trust": {
+      "projects": {
+        "label": "Брой проекти",
+        "value": "120+",
+        "text": "Сайтове, lead funnel-и и relaunch проекти."
+      },
+      "industries": {
+        "label": "Ниши",
+        "value": "12",
+        "text": "Занаятчии, практики, гастрономия, beauty, образование и локални услуги."
+      },
+      "focus": {
+        "label": "Фокус",
+        "value": "Локално + Измеримо",
+        "text": "Hildesheim, Niedersachsen и Германия с ясен lead фокус."
+      }
+    },
+    "cta": {
+      "title": "Готови ли сте за предвидими запитвания?",
+      "text": "В безплатния първи разговор ще покажем най-силните лостове за вашия сайт, lead процеси и реклама."
+    },
+    "visual": {
+      "productBadge": "Lead System",
+      "flowLabel": "Поток",
+      "flowValue": "От before към система и резултат",
+      "before": {
+        "label": "Преди",
+        "title": "Много кликове, малко яснота",
+        "i1": "Бавни страници",
+        "i2": "Неясни пътища за контакт",
+        "i3": "Нечисти данни"
+      },
+      "system": {
+        "label": "Система",
+        "phoneBadge": "Сайт",
+        "cta": "Заяви среща",
+        "pill1": "Сайт",
+        "pill2": "Контакт",
+        "pill3": "Tracking"
+      },
+      "result": {
+        "label": "Резултат",
+        "title": "Квалифицирани запитвания",
+        "text": "Измерими, по-бързо обработвани и ясно видими във funnel-а."
+      },
+      "anchor": {
+        "label": "Резултат",
+        "value": "Повече квалифицирани запитвания вместо само трафик"
+      }
+    }
+  },
+  "seoLanding": {
+    "signalsAria": "Области на услугите",
+    "signals": [
+      "Hildesheim",
+      "SEO основа",
+      "ясни услуги",
+      "повече запитвания"
+    ],
+    "finalCta": {
+      "title": "Безплатна консултация",
+      "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+      "button": "Изпрати запитване"
+    },
+    "pages": {
+      "webdesign-hildesheim": {
+        "eyebrow": "Уебдизайн Hildesheim",
+        "h1": "Уебдизайн Hildesheim за местни компании",
+        "lead": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      },
+      "website-erstellen-lassen": {
+        "eyebrow": "Уебдизайн Hildesheim",
+        "h1": "Уебдизайн Hildesheim",
+        "lead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      },
+      "seo-hildesheim": {
+        "eyebrow": "SEO Hildesheim",
+        "h1": "SEO Hildesheim",
+        "lead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      },
+      "lead-systeme": {
+        "eyebrow": "Lead системи",
+        "h1": "Lead системи",
+        "lead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      },
+      "websites-fuer-handwerker": {
+        "eyebrow": "Уебдизайн Hildesheim",
+        "h1": "Уебдизайн Hildesheim",
+        "lead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "h1": "Често задавани въпроси",
+        "lead": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+        "cta": "Безплатна консултация",
+        "sections": [
+          {
+            "title": "ясни услуги",
+            "text": "Помагаме на малки местни компании да изглеждат професионално онлайн и да получават повече качествени запитвания.",
+            "points": [
+              "SEO основа",
+              "ясни услуги",
+              "повече запитвания"
+            ]
+          },
+          {
+            "title": "Услуги",
+            "text": "За занаятчии, ресторанти, практики, студиа и услуги, които искат по-професионално онлайн присъствие и повече запитвания.",
+            "points": [
+              "Уебдизайн Hildesheim",
+              "SEO",
+              "Lead системи"
+            ]
+          },
+          {
+            "title": "Контакт",
+            "text": "Опишете накратко бизнеса, целта и дали вече имате сайт. След това предлагаме правилната следваща стъпка.",
+            "points": [
+              "Изпрати запитване",
+              "Безплатна консултация",
+              "Онлайн в цяла Германия"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "portfolioPage": {
+    "hero": {
+      "imageAlt": "Уебсайтовете са само началото. Изграждам свързани дигитални системи — от CRM и автоматизация на лийдове до социални мрежи, AI ботове и интелигентни клиентски процеси.",
+      "eyebrow": "Hildesheim · Digital Growth Portfolio",
+      "title": "Дигитални решения, които превръщат",
+      "accent": "вниманието в растеж.",
+      "description": "Уебсайтовете са само началото. Изграждам свързани дигитални системи — от CRM и автоматизация на лийдове до социални мрежи, AI ботове и интелигентни клиентски процеси.",
+      "primary": "Вижте 10 проекта",
+      "secondary": "Обсъдете решение",
+      "scroll": "↓",
+      "stats": {
+        "projects": "реални проекта",
+        "areas": "области на решения",
+        "goal": "цел: повече клиенти"
+      }
+    },
+    "industries": {
+      "aria": "Industries we want to support digitally",
+      "label": "Създаваме решения за тези сфери",
+      "note": "Примерни целеви сфери — без твърдение за съществуващи клиентски отношения.",
+      "items": {
+        "handwerk": "Handwerk",
+        "practices": "Praxen",
+        "workshops": "Werkstätten",
+        "gastronomy": "Gastronomie",
+        "beauty": "Beauty",
+        "realEstate": "Immobilien",
+        "lawFirms": "Kanzlei",
+        "fitness": "Fitness",
+        "coaching": "Coaching",
+        "retail": "��\u001cе�\u0018��\u0018�aни �\u0018�\u0019�\u0018�л�\u0018�\u0019ги"
+      }
+    },
+    "projects": {
+      "eyebrow": "Selected work / 2025—2026",
+      "title": "Опит, който се вижда.",
+      "description": "Подбрани реални проекти от моя GitHub с активен сайт, код, целева аудитория, задача и конкретна бизнес стойност.",
+      "previewAlt": "Опит, който се вижда.: {{title}}",
+      "impact": "Бизнес ефект",
+      "live": "Активен проект",
+      "source": "GitHub",
+      "github": "GitHub",
+      "items": {
+        "handwerk": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "workshop": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "beauty": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "studio": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "sabsus": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "airtexno": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "srm": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "meterflow": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "healthai": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        },
+        "photography": {
+          "sector": "Активен проект",
+          "description": "Дигитално решение, проектирано и разработено за реален бизнес сценарий.",
+          "impact": "Опростява пътя на клиента и помага на екипа да работи по-ефективно."
+        }
+      }
+    },
+    "capabilities": {
+      "eyebrow": "Beyond websites",
+      "title": "Една дигитална система вместо отделни инструменти.",
+      "intro": "Всяко решение започва с вашите процеси, клиенти и ясна бизнес цел.",
+      "items": {
+        "websites": {
+          "title": "Уебсайтове за конверсии",
+          "description": "Уточняваме цели, аудитория, услуги, съдържание и желани запитвания, след което изграждаме структура, прототип, responsive разработка, форми, анализи, тестове и пускане."
+        },
+        "crm": {
+          "title": "CRM и потоци от лийдове",
+          "description": "CRM събира контакти, запитвания, задачи, оферти и последващи действия на едно място, за да не се губят информация и възможности."
+        },
+        "ai": {
+          "title": "AI агенти и чатботове",
+          "description": "Отговарят на въпроси, квалифицират лийдове, записват часове и помагат на клиентите в сайта, WhatsApp и други канали с предаване към човек."
+        },
+        "social": {
+          "title": "Системи за социални мрежи",
+          "description": "Подреждаме профили, съдържателен план, одобрение и публикуване, свързваме кампании с landing страници и интегрираме ботове за чести въпроси."
+        },
+        "automation": {
+          "title": "Бизнес автоматизация",
+          "description": "Свързваме форми, имейл, календари, CRM, фактури и известия, така че данните да се движат автоматично и рутинната работа да намалее."
+        },
+        "analytics": {
+          "title": "Анализи и растеж",
+          "description": "Настройваме събития, табла и отчети, които показват кои канали и процеси носят запитвания, продажби и растеж."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "От Хилдесхайм до вашия бизнес",
+      "title": "Какво трябва да работи автоматично във вашата компания?",
+      "description": "Започваме от целта, а не от инструмента: по-подходящи клиенти, по-малко рутина и система, която расте с компанията.",
+      "button": "Безплатна първа консултация"
+    }
+  }
+}
