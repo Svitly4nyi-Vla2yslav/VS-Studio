@@ -729,6 +729,7 @@ const PricingPage: React.FC = () => {
                     <SubscriptionMeta>{t('pricing.packages.minimumTerm')}: {WEBSITE_ABO_MIN_MONTHS} {t('pricing.packages.months')}</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.aboIncludes')}</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.includedChanges', { minutes: pkg.changeMinutes })}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.aboHourPolicy')}</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.firstYearCost')}: {pkg.websiteAboFirstYear} € {t('pricing.packages.includingSetup')}</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.afterYear')}</SubscriptionMeta>
                     <CardGroupTitle>{t('pricing.packages.maintenanceLabel')}</CardGroupTitle>
