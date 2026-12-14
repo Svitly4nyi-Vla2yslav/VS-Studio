@@ -474,8 +474,9 @@
       "empty": "Select at least one option in each block. Multiple selection is possible; For “Other” no additional fee is charged.",
       "recommended": "Recommended:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Starting price:",
       "supportMonthly": "Hosting & maintenance / month",
@@ -753,7 +754,7 @@
       },
       "coreTitle": "base",
       "plusTitle": "Extra",
-      "subscriptionTitle": "Support subscription",
+      "subscriptionTitle": "Website subscription (site creation included)",
       "subscriptionIncludesTitle": "Included",
       "outcomeLabel": "Result:",
       "starter": {
@@ -827,17 +828,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Per"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
+        "landing": "Responsive website",
         "multi": "Multi-page website",
-        "crm": "CRM integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "crm": "Contact form",
+        "ai": "Blog or news section",
+        "ads": "Extended SEO structure",
+        "dashboard": "Gallery and services"
       }
     },
     "trust": {
