@@ -1,5 +1,5 @@
 import type { AssistantService } from '../../features/ai-assistant/types';
-import { CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange, getWebsitePricingReference } from '../pricingCatalog';
+import { WEBSITE_PRICING_PACKAGES, getPackageRange, getWebsitePricingReference } from '../pricingCatalog';
 
 export const servicesUk: AssistantService[] = [
   {
