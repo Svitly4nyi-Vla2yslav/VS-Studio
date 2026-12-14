@@ -474,8 +474,9 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
       "supportMonthly": "Hosting & Pflege / Monat",
@@ -753,7 +754,7 @@
       },
       "coreTitle": "Basis",
       "plusTitle": "Extra",
-      "subscriptionTitle": "Support Abo",
+      "subscriptionTitle": "Website-Abo (Website-Erstellung inklusive)",
       "subscriptionIncludesTitle": "Enthalten",
       "outcomeLabel": "Ergebnis:",
       "starter": {
@@ -827,17 +828,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Multi-page Website",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "landing": "Responsives Website-Design",
+        "multi": "Mehrseitige Website",
+        "crm": "Kontaktformular",
+        "ai": "Blog oder News-Bereich",
+        "ads": "Erweiterte SEO-Struktur",
+        "dashboard": "Galerie und Leistungen"
       }
     },
     "trust": {
