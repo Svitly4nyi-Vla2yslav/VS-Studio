@@ -1,5 +1,5 @@
 import type { AssistantService } from '../../features/ai-assistant/types';
-import { AI_MUSIC_PACKAGES, CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange } from '../pricingCatalog';
+import { AI_MUSIC_PACKAGES, CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange, getWebsitePricingReference } from '../pricingCatalog';
 
 export const servicesEn: AssistantService[] = [
   {
@@ -14,8 +14,7 @@ export const servicesEn: AssistantService[] = [
     pricingModel: 'one_time',
     estimateRange: getPackageRange('starter'),
     timeline: 'about 2 to 4 weeks',
-    estimateHint:
-      `On the Pricing page, Starter is usually EUR ${WEBSITE_PRICING_PACKAGES.starter.rangeFrom}-${WEBSITE_PRICING_PACKAGES.starter.rangeTo}; for more scope, Business starts from EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}. After choosing parameters, the Configurator shows EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
+    estimateHint: getWebsitePricingReference('en'),
     keywords: ['website', 'web', 'homepage', 'landing page', 'new site', 'build'],
   },
   {
@@ -25,13 +24,11 @@ export const servicesEn: AssistantService[] = [
       'A relaunch for existing websites with better structure, stronger trust signals, and clearer conversion paths.',
     businessValue:
       'Useful when traffic already exists, but the current website looks dated or converts too weakly.',
-    pricingFrom: `from EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.business.priceFrom,
+    pricingFrom: "Price on individual quotation",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('business'),
     timeline: 'about 1 to 3 weeks',
-    estimateHint:
-      `The effort mainly depends on how many pages, assets, and technical issues need to be carried over. The Business range on the Pricing page is usually EUR ${WEBSITE_PRICING_PACKAGES.business.rangeFrom}-${WEBSITE_PRICING_PACKAGES.business.rangeTo}.`,
+    estimateHint: "A redesign of an existing site is quoted according to scope. A new standard one-pager costs €269; wider redesign work is quoted separately.",
     keywords: ['redesign', 'relaunch', 'refresh', 'improve website', 'modernize'],
   },
   {
@@ -41,13 +38,11 @@ export const servicesEn: AssistantService[] = [
       'Google Ads, Meta Ads, or local campaigns with clean tracking and a focus on qualified leads.',
     businessValue:
       'A good fit when you need predictable demand or want to accelerate an existing lead funnel.',
-    pricingFrom: `from EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom} plus ad budget`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Price on individual quotation",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'setup usually in 5 to 10 business days',
-    estimateHint:
-      `Ads require both setup and a sensible media budget, plus clear conversion goals. On the Pricing page, ads setup is part of Pro from EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}.`,
+    estimateHint: "Ad campaigns and media spend are not included in website packages. Campaign setup and third-party budgets are quoted separately.",
     keywords: ['ads', 'advertising', 'google ads', 'meta ads', 'campaign', 'campaigns'],
   },
   {
@@ -57,13 +52,11 @@ export const servicesEn: AssistantService[] = [
       'An AI assistant for website chat, Instagram, Facebook Messenger, WhatsApp, Telegram, lead qualification, booking requests, and early project intake.',
     businessValue:
       'Especially useful when prospects should get quick replies and a clear next step across social channels and outside office hours.',
-    pricingFrom: `from EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Price on individual quotation",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'about 2 to 5 weeks',
-    estimateHint:
-      `The scope depends on the amount of knowledge, lead logic, multilingual support, and team handoff required. On the Pricing page, AI lead qualification is part of Pro from EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}.`,
+    estimateHint: "A full AI chatbot with integrations is quoted separately, and is not included in the BUSINESS website package.",
     keywords: ['ai', 'chatbot', 'assistant', 'automation', 'lead qualification'],
   },
   {
@@ -104,13 +97,11 @@ export const servicesEn: AssistantService[] = [
     shortDescription: 'Clean event tracking for forms, calls, bookings, and campaign reporting.',
     businessValue:
       'Important when decisions should be based on data rather than guesswork.',
-    pricingFrom: `from EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.starter.priceFrom,
+    pricingFrom: "Price on individual quotation",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('starter'),
     timeline: 'about 3 to 7 business days',
-    estimateHint:
-      `Basic tracking is included in Starter from EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom}; CRM or marketing dashboards are usually Business or Pro scope.`,
+    estimateHint: "Extended analytics and tracking are quoted separately; basic SEO and contact forms are included in website packages.",
     keywords: ['tracking', 'analytics', 'ga4', 'pixel', 'measurement', 'events'],
   },
   {
@@ -128,8 +119,7 @@ export const servicesEn: AssistantService[] = [
       to: WEBSITE_PRICING_PACKAGES.pro.supportMonthly,
     },
     timeline: 'ongoing',
-    estimateHint:
-      `The right support tier depends on how often content, campaigns, or technical tasks come up: Starter EUR ${WEBSITE_PRICING_PACKAGES.starter.supportMonthly}/month, Business EUR ${WEBSITE_PRICING_PACKAGES.business.supportMonthly}/month, Pro EUR ${WEBSITE_PRICING_PACKAGES.pro.supportMonthly}/month.`,
+    estimateHint: "Hosting and maintenance after one-time purchase: START €16, PLUS €33, BUSINESS €59 per month (optional, cancel monthly). The one-hour monthly maintenance budget is included only in the 12-month Website-Abo.",
     keywords: ['support', 'maintenance', 'care', 'updates', 'help'],
   },
 ];
