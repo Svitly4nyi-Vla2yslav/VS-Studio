@@ -1,1 +1,1557 @@
-{"languages":{"de":"Deutsch","uk":"Українська","tr":"Türkçe","ar":"العربية","pl":"Polski","ku":"Kurmancî","fa":"فارسی","it":"Italiano","es":"Español","el":"Ελληνικά","ro":"Rom�n\u0003","bg":"Български"},"common":{"projectRequest":"Solicitar proyecto","viewPrices":"Ver precios","cancel":"Cancelar"},"header":{"menu":"Menu","menuAria":"Abrir menÒº de navegaciÒ³n","services":"Services","preise":"Preise","referenzen":"Referencias","ueberUns":"Acerca de nosotros","kontakt":"Contacto","startseite":"Inicio","webdesignHildesheim":"Diseño web Hildesheim","seo":"SEO","leadSysteme":"Sistemas de leads","portfolio":"Portfolio"},"footer":{"tagline":"VS Studio �\u001a· Sitios web, aplicaciones web, anuncios y automatizaciones","impressum":"Pie de imprenta","datenschutz":"ProtecciÒ³n de datos","agb":"TÒ©rminos y condiciones","cookies":"galletas","cookieSettings":"ConfiguraciÒ³n de cookies","blog":"Blog","description":"Diseño web, sitios, SEO y sistemas de leads para negocios locales en Hildesheim y Baja Sajonia.","columns":{"services":"Servicios","regions":"Regiones","legal":"Legal","contact":"Contacto"},"links":{"webdesign":"Diseño web Hildesheim","landingpages":"Landingpages","seoBase":"SEO","leadSystems":"Sistemas de leads","aiContent":"AI Content","freeConsultation":"Consulta gratuita","faq":"FAQ","portfolio":"Portfolio"},"regions":{"hildesheim":"Hildesheim","hannover":"Hannover","braunschweig":"Braunschweig","niedersachsen":"Niedersachsen","onlineGermany":"Online en toda Alemania"}},"cookie":{"aria":"Cookie-Einwilligung","bannerText":"Wir nutzen Cookies nach DSGVO/TTDSG: notwendige Cookies sind aktiv, optionale Cookies (Statistik/Marketing) nur mit Einwilligung. Mehr Infos in","onlyEssential":"Nur essenziell","settings":"Einstellungen","acceptAll":"Alle akzeptieren","modalTitle":"Datenschutz-Einstellungen","modalText":"Du kannst deine Einwilligung jederzeit in den Cookie-Einstellungen Ò¤ndern.","essential":"Essenzielle Cookies (immer aktiv)","statistics":"Statistik (z. B. Reichweite, Nutzung)","marketing":"Marketing (z. B. Social/Ads Tracking)","saveSelection":"Auswahl speichern"},"home":{"heroTitle":"Sitios web que generan consultas en lugar de simplemente verse bien.","heroSubtitle":"Posicionamiento claro, implementaciÒ³n rÒ¡pida y paquetes transparentes para proveedores de servicios locales en Alemania.","toFaq":"Ir a preguntas frecuentes","partnersTitle":"Aspectos destacados, grupos destinatarios y servicios","groups":{"highlights":"Aspectos destacados","forWhom":"Para quien","services":"Leistungen"},"partners":{"fastLoad":{"title":"Cargado rÒ¡pidamente","desc":"La pÒ¡gina se carga en segundos"},"moreLeads":{"title":"MÒ¡s consultas","desc":"MÒ¡s contactos a travÒ©s de formularios"},"clearPrices":{"title":"Precios claros","desc":"Conoces los costos de antemano"},"personalHelp":{"title":"Ayuda personal","desc":"Soporte directo sin hacer cola"},"handwerker":{"title":"artesano","desc":"Solicitudes por ciudad y servicio"},"praxen":{"title":"prÒ¡cticas","desc":"Los pacientes encuentran citas mÒ¡s rÒ¡pidamente"},"werkstaetten":{"title":"talleres","desc":"Borrar pÒ¡ginas de servicio con seguimiento"},"localServices":{"title":"Servicios locales","desc":"MÒ¡s visibilidad en el sitio"},"websites":{"title":"sitios web","desc":"Moderno, rÒ¡pido y optimizado para dispositivos mÒ³viles"},"webApps":{"title":"aplicaciones web","desc":"Herramientas para el equipo y los clientes"},"aiIntegration":{"title":"integraciÒ³n de IA","desc":"Chatbot para preguntas y clientes potenciales"},"socialMedia":{"title":"Redes sociales","desc":"Sitio web + Instagram/Meta conectado"},"socialAds":{"title":"Anuncios sociales","desc":"Publicidad dirigida con resultados medibles"}},"trustTitle":"Confianza con resultados concretos","trustDesc1":"solicitudes de contacto mÒ¡s en 60 dÒ­as.","trustDesc2":"menor costo por cliente potencial despuÒ©s de la correcciÒ³n de seguimiento.","trustDesc3":"tiempo promedio de carga en dispositivos mÒ³viles.","faqTitle":"FAQ","faq":{"q1":"�\u001a¿QuÒ© tan rÒ¡pido puedes empezar?","a1":"Generalmente comenzamos dentro de 3 a 5 dÒ­as hÒ¡biles. Inmediatamente despuÒ©s de su solicitud, recibirÒ¡ un breve plan con los primeros pasos.","q2":"�\u001a¿QuÒ© necesito como cliente al principio?","a2":"SÒ³lo informaciÒ³n bÒ¡sica sobre su oferta, grupo objetivo y canales de contacto. Luego le ayudaremos con la estructura, los textos y las prioridades.","q3":"�\u001a¿CÒ³mo funciona la colaboraciÒ³n?","a3":"Trabajamos en etapas cortas: concepto, diseÒ±o, implementaciÒ³n, lanzamiento. ObtendrÒ¡s actualizaciones claras para que siempre sepas quÒ© sucederÒ¡ a continuaciÒ³n.","q4":"�\u001a¿Es esto adecuado para pequeÒ±as empresas?","a4":"SÒ­. Nuestros paquetes estÒ¡n diseÒ±ados deliberadamente para empresas locales: precios claros, un inicio rÒ¡pido y un enfoque en consultas reales en lugar de solo Ò³pticas.","q5":"�\u001a¿QuÒ© pasa despuÒ©s del lanzamiento?","a5":"DespuÒ©s del lanzamiento, verificamos los datos, mejoramos los puntos de conversiÒ³n y lo apoyamos con ajustes para que el sitio funcione mejor a largo plazo.","desc":"Respuestas a preguntas frecuentes sobre plazos, costes, lanzamiento y soporte continuo."},"hero":{"bento":{"speed":{"label":"Geschwindigkeit","value":"90+ Lighthouse"},"seo":{"label":"SEO","value":"Technisches Fundament"},"leads":{"label":"Anfragen","value":"Klare CTA und Formulare"},"support":{"label":"Support","value":"Nach dem Launch"}}},"partnersSection":{"title":"Ventajas y areas de trabajo","desc":"Welche Aufgaben wir abdecken und für welche lokalen Unternehmen wir am häufigsten Websites und Lead-Funnels umsetzen."},"marquee":{"aria":"Branchen","title":"Sectores con los que trabajamos","desc":"Wählen Sie eine Richtung und sehen Sie passende Stilbeispiele. So bauen wir schneller ein präzises Angebot für Ihr Unternehmen.","items":{"handwerk":"Handwerk","praxen":"Praxen","werkstaetten":"Werkstätten","gastronomie":"Gastronomie","beauty":"Beauty","immobilien":"Immobilien","kanzlei":"Kanzlei","fitness":"Fitness","reinigung":"Reinigung","transport":"Transport","coaching":"Coaching","bildung":"Bildung"}},"process":{"title":"Como trabajamos","desc":"Ein transparenter Prozess ohne unnötige Schritte: vom kurzen Briefing bis zu Launch und Optimierung mit klaren Deadlines.","aria":"Projektphasen","stage":"Phase","nav":{"prev":"Zurück","next":"Weiter"},"steps":{"s1":{"title":"15-Minuten-Call","text":"Wir klären Aufgabe, KPI und Deadline und stimmen sofort das Launch-Format ab."},"s2":{"title":"Prototyp in 48h","text":"Wir zeigen Seitenstruktur, CTA und Lead-Flow vor der Entwicklung."},"s3":{"title":"Entwicklung in 7-14 Tagen","text":"Umsetzung, SEO-Basis, Integrationen und Analytics ohne unnötigen Overhead."},"s4":{"title":"Launch und Optimierung","text":"Wir gehen live, prüfen Conversion und liefern einen 30-Tage-Verbesserungsplan."}}},"projects":{"eyebrow":"Proyectos demo seleccionados","title":"Sitios seleccionados para negocios locales","desc":"Estos proyectos demo muestran cómo construyo sitios para negocios locales reales: claros, equilibrados y pensados para facilitar un contacto rápido.","benefitLabel":"Beneficio para el negocio","cta":{"livePreview":"Abrir demo","github":"GitHub","moreOnGithub":"Más proyectos en GitHub"},"tags":{"localLeads":"Solicitudes locales","services":"Servicios","fastContact":"Contacto rápido","booking":"Reservas","faq":"Preguntas frecuentes","onePageWebsite":"Sitio de una sola página","trust":"Confianza"},"items":{"handwerk":{"title":"Sitio para servicios de calefacción, fontanería y bombas de calor","description":"Un sitio de servicios claro para una empresa local. El visitante ve de inmediato qué servicios ofreces, dónde trabajas y cómo puede contactarte rápido.","benefit":"Ayuda a recibir más rápido llamadas y solicitudes de personas que ya están buscando un profesional."},"autoWorkshop":{"title":"Sitio para un taller mecánico","description":"Una página de servicios clara con servicios, preguntas frecuentes y contacto rápido. Sin sobrecarga y sin clics innecesarios.","benefit":"Ayuda a convertir visitantes en reservas y consultas en lugar de perderlos después de la primera visita."},"singlePageBeautySalon":{"title":"Sitio para un salón de belleza","description":"Un sitio de una sola página, visualmente fuerte, para presentar servicios, generar confianza y facilitar reservas rápidas.","benefit":"Ayuda a generar confianza desde la primera pantalla y a aumentar el número de reservas."}}},"configurator":{"title":"Configurador de oferta","desc":"Wählen Sie Projektparameter und erhalten Sie einen Startpreis sowie passende Support-Tarife.","labels":{"goal":"Ziel","integrations":"Integrationen","ads":"Werbung","term":"Zeitrahmen","content":"Content-Level","languages":"Sprachen","hosting":"Hosting","domain":"Domain","pages":"Seiten","seo":"SEO"},"options":{"common":{"other":"Andere"},"goal":{"leads":"Leads","calls":"Anrufe","booking":"Buchungen"},"integrations":{"booking":"Buchung","crm":"CRM","chat":"Chat","payments":"Zahlungen"},"ads":{"none":"Ohne Werbung","meta":"Meta","google":"Google"},"term":{"up_to_7":"Bis 1 Woche","from_7_to_14":"7-14 Tage","from_14_to_21":"14-21 Tage","from_21_to_30":"21-30 Tage"},"content":{"has":"Texte vorhanden","copy":"Copywriting nötig"},"languages":{"basic":"1 Sprache","multi":"2+ Sprachen"},"hosting":{"shared":"Shared Hosting","vps":"VPS","managed":"Managed Hosting"},"domain":{"new_domain":"Neue Domain","existing_domain":"Domain vorhanden","transfer":"Domain-Transfer"},"pages":{"one":"1 Seite","up_to_3":"Bis 3 Seiten","five_plus":"5+ Seiten"},"seo":{"base":"SEO Base","extended":"SEO Extended"}},"reset":"Alles zurücksetzen","empty":"Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.","recommended":"Empfohlen:","pack":{"starter":"START","business":"PLUS","pro":"BUSINESS"},"launchPrice":"Startpreis:","supportMonthly":"Mantenimiento mensual opcional tras la compra, sin hora garantizada","supportYearly":"Suscripción web (creación y hosting)","cta":"Kontaktanfrage und exakter Kostenvoranschlag","bullets":{"prototype":"Prototyp und Struktur mit Fokus auf Anfragen","goal":"Ziele: {{value}}","integrations":"Integrationen: {{value}}","term":"Zeitrahmen: {{value}}","hosting":"Hosting: {{value}}","domain":"Domain: {{value}}","pages":"Seiten: {{value}}","analytics":"GA4 und Event-Tracking für Formulare/Kontakte","copy_true":"Unterstützung bei Texten und Offer","copy_false":"Wir arbeiten mit Ihren vorhandenen Texten","market_note":"Orientierungspreis unter marktüblichem Niveau für kleine Unternehmen"},"brief":{"title":"Brief aus dem Angebots-Konfigurator:","goal":"Ziel: {{value}}","integrations":"Integrationen: {{value}}","ads":"Werbung: {{value}}","term":"Zeitrahmen: {{value}}","content":"Content: {{value}}","languages":"Sprachen: {{value}}","hosting":"Hosting: {{value}}","domain":"Domain: {{value}}","pages":"Seiten: {{value}}","seo":"SEO: {{value}}","launch_price":"Startpreis: {{value}}","support_monthly":"Support / Monat: {{value}}","support_yearly":"Support / Jahr (-30%): {{value}}"},"websiteAboLabel":"Suscripción web (creación y hosting)","aboSetup":"Configuración inicial única","aboChanges":"{{minutes}} minutos al mes para actualizar contenido y realizar controles","aboIncludes":"La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico","aboAfterYear":"Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.","aboPurchase":"Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.","aboHourPolicy":"Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."},"trust":{"title":"Lo que recibes en 14 dias","desc":"Konkrete Start-Ergebnisse: eine anfrageorientierte Website, eingerichtete Analytics und ein Plan für weiteres Wachstum.","deliverables":{"d1":{"title":"Prototyp in 48h","text":"Wir zeigen Struktur und CTA vor dem Coding, damit Entscheidungen planbar bleiben."},"d2":{"title":"Website für Anfragen","text":"Formular, Anruf, Messenger und mobile Version für schnelle Kontaktaufnahme."},"d3":{"title":"Analytics und Tracking","text":"GA4 plus Events, damit sichtbar wird, wo Anfragen entstehen."},"d4":{"title":"30-Tage-Optimierungsplan","text":"Klare nächste Schritte zur Conversion-Steigerung nach Launch."}}},"aiAssistantWorkflow":{"header":{"eyebrow":"AI BUSINESS AUTOMATION","title":"Así trabaja tu asistente de AI","kicker":"Dos caminos, un objetivo: ninguna solicitud se pierde.","description":"Solicitud web o llamada perdida - el asistente de AI registra la solicitud, aclara los detalles y prepara el siguiente paso."},"flows":{"website":{"label":"Website flow","title":"Solicitud web","description":"Un formulario o email se convierte en un siguiente paso claro.","steps":{"request":{"title":"Llega la solicitud","description":"Formulario o email."},"reaction":{"title":"AI reacciona","description":"La solicitud se reconoce."},"callback":{"title":"Devolución de llamada","description":"AI puede contactar."},"details":{"title":"Aclarar detalles","description":"Problema, lugar, hora deseada."},"calendar":{"title":"Revisar calendario","description":"Buscar horarios libres."},"result":{"title":"Preparar cita","description":"El siguiente paso está listo."},"summary":{"title":"Resumen","description":"Información clara para ti."}}},"missedCall":{"label":"Phone flow","title":"Llamada perdida","description":"Una llamada sin respuesta se convierte en una tarea ordenada.","steps":{"start":{"title":"Cliente llama","description":"Entra una nueva llamada."},"busy":{"title":"Nadie contesta","description":"El equipo está ocupado."},"forward":{"title":"Desvío","description":"La llamada va a AI."},"answer":{"title":"AI contesta","description":"Se saluda al cliente."},"details":{"title":"Registrar solicitud","description":"Problema y urgencia."},"slot":{"title":"Encontrar cita","description":"Se busca un horario adecuado."},"task":{"title":"Crear tarea","description":"Preparar la devolución de llamada."},"summary":{"title":"Resumen","description":"Todo visible y ordenado."}}}},"benefits":{"aria":"Beneficios del asistente de AI","items":{"lessMissed":"Menos solicitudes perdidas","fasterCallbacks":"Devoluciones más rápidas","structuredData":"Datos de clientes estructurados","fewerInterruptions":"Menos interrupciones","professionalImpression":"Primera impresión profesional"}},"cta":"Solicitar consulta gratuita","legal":"Nota: Las integraciones de teléfono, calendario y CRM se configuran individualmente. La protección de datos, el consentimiento y los requisitos técnicos se revisan según cada empresa."},"heroSupporting":"Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes.","heroPrimaryCta":"Consulta gratuita","heroPortfolioCta":"Ver ejemplos de sitios","heroTrustline":"Diseño web · Base SEO · Optimización móvil · Formulario de contacto · Google Business","localSeo":{"audienceTitle":"Sitios web para empresas locales","audienceLead":"Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas.","industries":[{"title":"Diseño web Hildesheim","text":"Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas."},{"title":"SEO","text":"Diseño web · Base SEO · Optimización móvil · Formulario de contacto · Google Business"},{"title":"Sistemas de leads","text":"Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes."},{"title":"Contacto"}],"includedTitle":"Sitios web para empresas locales","includedItems":["Hildesheim","base SEO","servicios claros","más solicitudes"],"processTitle":"Servicios","processSteps":[["base SEO","Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas."],["servicios claros","Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes."],["más solicitudes",null]],"whyTitle":"VS Web Studio","whyLead":"Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas.","whyItems":["Hildesheim","base SEO","servicios claros","más solicitudes"],"industryCtaText":"Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.","includedCtaText":"Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.","processCtaText":"Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado."}},"services":{"h1":"Leistungen mit klarem Ergebnis und Zeitplan.","subtitle":"Wir bauen nicht nur Seiten, sondern einen funktionierenden Lead-Prozess.","cards":{"websites":{"title":"Websites","desc":"Inhalt: Positionierung, UX, technische Umsetzung, Tracking."},"webAppsAi":{"title":"Web-Apps & AI","desc":"Inhalt: interne Workflows, AI-Assistenten, Formulare, Prozesse."},"ads":{"title":"Ads & Auswertung","desc":"Kampagnenaufbau, Creatives, Conversion-Tracking."},"social":{"title":"Social Integration","desc":"Plattform-Integration, DM-Flows, Retargeting."}},"deliverablesTitle":"Deliverables","deliverables":{"i1":"Strategie-Call + klarer Umsetzungsplan","i2":"Design in responsiven Breakpoints","i3":"Technische Umsetzung + Performance","i4":"Formulare, Tracking, Analytics Dashboard"},"aiSocialAdsTitle":"AI, Social, Werbung","aiCards":{"ai":{"title":"KI-Integration","desc":"Chatbots, automatische Antworten, Lead-Priorisierung."},"social":{"title":"Social Media","desc":"Content-Module, Channel-VerknÒ¼pfung, Kontaktpfade."},"ads":{"title":"Social Ads","desc":"Meta/TikTok/LinkedIn Kampagnen mit Tracking."}},"ctaTitle":"Angebot erhalten","ctaButton":"Angebot erhalten"},"pricing":{"hero":{"titleLine1":"Website and Lead System","titleLine2":"para empresas locales","titleLine3":"EUR 269","subtitle":"Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.","cta":"Primera consulta gratuita","metrics":{"leadVolume":"Lead Volume","qualifiedLeads":"Qualified Leads","costPerLead":"Cost per Lead"},"funnel":{"traffic":"Traffic","landing":"Landing","leads":"Leads","crm":"CRM","sales":"Sales"}},"flow":{"title":"Flujo del sistema de leads","steps":{"traffic":"Traffic","landing":"Landing Page","capture":"Lead Capture","crm":"CRM","sales":"Sales"}},"packages":{"title":"Paquetes y precios","badge":"Recomendado","billing":{"monthly":"Mes","yearly":"Año"},"coreTitle":"Base","plusTitle":"Extra","subscriptionTitle":"Suscripción de soporte","subscriptionIncludesTitle":"Incluye","outcomeLabel":"Resultado:","starter":{"name":"START","desc":"Paquetes claros de páginas web para pequeñas empresas.","price":"EUR 269","range":"Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.","core":["Sitio de una página con hasta 5 secciones","Formulario, lista de precios y galería","Diseño adaptable y SEO básico"],"plus":["El cliente aporta textos e imágenes","1 ronda de revisiones"],"outcome":"Paquetes claros de páginas web para pequeñas empresas."},"business":{"name":"PLUS","desc":"Paquetes claros de páginas web para pequeñas empresas.","price":"EUR 469","range":"Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.","core":["Sitio de hasta 5 páginas","Formulario, lista de precios y galería","Diseño adaptable y SEO básico"],"plus":["El cliente aporta textos e imágenes","1 ronda de revisiones"],"outcome":"Paquetes claros de páginas web para pequeñas empresas."},"pro":{"name":"BUSINESS","desc":"Paquetes claros de páginas web para pequeñas empresas.","price":"EUR 769","range":"Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.","core":["Sitio de hasta 10 páginas","Formulario, lista de precios y galería","Integraciones sencillas acordadas y estructura SEO"],"plus":["El cliente aporta textos e imágenes","2 rondas de revisiones"],"outcome":"Paquetes claros de páginas web para pequeñas empresas."},"subtitle":"Paquetes claros de páginas web para pequeñas empresas. Suscripción web (creación y hosting)","websiteCreationLabel":"Creación del sitio web","introOfferNote":"Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.","optionalSupportLabel":"Soporte opcional","websiteAboLabel":"Suscripción web (creación y hosting)","websiteAboIntro":"Creación y mantenimiento incluidos","aboIncludes":"La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico","includedChanges":"{{minutes}} minutos al mes para actualizar contenido y realizar controles","afterYear":"Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.","purchaseNote":"Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.","maintenanceNote":"Mantenimiento mensual opcional tras la compra, sin hora garantizada","maintenanceLabel":"Mantenimiento mensual opcional tras la compra, sin hora garantizada","firstYearCost":"Coste total de los primeros 12 meses","includingSetup":"incluye configuración inicial","perMonth":"mes","minimumTerm":"Duración mínima","months":"meses","setupFee":"Configuración inicial única","aboHourPolicy":"Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."},"comparison":{"title":"Feature Comparison","yes":"Si","no":"-","headers":{"feature":"Feature","starter":"START","business":"PLUS","pro":"BUSINESS"},"rows":{"landing":"Sitio adaptable","multi":"Sitio de varias páginas","crm":"Formulario de contacto","ai":"Blog o noticias","ads":"SEO avanzado","dashboard":"Galería y servicios"}},"trust":{"title":"Confianza y alcance","delivery":{"title":"Delivery 7-14 days","desc":"Clear timeline with fixed approval steps."},"support":{"title":"Support after launch","desc":"Support for handover, team setup and fine-tuning."},"dsgvo":{"title":"DSGVO Tracking","desc":"Privacy-compliant measurement with consent setup."}},"final":{"title":"Empiece con una primera consulta gratuita.","subtitle":"In 30 minutes we show the right package and build plan for your lead system.","cta":"Primera consulta gratuita"}},"references":{"h1":"Referencias con crecimiento medible.","subtitle":"Mostramos claramente quÒ© ha crecido: solicitudes, reservas, llamadas y leads.","trustline":"Todas las mÒ©tricas con contexto: periodo y mediciÒ³n.","filterTitle":"Selecciona nicho","filterAria":"Filtro de nichos","counter":"{{count}} casos relevantes","growthByNiche":"Crecimiento por sector","selectedCases":"Casos seleccionados","challengeLabel":"SituaciÒ³n inicial","solutionLabel":"SoluciÒ³n","periodLabel":"Periodo","measurementLabel":"MediciÒ³n","emptyTitle":"El prÒ³ximo caso para este nicho llegarÒ¡ pronto.","emptyText":"Mostramos solo casos con mediciÒ³n sÒ³lida y periodo claro.","beforeAfter":"Antes / DespuÒ©s","before":"Antes","after":"DespuÒ©s","beforeAlt":"Vista antes","afterAlt":"Vista despuÒ©s","sliderAria":"Mover comparaciÒ³n antes/despuÒ©s","sliderHint":"Arrastra para comparar.","ctaTitle":"�\u001a¿Quieres resultados similares?","ctaText":"Analizamos tu situaciÒ³n y mostramos un plan realista de 30-90 dÒ­as.","cta":"Solicitar proyecto similar","filters":{"all":"Todos"},"niches":{"handwerk":"Handwerk","praxen":"Praxen","werkstatt":"Werkstatt","gastronomie":"Gastronomie","beauty":"Beauty","immobilien":"Immobilien","kanzlei":"Kanzlei","fitnessPhysio":"Fitness/Physio","reinigung":"Reinigung","umzugTransport":"Umzug/Transport","coachingBeratung":"Coaching/Beratung","bildungKurse":"Bildung/Kurse"},"metrics":{"moreRequests":"MÒ¡s solicitudes","moreAppointments":"MÒ¡s reservas de cita","moreCalls":"MÒ¡s llamadas","moreReservations":"MÒ¡s reservas","moreBookings":"MÒ¡s reservas de servicios","moreLeads":"MÒ¡s leads","moreIntroCalls":"MÒ¡s llamadas iniciales","moreTrialSessions":"MÒ¡s sesiones de prueba","moreOffers":"MÒ¡s solicitudes de presupuesto","moreQualifiedLeads":"MÒ¡s leads cualificados","moreFirstContacts":"MÒ¡s primeros contactos","moreCourseSignups":"MÒ¡s inscripciones a cursos","budgetEfficiency":"Eficiencia del presupuesto","moreInteractions":"MÒ¡s interacciones","moreLeadsPerBudget":"MÒ¡s leads por presupuesto","moreConsultations":"MÒ¡s consultas"},"cases":{"c1":{"title":"Empresa de fontanerÒ­a (regiÒ³n de Hannover)","challenge":"Pocas solicitudes a pesar del buen alcance.","solution":"Se reestructuraron pÒ¡ginas de servicios, se optimizaron CTA y se activÒ³ el tracking de contacto."},"c2":{"title":"ClÒ­nica de fisioterapia (Hildesheim)","challenge":"Pocas solicitudes de cita online.","solution":"Se simplificÒ³ el flujo de cita, se aceleraron las pÒ¡ginas mÒ³viles y se aclararon vÒ­as de contacto."},"c3":{"title":"Taller de carrocerÒ­a (zona de Harburg)","challenge":"Muchos contactos pero pocos trabajos adecuados.","solution":"Se aÒ±adiÒ³ cualificaciÒ³n de lead en el formulario y una landing por servicio."},"c4":{"title":"Restaurante (Baja Sajonia)","challenge":"Pocas reservas entre semana.","solution":"Se simplificÒ³ la reserva y se reiniciaron campaÒ±as locales."},"c5":{"title":"Agencia inmobiliaria (Baja Sajonia)","challenge":"Pocos leads cualificados de propietarios.","solution":"PÒ¡ginas de inmuebles estructuradas por intenciÒ³n de bÒºsqueda y solicitud mÒ¡s directa."},"c6":{"title":"AsesorÒ­a fiscal (regiÒ³n de Hannover)","challenge":"Baja conversiÒ³n en pÒ¡ginas de servicios.","solution":"Se simplificaron contenidos, se aÒ±adieron textos de confianza y se destacÒ³ el primer contacto."}},"performanceDashboard":"Panel de rendimiento","growthCurve90":"Curva de crecimiento de 90 dÒ­as","growthChartAria":"GrÒ¡fico de crecimiento","resultLabel":"Resultado","trendAria":"Tendencia de {{niche}}","compareGraphAria":"GrÒ¡fico antes y despuÒ©s","dayLabel":"DÒ­a {{day}}","beforeLegend":"Antes: dinÒ¡mica dÒ©bil","afterLegend":"DespuÒ©s: crecimiento estable","filterGroups":{"all":"Todos","localServices":"Servicios locales","healthBeauty":"Salud y Belleza","professional":"Profesional"},"kpis":{"traffic":"TrÒ¡fico","leads":"Leads","conversion":"ConversiÒ³n"},"daysUnit":"dÒ­as"},"about":{"h1":"Ò�\u001cber uns","subtitle":"Wir sind ein kleines Umsetzungsteam fÒ¼r lokale Unternehmen.","cards":{"work":{"title":"Wie wir arbeiten","desc":"Kurze Wege, klare Verantwortungen."},"ai":{"title":"AI First","desc":"Automationen dort, wo sie Zeit sparen."},"leads":{"title":"Lead Focus","desc":"Design und Marketing arbeiten zusammen."}},"ctaTitle":"Kontakt","photoPlaceholder":"Foto: PortrÒ¤t des GrÒ¼nders von VS Web Studio (Vladyslav)","photoCaption":"Vladyslav, GrÒ¼nder von VS Web Studio. Hildesheim.","photoAlt":"Vladyslav, Webentwickler von VS Web Studio aus Hildesheim","geo":{"local":"Wir arbeiten hier: Hildesheim","region":"Hauptregion: Niedersachsen","country":"MÒ¶glich: ganz Deutschland"},"intro1":"Ich bin Vladyslav, GrÒ¼nder von VS Web Studio. Ich arbeite aus Hildesheim und unterstÒ¼tze zuerst Unternehmen direkt in der Stadt und Umgebung. ZusÒ¤tzlich betreue ich Projekte in ganz Niedersachsen und bei Bedarf in ganz Deutschland.","intro2":"Mein Ziel ist einfach: nicht nur eine schÒ¶ne Website, sondern eine Website, die verkauft und neue Kunden bringt. Deshalb fokussieren wir Struktur, Geschwindigkeit, Vertrauen, Tracking und klare Kontaktwege (Anruf, Formular, Messenger, Termin).","intro3":"Wir sind ein kleines Team mit bewÒ¤hrten Partnern (Design, Content, Werbung). Dadurch arbeiten wir schnell, ohne unnÒ¶tige BÒ¼rokratie, und bringen Projekte bis zum Ergebnis.","localPriority":"Hildesheim ist unser Fokus: Lokale Betriebe brauchen schnelle Kommunikation und ein echtes VerstÒ¤ndnis fÒ¼r den Markt vor Ort.","miniFactsTitle":"Was wir konkret machen","miniFacts":{"i1":"Klare Schritte ohne Fachchinesisch","i2":"Transparente Updates in jeder Projektphase","i3":"Launch und laufende Optimierung nach Daten"},"whatYouGetTitle":"Was Sie konkret erhalten","whatYouGet":{"i1":"Eine schnelle Website, die auf dem Smartphone sauber funktioniert","i2":"Klare Seitenstruktur mit starken CTA-Elementen","i3":"Eingerichtetes Tracking, damit Sie die Quellen Ihrer Anfragen sehen","i4":"Automationen, die Zeit sparen und die Conversion erhÒ¶hen"},"contactTitle":"Kontakt","contactText":"Schreiben Sie uns, welches GeschÒ¤ft Sie in Hildesheim oder der Region haben und was verbessert werden soll (Anfragen, Werbung, Website). Sie erhalten einen klaren Plan mit Zeitrahmen.","contactButton":"Projekt anfragen"},"contact":{"h1":"Contacto y solicitud para tu proyecto","responseTime":"Tiempo de respuesta actual:","quickContacts":"Contactos rapidos","form":{"name":"Nombre","business":"Negocio","need":"Que necesitas exactamente?","submit":"Enviar solicitud"}},"blog":{"h1":"Blog / Insights","subtitle":"Artikel zu Website, Leads, SEO, Ads und Automationen.","cards":{"c1":"AI-Workflows im Website Funnel","c2":"Social-Prozesse ohne Chaos","c3":"Social Ads mit sauberem Tracking","c4":"Automationen fÒ¼r Erstkontakt"},"leadMagnet":"Lead Magnet","emailPlaceholder":"E-Mail fÒ¼r den Guide","getGuide":"Guide erhalten"},"niche":{"handwerker":{"h1":"Websites fÒ¼r Handwerker: mehr passende Anfragen.","p":"Klare Leistungen, lokale Sichtbarkeit, einfache Kontaktwege."},"praxis":{"h1":"Websites fÒ¼r Praxen: weniger RÒ¼ckfragen, mehr Terminanfragen.","p":"Patientenfreundliche Struktur und klarer Online-Erstkontakt."},"werkstatt":{"h1":"Websites fÒ¼r WerkstÒ¤tten: planbare Leads statt Zufall.","p":"Service-orientierte Seiten mit messbarer Conversion."}},"legal":{"impressum":{"h1":"Impressum","subtitle":"Angaben gemÒ¤ÒŸ �\u001a§ 5 TMG.","l1":"VS Studio","l2":"MusterstraÒŸe 10, 10115 Berlin, Deutschland","l3":"E-Mail: kontakt@vs-web-studio.de","l4":"Telefon: +49 30 1234567","l5":"Vertreten durch: Vladyslav"},"datenschutz":{"h1":"DatenschutzerklÒ¤rung","subtitle":"Kurzinformation zur Verarbeitung personenbezogener Daten.","l1":"Wir verarbeiten Daten nur zweckgebunden (Kontaktanfragen, Angebotserstellung, Statistik).","l2":"Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO.","l3":"Betroffene Rechte: Auskunft, Berichtigung, LÒ¶schung, EinschrÒ¤nkung, Widerspruch.","l4":"Kontakt fÒ¼r Datenschutz: datenschutz@vs-web-studio.de"},"agb":{"h1":"AGB","subtitle":"Optionale allgemeine GeschÒ¤ftsbedingungen.","l1":"Leistungen werden gemÒ¤ÒŸ Angebot und vereinbartem Umfang erbracht.","l2":"Zahlungsbedingungen, Nutzungsrechte und GewÒ¤hrleistung richten sich nach dem Vertrag."},"cookies":{"h1":"Cookie-Hinweise","subtitle":"Informationen zu eingesetzten Cookies und Messdiensten.","l1":"Technisch notwendige Cookies sichern die FunktionalitÒ¤t der Website.","l2":"Optionale Analyse-Cookies helfen bei der Optimierung von Inhalten und Kampagnen."}},"alert":{"success":"Erfolg! Deine Anfrage wurde gesendet.","error":"Fehler! Bitte versuche es spaeter erneut."},"contact2":{"form":{"success":"Danke! Wir melden uns bald bei dir.","error":"Senden fehlgeschlagen. Bitte erneut versuchen."}},"feedback2":{"form":{"success":"Danke für dein Feedback!","error":"Feedback konnte nicht gesendet werden."}},"aboutPage":{"heroEyebrow":"VS Studio | Hildesheim | Baja Sajonia | Alemania","heroTitleLine1":"Sitios web y","heroTitleLine2":"sistemas de leads","heroTitleLine3":"para negocios locales","heroTitleLine4":"en Hildesheim","heroSubtitle":"Mas solicitudes cualificadas gracias a sitios web rapidos, rutas de contacto claras y marketing medible.","heroTrustline":"Local en Hildesheim. Estrategico en Baja Sajonia. Aplicable en toda Alemania.","primaryCta":"Analisis gratuito del sitio web","section":{"about":"Sobre nosotros","localAdvantages":"Ventajas locales","how":"Como trabajamos","value":"Valor","trust":"Confianza"},"blocks":{"who":{"title":"Para negocios locales","text":"Sitios web, sistemas de leads y marketing para empresas que quieren mas solicitudes de forma previsible."},"focus":{"title":"Un sistema en lugar de soluciones sueltas","text":"Sitio web, rutas de contacto, campanas y tracking funcionan como un proceso claro."},"locality":{"title":"La cercania local como ventaja","subtitle":"Coordinacion rapida, prioridades claras y resultados medibles.","text1":"Trabajamos directamente con empresas locales, sin largas cadenas de agencias ni burocracia innecesaria.","i1":"Comunicacion directa sin rodeos","i2":"Implementacion rapida en vez de largas aprobaciones","i3":"Entendimiento de mercados y presupuestos locales","text2":"Las decisiones se toman mas rapido y los proyectos no se quedan semanas en ciclos de aprobacion.","text3":"Eso ahorra tiempo, reduce costes y acelera los resultados del marketing.","text4":"Conocemos la realidad de las pequenas y medianas empresas: presupuestos limitados, poco tiempo y necesidad de resultados claros.","text5":"Por eso trabajamos de forma pragmatica y estructurada, desde el analisis hasta la optimizacion."}},"photoAlt":"Vladyslav, fundador de VS Web Studio en Hildesheim","photoCaption":"Vladyslav - fundador de VS Web Studio","photoFacts":{"f1":"Enfoque: negocios locales","f2":"Ubicacion: Hildesheim","f3":"Proyectos: en toda Alemania"},"geo":{"local":"Hildesheim","region":"Baja Sajonia","country":"Toda Alemania"},"localPriority":"Caminos cortos. Prioridades claras. Enfoque en resultados.","how":{"s1":{"title":"1. Entender","text":"Analizamos publico objetivo, oferta y mercado."},"s2":{"title":"2. Implementar","text":"Lanzamos sitio web, sistema de leads y campanas."},"s3":{"title":"3. Optimizar","text":"Analizamos datos y mejoramos resultados."}},"cards":{"work":{"title":"Procesos claros","desc":"Caminos cortos. Responsabilidad clara."},"ai":{"title":"AI First","desc":"Automatizacion donde realmente ahorra tiempo."},"leads":{"title":"Enfoque en leads","desc":"Diseno y marketing trabajan juntos."}},"results":{"title":"Lo que reciben los clientes","i1":"Un sitio web rapido que carga bien en cualquier smartphone","i2":"Rutas de contacto claras: llamada, formulario, cita","i3":"Solicitudes medibles con tracking y datos de marketing"},"trust":{"projects":{"label":"Numero de proyectos","value":"120+","text":"Sitios web, funnels de leads y relanzamientos."},"industries":{"label":"Sectores","value":"12","text":"Oficios, consultas, gastronomia, beauty, educacion y servicios locales."},"focus":{"label":"Enfoque","value":"Local + Medible","text":"Hildesheim, Baja Sajonia y Alemania con un claro enfoque en leads."}},"cta":{"title":"Listos para solicitudes previsibles?","text":"En la primera llamada gratuita mostramos las mayores palancas para su sitio web, procesos de leads y publicidad."},"visual":{"productBadge":"Lead System","flowLabel":"Flujo","flowValue":"De before a sistema y resultado","before":{"label":"Antes","title":"Muchos clics, poca claridad","i1":"Paginas lentas","i2":"Rutas de contacto poco claras","i3":"Datos sin limpiar"},"system":{"label":"Sistema","phoneBadge":"Website","cta":"Solicitar cita","pill1":"Website","pill2":"Contacto","pill3":"Tracking"},"result":{"label":"Resultado","title":"Solicitudes cualificadas","text":"Medibles, respondidas mas rapido y visibles claramente en el funnel."},"anchor":{"label":"Resultado","value":"Mas solicitudes cualificadas en lugar de solo trafico web"}}},"seoLanding":{"signalsAria":"Áreas de servicio","signals":["Hildesheim","base SEO","servicios claros","más solicitudes"],"finalCta":{"title":"Solicitar consulta gratuita","text":"Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.","button":"Enviar solicitud"},"pages":{"webdesign-hildesheim":{"eyebrow":"Diseño web Hildesheim","h1":"Diseño web Hildesheim para empresas locales","lead":"VS Web Studio crea sitios modernos que generan confianza, funcionan bien en móvil y facilitan solicitudes claras.","cta":"Solicitar consulta gratuita","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]},"website-erstellen-lassen":{"eyebrow":"Crear sitio web","h1":"Crear una web profesional, moderna y clara","lead":"Encargue una web que no solo se vea bien, sino que explique servicios y facilite el contacto.","cta":"Hablar del proyecto","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]},"seo-hildesheim":{"eyebrow":"SEO Hildesheim","h1":"SEO Hildesheim - que le encuentren mejor","lead":"Base SEO para negocios locales: páginas claras, palabras clave locales, técnica rápida y contenido comprensible.","cta":"Revisar base SEO","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]},"lead-systeme":{"eyebrow":"Sistemas de leads","h1":"Sistemas de leads para empresas locales","lead":"Más solicitudes en lugar de solo visitantes: formularios, procesos y automatización.","cta":"Solicitar sistema de leads","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]},"websites-fuer-handwerker":{"eyebrow":"Web para oficios","h1":"Web para profesionales y oficios","lead":"Sitios modernos para oficios con servicios claros, referencias, SEO local y foco en solicitudes.","cta":"Modernizar la web","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]},"faq":{"eyebrow":"FAQ","h1":"Preguntas frecuentes","lead":"Respuestas sobre diseño web, creación de sitios, SEO, costes, plazos y colaboración con VS Web Studio.","cta":"Hacer otra pregunta","sections":[{"title":"Sitios modernos que generan confianza","text":"Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.","points":["inicio claro","servicios comprensibles","optimización móvil"]},{"title":"¿Para qué sectores?","text":"El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.","points":["oficios","restaurantes y cafés","consultas, estudios y servicios"]},{"title":"¿Qué incluye?","text":"Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.","points":["diseño responsive","base SEO","formulario y CTAs claros"]},{"title":"Por qué importa el diseño local","text":"Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.","points":["keywords locales","soporte Google Business","foco en solicitudes"]}]}}},"portfolioPage":{"hero":{"imageAlt":"Los sitios web son solo el comienzo. Creo sistemas digitales conectados: desde CRM y automatización de leads hasta redes sociales, bots de IA y procesos inteligentes de atención al cliente.","eyebrow":"Hildesheim · Digital Growth Portfolio","title":"Soluciones digitales que convierten","accent":"la atención en crecimiento.","description":"Los sitios web son solo el comienzo. Creo sistemas digitales conectados: desde CRM y automatización de leads hasta redes sociales, bots de IA y procesos inteligentes de atención al cliente.","primary":"Ver 10 proyectos","secondary":"Hablar de una solución","scroll":"↓","stats":{"projects":"proyectos reales","areas":"áreas de solución","goal":"objetivo: más clientes"}},"industries":{"aria":"Industries we want to support digitally","label":"Creamos soluciones para estos sectores","note":"Sectores objetivo de ejemplo; no implica relaciones existentes con clientes.","items":{"handwerk":"Handwerk","practices":"Praxen","workshops":"Werkstätten","gastronomy":"Gastronomie","beauty":"Beauty","realEstate":"Immobilien","lawFirms":"Kanzlei","fitness":"Fitness","coaching":"Coaching","retail":"Servicios locales"}},"projects":{"eyebrow":"Selected work / 2025—2026","title":"Experiencia que se puede ver.","description":"Proyectos reales seleccionados de mi GitHub, con web activa, código, público objetivo, tarea y valor empresarial concreto.","previewAlt":"Experiencia que se puede ver.: {{title}}","impact":"Impacto empresarial","live":"Proyecto activo","source":"GitHub","github":"GitHub","items":{"handwerk":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"workshop":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"beauty":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"studio":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"sabsus":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"airtexno":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"srm":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"meterflow":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"healthai":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."},"photography":{"sector":"Proyecto activo","description":"Solución digital diseñada y desarrollada para un escenario empresarial real.","impact":"Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."}}},"capabilities":{"eyebrow":"Beyond websites","title":"Un sistema digital en lugar de herramientas aisladas.","intro":"Cada solución comienza con tus procesos, tus clientes y un objetivo empresarial claro.","items":{"websites":{"title":"Webs de conversión","description":"Definimos objetivos, público, servicios, contenido y consultas; después creamos estructura, prototipo, desarrollo responsive, formularios, analítica, pruebas y lanzamiento."},"crm":{"title":"CRM y embudos de leads","description":"El CRM reúne contactos, consultas, tareas, ofertas y seguimientos en un solo lugar para no perder información ni oportunidades."},"ai":{"title":"Agentes de IA y chatbots","description":"Responden preguntas, califican leads, reservan citas y ayudan en la web, WhatsApp y otros canales con transferencia clara a una persona."},"social":{"title":"Sistemas de redes sociales","description":"Organizamos perfiles, planificación, aprobación y publicación; conectamos campañas con landing pages e integramos bots para preguntas frecuentes."},"automation":{"title":"Automatización empresarial","description":"Conectamos formularios, correo, calendarios, CRM, facturas y avisos para que los datos fluyan automáticamente y se reduzca el trabajo rutinario."},"analytics":{"title":"Analítica y crecimiento","description":"Configuramos eventos, paneles e informes que muestran qué canales y procesos generan consultas, ventas y crecimiento."}}},"cta":{"eyebrow":"De Hildesheim a tu empresa","title":"¿Qué debería funcionar automáticamente en tu empresa?","description":"Empezamos por tu objetivo, no por una herramienta: mejores clientes, menos rutina y un sistema que crece con la empresa.","button":"Consulta inicial gratuita"}}}
+{
+  "languages": {
+    "de": "Deutsch",
+    "uk": "Українська",
+    "tr": "Türkçe",
+    "ar": "العربية",
+    "pl": "Polski",
+    "ku": "Kurmancî",
+    "fa": "فارسی",
+    "it": "Italiano",
+    "es": "Español",
+    "el": "Ελληνικά",
+    "ro": "Rom�n\u0003",
+    "bg": "Български"
+  },
+  "common": {
+    "projectRequest": "Solicitar proyecto",
+    "viewPrices": "Ver precios",
+    "cancel": "Cancelar"
+  },
+  "header": {
+    "menu": "Menu",
+    "menuAria": "Abrir menÒº de navegaciÒ³n",
+    "services": "Services",
+    "preise": "Preise",
+    "referenzen": "Referencias",
+    "ueberUns": "Acerca de nosotros",
+    "kontakt": "Contacto",
+    "startseite": "Inicio",
+    "webdesignHildesheim": "Diseño web Hildesheim",
+    "seo": "SEO",
+    "leadSysteme": "Sistemas de leads",
+    "portfolio": "Portfolio"
+  },
+  "footer": {
+    "tagline": "VS Studio �\u001a· Sitios web, aplicaciones web, anuncios y automatizaciones",
+    "impressum": "Pie de imprenta",
+    "datenschutz": "ProtecciÒ³n de datos",
+    "agb": "TÒ©rminos y condiciones",
+    "cookies": "galletas",
+    "cookieSettings": "ConfiguraciÒ³n de cookies",
+    "blog": "Blog",
+    "description": "Diseño web, sitios, SEO y sistemas de leads para negocios locales en Hildesheim y Baja Sajonia.",
+    "columns": {
+      "services": "Servicios",
+      "regions": "Regiones",
+      "legal": "Legal",
+      "contact": "Contacto"
+    },
+    "links": {
+      "webdesign": "Diseño web Hildesheim",
+      "landingpages": "Landingpages",
+      "seoBase": "SEO",
+      "leadSystems": "Sistemas de leads",
+      "aiContent": "AI Content",
+      "freeConsultation": "Consulta gratuita",
+      "faq": "FAQ",
+      "portfolio": "Portfolio"
+    },
+    "regions": {
+      "hildesheim": "Hildesheim",
+      "hannover": "Hannover",
+      "braunschweig": "Braunschweig",
+      "niedersachsen": "Niedersachsen",
+      "onlineGermany": "Online en toda Alemania"
+    }
+  },
+  "cookie": {
+    "aria": "Cookie-Einwilligung",
+    "bannerText": "Wir nutzen Cookies nach DSGVO/TTDSG: notwendige Cookies sind aktiv, optionale Cookies (Statistik/Marketing) nur mit Einwilligung. Mehr Infos in",
+    "onlyEssential": "Nur essenziell",
+    "settings": "Einstellungen",
+    "acceptAll": "Alle akzeptieren",
+    "modalTitle": "Datenschutz-Einstellungen",
+    "modalText": "Du kannst deine Einwilligung jederzeit in den Cookie-Einstellungen Ò¤ndern.",
+    "essential": "Essenzielle Cookies (immer aktiv)",
+    "statistics": "Statistik (z. B. Reichweite, Nutzung)",
+    "marketing": "Marketing (z. B. Social/Ads Tracking)",
+    "saveSelection": "Auswahl speichern"
+  },
+  "home": {
+    "heroTitle": "Sitios web que generan consultas en lugar de simplemente verse bien.",
+    "heroSubtitle": "Posicionamiento claro, implementaciÒ³n rÒ¡pida y paquetes transparentes para proveedores de servicios locales en Alemania.",
+    "toFaq": "Ir a preguntas frecuentes",
+    "partnersTitle": "Aspectos destacados, grupos destinatarios y servicios",
+    "groups": {
+      "highlights": "Aspectos destacados",
+      "forWhom": "Para quien",
+      "services": "Leistungen"
+    },
+    "partners": {
+      "fastLoad": {
+        "title": "Cargado rÒ¡pidamente",
+        "desc": "La pÒ¡gina se carga en segundos"
+      },
+      "moreLeads": {
+        "title": "MÒ¡s consultas",
+        "desc": "MÒ¡s contactos a travÒ©s de formularios"
+      },
+      "clearPrices": {
+        "title": "Precios claros",
+        "desc": "Conoces los costos de antemano"
+      },
+      "personalHelp": {
+        "title": "Ayuda personal",
+        "desc": "Soporte directo sin hacer cola"
+      },
+      "handwerker": {
+        "title": "artesano",
+        "desc": "Solicitudes por ciudad y servicio"
+      },
+      "praxen": {
+        "title": "prÒ¡cticas",
+        "desc": "Los pacientes encuentran citas mÒ¡s rÒ¡pidamente"
+      },
+      "werkstaetten": {
+        "title": "talleres",
+        "desc": "Borrar pÒ¡ginas de servicio con seguimiento"
+      },
+      "localServices": {
+        "title": "Servicios locales",
+        "desc": "MÒ¡s visibilidad en el sitio"
+      },
+      "websites": {
+        "title": "sitios web",
+        "desc": "Moderno, rÒ¡pido y optimizado para dispositivos mÒ³viles"
+      },
+      "webApps": {
+        "title": "aplicaciones web",
+        "desc": "Herramientas para el equipo y los clientes"
+      },
+      "aiIntegration": {
+        "title": "integraciÒ³n de IA",
+        "desc": "Chatbot para preguntas y clientes potenciales"
+      },
+      "socialMedia": {
+        "title": "Redes sociales",
+        "desc": "Sitio web + Instagram/Meta conectado"
+      },
+      "socialAds": {
+        "title": "Anuncios sociales",
+        "desc": "Publicidad dirigida con resultados medibles"
+      }
+    },
+    "trustTitle": "Confianza con resultados concretos",
+    "trustDesc1": "solicitudes de contacto mÒ¡s en 60 dÒ­as.",
+    "trustDesc2": "menor costo por cliente potencial despuÒ©s de la correcciÒ³n de seguimiento.",
+    "trustDesc3": "tiempo promedio de carga en dispositivos mÒ³viles.",
+    "faqTitle": "FAQ",
+    "faq": {
+      "q1": "�\u001a¿QuÒ© tan rÒ¡pido puedes empezar?",
+      "a1": "Generalmente comenzamos dentro de 3 a 5 dÒ­as hÒ¡biles. Inmediatamente despuÒ©s de su solicitud, recibirÒ¡ un breve plan con los primeros pasos.",
+      "q2": "�\u001a¿QuÒ© necesito como cliente al principio?",
+      "a2": "SÒ³lo informaciÒ³n bÒ¡sica sobre su oferta, grupo objetivo y canales de contacto. Luego le ayudaremos con la estructura, los textos y las prioridades.",
+      "q3": "�\u001a¿CÒ³mo funciona la colaboraciÒ³n?",
+      "a3": "Trabajamos en etapas cortas: concepto, diseÒ±o, implementaciÒ³n, lanzamiento. ObtendrÒ¡s actualizaciones claras para que siempre sepas quÒ© sucederÒ¡ a continuaciÒ³n.",
+      "q4": "�\u001a¿Es esto adecuado para pequeÒ±as empresas?",
+      "a4": "SÒ­. Nuestros paquetes estÒ¡n diseÒ±ados deliberadamente para empresas locales: precios claros, un inicio rÒ¡pido y un enfoque en consultas reales en lugar de solo Ò³pticas.",
+      "q5": "�\u001a¿QuÒ© pasa despuÒ©s del lanzamiento?",
+      "a5": "DespuÒ©s del lanzamiento, verificamos los datos, mejoramos los puntos de conversiÒ³n y lo apoyamos con ajustes para que el sitio funcione mejor a largo plazo.",
+      "desc": "Respuestas a preguntas frecuentes sobre plazos, costes, lanzamiento y soporte continuo."
+    },
+    "hero": {
+      "bento": {
+        "speed": {
+          "label": "Geschwindigkeit",
+          "value": "90+ Lighthouse"
+        },
+        "seo": {
+          "label": "SEO",
+          "value": "Technisches Fundament"
+        },
+        "leads": {
+          "label": "Anfragen",
+          "value": "Klare CTA und Formulare"
+        },
+        "support": {
+          "label": "Support",
+          "value": "Nach dem Launch"
+        }
+      }
+    },
+    "partnersSection": {
+      "title": "Ventajas y areas de trabajo",
+      "desc": "Welche Aufgaben wir abdecken und für welche lokalen Unternehmen wir am häufigsten Websites und Lead-Funnels umsetzen."
+    },
+    "marquee": {
+      "aria": "Branchen",
+      "title": "Sectores con los que trabajamos",
+      "desc": "Wählen Sie eine Richtung und sehen Sie passende Stilbeispiele. So bauen wir schneller ein präzises Angebot für Ihr Unternehmen.",
+      "items": {
+        "handwerk": "Handwerk",
+        "praxen": "Praxen",
+        "werkstaetten": "Werkstätten",
+        "gastronomie": "Gastronomie",
+        "beauty": "Beauty",
+        "immobilien": "Immobilien",
+        "kanzlei": "Kanzlei",
+        "fitness": "Fitness",
+        "reinigung": "Reinigung",
+        "transport": "Transport",
+        "coaching": "Coaching",
+        "bildung": "Bildung"
+      }
+    },
+    "process": {
+      "title": "Como trabajamos",
+      "desc": "Ein transparenter Prozess ohne unnötige Schritte: vom kurzen Briefing bis zu Launch und Optimierung mit klaren Deadlines.",
+      "aria": "Projektphasen",
+      "stage": "Phase",
+      "nav": {
+        "prev": "Zurück",
+        "next": "Weiter"
+      },
+      "steps": {
+        "s1": {
+          "title": "15-Minuten-Call",
+          "text": "Wir klären Aufgabe, KPI und Deadline und stimmen sofort das Launch-Format ab."
+        },
+        "s2": {
+          "title": "Prototyp in 48h",
+          "text": "Wir zeigen Seitenstruktur, CTA und Lead-Flow vor der Entwicklung."
+        },
+        "s3": {
+          "title": "Entwicklung in 7-14 Tagen",
+          "text": "Umsetzung, SEO-Basis, Integrationen und Analytics ohne unnötigen Overhead."
+        },
+        "s4": {
+          "title": "Launch und Optimierung",
+          "text": "Wir gehen live, prüfen Conversion und liefern einen 30-Tage-Verbesserungsplan."
+        }
+      }
+    },
+    "projects": {
+      "eyebrow": "Proyectos demo seleccionados",
+      "title": "Sitios seleccionados para negocios locales",
+      "desc": "Estos proyectos demo muestran cómo construyo sitios para negocios locales reales: claros, equilibrados y pensados para facilitar un contacto rápido.",
+      "benefitLabel": "Beneficio para el negocio",
+      "cta": {
+        "livePreview": "Abrir demo",
+        "github": "GitHub",
+        "moreOnGithub": "Más proyectos en GitHub"
+      },
+      "tags": {
+        "localLeads": "Solicitudes locales",
+        "services": "Servicios",
+        "fastContact": "Contacto rápido",
+        "booking": "Reservas",
+        "faq": "Preguntas frecuentes",
+        "onePageWebsite": "Sitio de una sola página",
+        "trust": "Confianza"
+      },
+      "items": {
+        "handwerk": {
+          "title": "Sitio para servicios de calefacción, fontanería y bombas de calor",
+          "description": "Un sitio de servicios claro para una empresa local. El visitante ve de inmediato qué servicios ofreces, dónde trabajas y cómo puede contactarte rápido.",
+          "benefit": "Ayuda a recibir más rápido llamadas y solicitudes de personas que ya están buscando un profesional."
+        },
+        "autoWorkshop": {
+          "title": "Sitio para un taller mecánico",
+          "description": "Una página de servicios clara con servicios, preguntas frecuentes y contacto rápido. Sin sobrecarga y sin clics innecesarios.",
+          "benefit": "Ayuda a convertir visitantes en reservas y consultas en lugar de perderlos después de la primera visita."
+        },
+        "singlePageBeautySalon": {
+          "title": "Sitio para un salón de belleza",
+          "description": "Un sitio de una sola página, visualmente fuerte, para presentar servicios, generar confianza y facilitar reservas rápidas.",
+          "benefit": "Ayuda a generar confianza desde la primera pantalla y a aumentar el número de reservas."
+        }
+      }
+    },
+    "configurator": {
+      "title": "Configurador de oferta",
+      "desc": "Wählen Sie Projektparameter und erhalten Sie einen Startpreis sowie passende Support-Tarife.",
+      "labels": {
+        "goal": "Ziel",
+        "integrations": "Integrationen",
+        "ads": "Werbung",
+        "term": "Zeitrahmen",
+        "content": "Content-Level",
+        "languages": "Sprachen",
+        "hosting": "Hosting",
+        "domain": "Domain",
+        "pages": "Seiten",
+        "seo": "SEO"
+      },
+      "options": {
+        "common": {
+          "other": "Andere"
+        },
+        "goal": {
+          "leads": "Leads",
+          "calls": "Anrufe",
+          "booking": "Buchungen"
+        },
+        "integrations": {
+          "booking": "Buchung",
+          "crm": "CRM",
+          "chat": "Chat",
+          "payments": "Zahlungen"
+        },
+        "ads": {
+          "none": "Ohne Werbung",
+          "meta": "Meta",
+          "google": "Google"
+        },
+        "term": {
+          "up_to_7": "Bis 1 Woche",
+          "from_7_to_14": "7-14 Tage",
+          "from_14_to_21": "14-21 Tage",
+          "from_21_to_30": "21-30 Tage"
+        },
+        "content": {
+          "has": "Texte vorhanden",
+          "copy": "Copywriting nötig"
+        },
+        "languages": {
+          "basic": "1 Sprache",
+          "multi": "2+ Sprachen"
+        },
+        "hosting": {
+          "shared": "Shared Hosting",
+          "vps": "VPS",
+          "managed": "Managed Hosting"
+        },
+        "domain": {
+          "new_domain": "Neue Domain",
+          "existing_domain": "Domain vorhanden",
+          "transfer": "Domain-Transfer"
+        },
+        "pages": {
+          "one": "1 Seite",
+          "up_to_3": "Bis 3 Seiten",
+          "five_plus": "5+ Seiten"
+        },
+        "seo": {
+          "base": "SEO Base",
+          "extended": "SEO Extended"
+        }
+      },
+      "reset": "Alles zurücksetzen",
+      "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
+      "recommended": "Empfohlen:",
+      "pack": {
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
+      },
+      "launchPrice": "Startpreis:",
+      "supportMonthly": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "supportYearly": "Suscripción web (creación y hosting)",
+      "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
+      "bullets": {
+        "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
+        "goal": "Ziele: {{value}}",
+        "integrations": "Integrationen: {{value}}",
+        "term": "Zeitrahmen: {{value}}",
+        "hosting": "Hosting: {{value}}",
+        "domain": "Domain: {{value}}",
+        "pages": "Seiten: {{value}}",
+        "analytics": "GA4 und Event-Tracking für Formulare/Kontakte",
+        "copy_true": "Unterstützung bei Texten und Offer",
+        "copy_false": "Wir arbeiten mit Ihren vorhandenen Texten",
+        "market_note": "Orientierungspreis unter marktüblichem Niveau für kleine Unternehmen"
+      },
+      "brief": {
+        "title": "Brief aus dem Angebots-Konfigurator:",
+        "goal": "Ziel: {{value}}",
+        "integrations": "Integrationen: {{value}}",
+        "ads": "Werbung: {{value}}",
+        "term": "Zeitrahmen: {{value}}",
+        "content": "Content: {{value}}",
+        "languages": "Sprachen: {{value}}",
+        "hosting": "Hosting: {{value}}",
+        "domain": "Domain: {{value}}",
+        "pages": "Seiten: {{value}}",
+        "seo": "SEO: {{value}}",
+        "launch_price": "Startpreis: {{value}}",
+        "support_monthly": "Support / Monat: {{value}}",
+        "support_yearly": "Support / Jahr (-30%): {{value}}"
+      },
+      "websiteAboLabel": "Suscripción web (creación y hosting)",
+      "aboSetup": "Configuración inicial única",
+      "aboChanges": "{{minutes}} minutos al mes para actualizar contenido y realizar controles",
+      "aboIncludes": "La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico",
+      "aboAfterYear": "Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.",
+      "aboPurchase": "Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.",
+      "aboHourPolicy": "Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."
+    },
+    "trust": {
+      "title": "Lo que recibes en 14 dias",
+      "desc": "Konkrete Start-Ergebnisse: eine anfrageorientierte Website, eingerichtete Analytics und ein Plan für weiteres Wachstum.",
+      "deliverables": {
+        "d1": {
+          "title": "Prototyp in 48h",
+          "text": "Wir zeigen Struktur und CTA vor dem Coding, damit Entscheidungen planbar bleiben."
+        },
+        "d2": {
+          "title": "Website für Anfragen",
+          "text": "Formular, Anruf, Messenger und mobile Version für schnelle Kontaktaufnahme."
+        },
+        "d3": {
+          "title": "Analytics und Tracking",
+          "text": "GA4 plus Events, damit sichtbar wird, wo Anfragen entstehen."
+        },
+        "d4": {
+          "title": "30-Tage-Optimierungsplan",
+          "text": "Klare nächste Schritte zur Conversion-Steigerung nach Launch."
+        }
+      }
+    },
+    "aiAssistantWorkflow": {
+      "header": {
+        "eyebrow": "AI BUSINESS AUTOMATION",
+        "title": "Así trabaja tu asistente de AI",
+        "kicker": "Dos caminos, un objetivo: ninguna solicitud se pierde.",
+        "description": "Solicitud web o llamada perdida - el asistente de AI registra la solicitud, aclara los detalles y prepara el siguiente paso."
+      },
+      "flows": {
+        "website": {
+          "label": "Website flow",
+          "title": "Solicitud web",
+          "description": "Un formulario o email se convierte en un siguiente paso claro.",
+          "steps": {
+            "request": {
+              "title": "Llega la solicitud",
+              "description": "Formulario o email."
+            },
+            "reaction": {
+              "title": "AI reacciona",
+              "description": "La solicitud se reconoce."
+            },
+            "callback": {
+              "title": "Devolución de llamada",
+              "description": "AI puede contactar."
+            },
+            "details": {
+              "title": "Aclarar detalles",
+              "description": "Problema, lugar, hora deseada."
+            },
+            "calendar": {
+              "title": "Revisar calendario",
+              "description": "Buscar horarios libres."
+            },
+            "result": {
+              "title": "Preparar cita",
+              "description": "El siguiente paso está listo."
+            },
+            "summary": {
+              "title": "Resumen",
+              "description": "Información clara para ti."
+            }
+          }
+        },
+        "missedCall": {
+          "label": "Phone flow",
+          "title": "Llamada perdida",
+          "description": "Una llamada sin respuesta se convierte en una tarea ordenada.",
+          "steps": {
+            "start": {
+              "title": "Cliente llama",
+              "description": "Entra una nueva llamada."
+            },
+            "busy": {
+              "title": "Nadie contesta",
+              "description": "El equipo está ocupado."
+            },
+            "forward": {
+              "title": "Desvío",
+              "description": "La llamada va a AI."
+            },
+            "answer": {
+              "title": "AI contesta",
+              "description": "Se saluda al cliente."
+            },
+            "details": {
+              "title": "Registrar solicitud",
+              "description": "Problema y urgencia."
+            },
+            "slot": {
+              "title": "Encontrar cita",
+              "description": "Se busca un horario adecuado."
+            },
+            "task": {
+              "title": "Crear tarea",
+              "description": "Preparar la devolución de llamada."
+            },
+            "summary": {
+              "title": "Resumen",
+              "description": "Todo visible y ordenado."
+            }
+          }
+        }
+      },
+      "benefits": {
+        "aria": "Beneficios del asistente de AI",
+        "items": {
+          "lessMissed": "Menos solicitudes perdidas",
+          "fasterCallbacks": "Devoluciones más rápidas",
+          "structuredData": "Datos de clientes estructurados",
+          "fewerInterruptions": "Menos interrupciones",
+          "professionalImpression": "Primera impresión profesional"
+        }
+      },
+      "cta": "Solicitar consulta gratuita",
+      "legal": "Nota: Las integraciones de teléfono, calendario y CRM se configuran individualmente. La protección de datos, el consentimiento y los requisitos técnicos se revisan según cada empresa."
+    },
+    "heroSupporting": "Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes.",
+    "heroPrimaryCta": "Consulta gratuita",
+    "heroPortfolioCta": "Ver ejemplos de sitios",
+    "heroTrustline": "Diseño web · Base SEO · Optimización móvil · Formulario de contacto · Google Business",
+    "localSeo": {
+      "audienceTitle": "Sitios web para empresas locales",
+      "audienceLead": "Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas.",
+      "industries": [
+        {
+          "title": "Diseño web Hildesheim",
+          "text": "Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas."
+        },
+        {
+          "title": "SEO",
+          "text": "Diseño web · Base SEO · Optimización móvil · Formulario de contacto · Google Business"
+        },
+        {
+          "title": "Sistemas de leads",
+          "text": "Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes."
+        },
+        {
+          "title": "Contacto"
+        }
+      ],
+      "includedTitle": "Sitios web para empresas locales",
+      "includedItems": [
+        "Hildesheim",
+        "base SEO",
+        "servicios claros",
+        "más solicitudes"
+      ],
+      "processTitle": "Servicios",
+      "processSteps": [
+        [
+          "base SEO",
+          "Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas."
+        ],
+        [
+          "servicios claros",
+          "Para oficios, restaurantes, consultas, estudios y servicios que quieren verse más profesionales online y recibir más solicitudes."
+        ],
+        [
+          "más solicitudes",
+          null
+        ]
+      ],
+      "whyTitle": "VS Web Studio",
+      "whyLead": "Ayudamos a negocios pequeños y locales a presentarse mejor online y recibir solicitudes más cualificadas.",
+      "whyItems": [
+        "Hildesheim",
+        "base SEO",
+        "servicios claros",
+        "más solicitudes"
+      ],
+      "industryCtaText": "Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.",
+      "includedCtaText": "Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.",
+      "processCtaText": "Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado."
+    }
+  },
+  "services": {
+    "h1": "Leistungen mit klarem Ergebnis und Zeitplan.",
+    "subtitle": "Wir bauen nicht nur Seiten, sondern einen funktionierenden Lead-Prozess.",
+    "cards": {
+      "websites": {
+        "title": "Websites",
+        "desc": "Inhalt: Positionierung, UX, technische Umsetzung, Tracking."
+      },
+      "webAppsAi": {
+        "title": "Web-Apps & AI",
+        "desc": "Inhalt: interne Workflows, AI-Assistenten, Formulare, Prozesse."
+      },
+      "ads": {
+        "title": "Ads & Auswertung",
+        "desc": "Kampagnenaufbau, Creatives, Conversion-Tracking."
+      },
+      "social": {
+        "title": "Social Integration",
+        "desc": "Plattform-Integration, DM-Flows, Retargeting."
+      }
+    },
+    "deliverablesTitle": "Deliverables",
+    "deliverables": {
+      "i1": "Strategie-Call + klarer Umsetzungsplan",
+      "i2": "Design in responsiven Breakpoints",
+      "i3": "Technische Umsetzung + Performance",
+      "i4": "Formulare, Tracking, Analytics Dashboard"
+    },
+    "aiSocialAdsTitle": "AI, Social, Werbung",
+    "aiCards": {
+      "ai": {
+        "title": "KI-Integration",
+        "desc": "Chatbots, automatische Antworten, Lead-Priorisierung."
+      },
+      "social": {
+        "title": "Social Media",
+        "desc": "Content-Module, Channel-VerknÒ¼pfung, Kontaktpfade."
+      },
+      "ads": {
+        "title": "Social Ads",
+        "desc": "Meta/TikTok/LinkedIn Kampagnen mit Tracking."
+      }
+    },
+    "ctaTitle": "Angebot erhalten",
+    "ctaButton": "Angebot erhalten"
+  },
+  "pricing": {
+    "hero": {
+      "titleLine1": "Website and Lead System",
+      "titleLine2": "para empresas locales",
+      "titleLine3": "EUR 269",
+      "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
+      "cta": "Primera consulta gratuita",
+      "metrics": {
+        "leadVolume": "Lead Volume",
+        "qualifiedLeads": "Qualified Leads",
+        "costPerLead": "Cost per Lead"
+      },
+      "funnel": {
+        "traffic": "Traffic",
+        "landing": "Landing",
+        "leads": "Leads",
+        "crm": "CRM",
+        "sales": "Sales"
+      }
+    },
+    "flow": {
+      "title": "Flujo del sistema de leads",
+      "steps": {
+        "traffic": "Traffic",
+        "landing": "Landing Page",
+        "capture": "Lead Capture",
+        "crm": "CRM",
+        "sales": "Sales"
+      }
+    },
+    "packages": {
+      "title": "Paquetes y precios",
+      "badge": "Recomendado",
+      "billing": {
+        "monthly": "Mes",
+        "yearly": "Año"
+      },
+      "coreTitle": "Base",
+      "plusTitle": "Extra",
+      "subscriptionTitle": "Suscripción de soporte",
+      "subscriptionIncludesTitle": "Incluye",
+      "outcomeLabel": "Resultado:",
+      "starter": {
+        "name": "START",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 269",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
+        "core": [
+          "Sitio de una página con hasta 5 secciones",
+          "Formulario, lista de precios y galería",
+          "Diseño adaptable y SEO básico"
+        ],
+        "plus": [
+          "El cliente aporta textos e imágenes",
+          "1 ronda de revisiones"
+        ],
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
+      },
+      "business": {
+        "name": "PLUS",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 469",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
+        "core": [
+          "Sitio de hasta 5 páginas",
+          "Formulario, lista de precios y galería",
+          "Diseño adaptable y SEO básico"
+        ],
+        "plus": [
+          "El cliente aporta textos e imágenes",
+          "1 ronda de revisiones"
+        ],
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
+      },
+      "pro": {
+        "name": "BUSINESS",
+        "desc": "Paquetes claros de páginas web para pequeñas empresas.",
+        "price": "EUR 769",
+        "range": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
+        "core": [
+          "Sitio de hasta 10 páginas",
+          "Formulario, lista de precios y galería",
+          "Integraciones sencillas acordadas y estructura SEO"
+        ],
+        "plus": [
+          "El cliente aporta textos e imágenes",
+          "2 rondas de revisiones"
+        ],
+        "outcome": "Paquetes claros de páginas web para pequeñas empresas."
+      },
+      "subtitle": "Paquetes claros de páginas web para pequeñas empresas. Suscripción web (creación y hosting)",
+      "websiteCreationLabel": "Creación del sitio web",
+      "introOfferNote": "Precios para el alcance estándar indicado; anuncios, chatbots IA, tiendas y API complejas se cotizan aparte.",
+      "optionalSupportLabel": "Soporte opcional",
+      "websiteAboLabel": "Suscripción web (creación y hosting)",
+      "websiteAboIntro": "Creación y mantenimiento incluidos",
+      "aboIncludes": "La suscripción incluye creación del sitio, alojamiento estándar, un dominio .de disponible y mantenimiento técnico",
+      "includedChanges": "{{minutes}} minutos al mes para actualizar contenido y realizar controles",
+      "afterYear": "Después de 12 meses se puede cancelar mensualmente. El alojamiento y el mantenimiento terminan con el contrato; el dominio y el contenido del cliente se pueden transferir.",
+      "purchaseNote": "Con la compra única, el cliente paga por su dominio y alojamiento o contrata mantenimiento opcional.",
+      "maintenanceNote": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "maintenanceLabel": "Mantenimiento mensual opcional tras la compra, sin hora garantizada",
+      "firstYearCost": "Coste total de los primeros 12 meses",
+      "includingSetup": "incluye configuración inicial",
+      "perMonth": "mes",
+      "minimumTerm": "Duración mínima",
+      "months": "meses",
+      "setupFee": "Configuración inicial única",
+      "aboHourPolicy": "Reservamos una hora al mes para tu web, divisible (p. ej., 3 × 20 minutos). Si no hay cambios, revisamos los aspectos técnicos y el contenido."
+    },
+    "comparison": {
+      "title": "Feature Comparison",
+      "yes": "Si",
+      "no": "-",
+      "headers": {
+        "feature": "Feature",
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
+      },
+      "rows": {
+        "landing": "Sitio adaptable",
+        "multi": "Sitio de varias páginas",
+        "crm": "Formulario de contacto",
+        "ai": "Blog o noticias",
+        "ads": "SEO avanzado",
+        "dashboard": "Galería y servicios"
+      }
+    },
+    "trust": {
+      "title": "Confianza y alcance",
+      "delivery": {
+        "title": "Delivery 7-14 days",
+        "desc": "Clear timeline with fixed approval steps."
+      },
+      "support": {
+        "title": "Support after launch",
+        "desc": "Support for handover, team setup and fine-tuning."
+      },
+      "dsgvo": {
+        "title": "DSGVO Tracking",
+        "desc": "Privacy-compliant measurement with consent setup."
+      }
+    },
+    "final": {
+      "title": "Empiece con una primera consulta gratuita.",
+      "subtitle": "In 30 minutes we show the right package and build plan for your lead system.",
+      "cta": "Primera consulta gratuita"
+    }
+  },
+  "references": {
+    "h1": "Referencias con crecimiento medible.",
+    "subtitle": "Mostramos claramente quÒ© ha crecido: solicitudes, reservas, llamadas y leads.",
+    "trustline": "Todas las mÒ©tricas con contexto: periodo y mediciÒ³n.",
+    "filterTitle": "Selecciona nicho",
+    "filterAria": "Filtro de nichos",
+    "counter": "{{count}} casos relevantes",
+    "growthByNiche": "Crecimiento por sector",
+    "selectedCases": "Casos seleccionados",
+    "challengeLabel": "SituaciÒ³n inicial",
+    "solutionLabel": "SoluciÒ³n",
+    "periodLabel": "Periodo",
+    "measurementLabel": "MediciÒ³n",
+    "emptyTitle": "El prÒ³ximo caso para este nicho llegarÒ¡ pronto.",
+    "emptyText": "Mostramos solo casos con mediciÒ³n sÒ³lida y periodo claro.",
+    "beforeAfter": "Antes / DespuÒ©s",
+    "before": "Antes",
+    "after": "DespuÒ©s",
+    "beforeAlt": "Vista antes",
+    "afterAlt": "Vista despuÒ©s",
+    "sliderAria": "Mover comparaciÒ³n antes/despuÒ©s",
+    "sliderHint": "Arrastra para comparar.",
+    "ctaTitle": "�\u001a¿Quieres resultados similares?",
+    "ctaText": "Analizamos tu situaciÒ³n y mostramos un plan realista de 30-90 dÒ­as.",
+    "cta": "Solicitar proyecto similar",
+    "filters": {
+      "all": "Todos"
+    },
+    "niches": {
+      "handwerk": "Handwerk",
+      "praxen": "Praxen",
+      "werkstatt": "Werkstatt",
+      "gastronomie": "Gastronomie",
+      "beauty": "Beauty",
+      "immobilien": "Immobilien",
+      "kanzlei": "Kanzlei",
+      "fitnessPhysio": "Fitness/Physio",
+      "reinigung": "Reinigung",
+      "umzugTransport": "Umzug/Transport",
+      "coachingBeratung": "Coaching/Beratung",
+      "bildungKurse": "Bildung/Kurse"
+    },
+    "metrics": {
+      "moreRequests": "MÒ¡s solicitudes",
+      "moreAppointments": "MÒ¡s reservas de cita",
+      "moreCalls": "MÒ¡s llamadas",
+      "moreReservations": "MÒ¡s reservas",
+      "moreBookings": "MÒ¡s reservas de servicios",
+      "moreLeads": "MÒ¡s leads",
+      "moreIntroCalls": "MÒ¡s llamadas iniciales",
+      "moreTrialSessions": "MÒ¡s sesiones de prueba",
+      "moreOffers": "MÒ¡s solicitudes de presupuesto",
+      "moreQualifiedLeads": "MÒ¡s leads cualificados",
+      "moreFirstContacts": "MÒ¡s primeros contactos",
+      "moreCourseSignups": "MÒ¡s inscripciones a cursos",
+      "budgetEfficiency": "Eficiencia del presupuesto",
+      "moreInteractions": "MÒ¡s interacciones",
+      "moreLeadsPerBudget": "MÒ¡s leads por presupuesto",
+      "moreConsultations": "MÒ¡s consultas"
+    },
+    "cases": {
+      "c1": {
+        "title": "Empresa de fontanerÒ­a (regiÒ³n de Hannover)",
+        "challenge": "Pocas solicitudes a pesar del buen alcance.",
+        "solution": "Se reestructuraron pÒ¡ginas de servicios, se optimizaron CTA y se activÒ³ el tracking de contacto."
+      },
+      "c2": {
+        "title": "ClÒ­nica de fisioterapia (Hildesheim)",
+        "challenge": "Pocas solicitudes de cita online.",
+        "solution": "Se simplificÒ³ el flujo de cita, se aceleraron las pÒ¡ginas mÒ³viles y se aclararon vÒ­as de contacto."
+      },
+      "c3": {
+        "title": "Taller de carrocerÒ­a (zona de Harburg)",
+        "challenge": "Muchos contactos pero pocos trabajos adecuados.",
+        "solution": "Se aÒ±adiÒ³ cualificaciÒ³n de lead en el formulario y una landing por servicio."
+      },
+      "c4": {
+        "title": "Restaurante (Baja Sajonia)",
+        "challenge": "Pocas reservas entre semana.",
+        "solution": "Se simplificÒ³ la reserva y se reiniciaron campaÒ±as locales."
+      },
+      "c5": {
+        "title": "Agencia inmobiliaria (Baja Sajonia)",
+        "challenge": "Pocos leads cualificados de propietarios.",
+        "solution": "PÒ¡ginas de inmuebles estructuradas por intenciÒ³n de bÒºsqueda y solicitud mÒ¡s directa."
+      },
+      "c6": {
+        "title": "AsesorÒ­a fiscal (regiÒ³n de Hannover)",
+        "challenge": "Baja conversiÒ³n en pÒ¡ginas de servicios.",
+        "solution": "Se simplificaron contenidos, se aÒ±adieron textos de confianza y se destacÒ³ el primer contacto."
+      }
+    },
+    "performanceDashboard": "Panel de rendimiento",
+    "growthCurve90": "Curva de crecimiento de 90 dÒ­as",
+    "growthChartAria": "GrÒ¡fico de crecimiento",
+    "resultLabel": "Resultado",
+    "trendAria": "Tendencia de {{niche}}",
+    "compareGraphAria": "GrÒ¡fico antes y despuÒ©s",
+    "dayLabel": "DÒ­a {{day}}",
+    "beforeLegend": "Antes: dinÒ¡mica dÒ©bil",
+    "afterLegend": "DespuÒ©s: crecimiento estable",
+    "filterGroups": {
+      "all": "Todos",
+      "localServices": "Servicios locales",
+      "healthBeauty": "Salud y Belleza",
+      "professional": "Profesional"
+    },
+    "kpis": {
+      "traffic": "TrÒ¡fico",
+      "leads": "Leads",
+      "conversion": "ConversiÒ³n"
+    },
+    "daysUnit": "dÒ­as"
+  },
+  "about": {
+    "h1": "Ò�\u001cber uns",
+    "subtitle": "Wir sind ein kleines Umsetzungsteam fÒ¼r lokale Unternehmen.",
+    "cards": {
+      "work": {
+        "title": "Wie wir arbeiten",
+        "desc": "Kurze Wege, klare Verantwortungen."
+      },
+      "ai": {
+        "title": "AI First",
+        "desc": "Automationen dort, wo sie Zeit sparen."
+      },
+      "leads": {
+        "title": "Lead Focus",
+        "desc": "Design und Marketing arbeiten zusammen."
+      }
+    },
+    "ctaTitle": "Kontakt",
+    "photoPlaceholder": "Foto: PortrÒ¤t des GrÒ¼nders von VS Web Studio (Vladyslav)",
+    "photoCaption": "Vladyslav, GrÒ¼nder von VS Web Studio. Hildesheim.",
+    "photoAlt": "Vladyslav, Webentwickler von VS Web Studio aus Hildesheim",
+    "geo": {
+      "local": "Wir arbeiten hier: Hildesheim",
+      "region": "Hauptregion: Niedersachsen",
+      "country": "MÒ¶glich: ganz Deutschland"
+    },
+    "intro1": "Ich bin Vladyslav, GrÒ¼nder von VS Web Studio. Ich arbeite aus Hildesheim und unterstÒ¼tze zuerst Unternehmen direkt in der Stadt und Umgebung. ZusÒ¤tzlich betreue ich Projekte in ganz Niedersachsen und bei Bedarf in ganz Deutschland.",
+    "intro2": "Mein Ziel ist einfach: nicht nur eine schÒ¶ne Website, sondern eine Website, die verkauft und neue Kunden bringt. Deshalb fokussieren wir Struktur, Geschwindigkeit, Vertrauen, Tracking und klare Kontaktwege (Anruf, Formular, Messenger, Termin).",
+    "intro3": "Wir sind ein kleines Team mit bewÒ¤hrten Partnern (Design, Content, Werbung). Dadurch arbeiten wir schnell, ohne unnÒ¶tige BÒ¼rokratie, und bringen Projekte bis zum Ergebnis.",
+    "localPriority": "Hildesheim ist unser Fokus: Lokale Betriebe brauchen schnelle Kommunikation und ein echtes VerstÒ¤ndnis fÒ¼r den Markt vor Ort.",
+    "miniFactsTitle": "Was wir konkret machen",
+    "miniFacts": {
+      "i1": "Klare Schritte ohne Fachchinesisch",
+      "i2": "Transparente Updates in jeder Projektphase",
+      "i3": "Launch und laufende Optimierung nach Daten"
+    },
+    "whatYouGetTitle": "Was Sie konkret erhalten",
+    "whatYouGet": {
+      "i1": "Eine schnelle Website, die auf dem Smartphone sauber funktioniert",
+      "i2": "Klare Seitenstruktur mit starken CTA-Elementen",
+      "i3": "Eingerichtetes Tracking, damit Sie die Quellen Ihrer Anfragen sehen",
+      "i4": "Automationen, die Zeit sparen und die Conversion erhÒ¶hen"
+    },
+    "contactTitle": "Kontakt",
+    "contactText": "Schreiben Sie uns, welches GeschÒ¤ft Sie in Hildesheim oder der Region haben und was verbessert werden soll (Anfragen, Werbung, Website). Sie erhalten einen klaren Plan mit Zeitrahmen.",
+    "contactButton": "Projekt anfragen"
+  },
+  "contact": {
+    "h1": "Contacto y solicitud para tu proyecto",
+    "responseTime": "Tiempo de respuesta actual:",
+    "quickContacts": "Contactos rapidos",
+    "form": {
+      "name": "Nombre",
+      "business": "Negocio",
+      "need": "Que necesitas exactamente?",
+      "submit": "Enviar solicitud"
+    }
+  },
+  "blog": {
+    "h1": "Blog / Insights",
+    "subtitle": "Artikel zu Website, Leads, SEO, Ads und Automationen.",
+    "cards": {
+      "c1": "AI-Workflows im Website Funnel",
+      "c2": "Social-Prozesse ohne Chaos",
+      "c3": "Social Ads mit sauberem Tracking",
+      "c4": "Automationen fÒ¼r Erstkontakt"
+    },
+    "leadMagnet": "Lead Magnet",
+    "emailPlaceholder": "E-Mail fÒ¼r den Guide",
+    "getGuide": "Guide erhalten"
+  },
+  "niche": {
+    "handwerker": {
+      "h1": "Websites fÒ¼r Handwerker: mehr passende Anfragen.",
+      "p": "Klare Leistungen, lokale Sichtbarkeit, einfache Kontaktwege."
+    },
+    "praxis": {
+      "h1": "Websites fÒ¼r Praxen: weniger RÒ¼ckfragen, mehr Terminanfragen.",
+      "p": "Patientenfreundliche Struktur und klarer Online-Erstkontakt."
+    },
+    "werkstatt": {
+      "h1": "Websites fÒ¼r WerkstÒ¤tten: planbare Leads statt Zufall.",
+      "p": "Service-orientierte Seiten mit messbarer Conversion."
+    }
+  },
+  "legal": {
+    "impressum": {
+      "h1": "Impressum",
+      "subtitle": "Angaben gemÒ¤ÒŸ �\u001a§ 5 TMG.",
+      "l1": "VS Studio",
+      "l2": "MusterstraÒŸe 10, 10115 Berlin, Deutschland",
+      "l3": "E-Mail: kontakt@vs-web-studio.de",
+      "l4": "Telefon: +49 30 1234567",
+      "l5": "Vertreten durch: Vladyslav"
+    },
+    "datenschutz": {
+      "h1": "DatenschutzerklÒ¤rung",
+      "subtitle": "Kurzinformation zur Verarbeitung personenbezogener Daten.",
+      "l1": "Wir verarbeiten Daten nur zweckgebunden (Kontaktanfragen, Angebotserstellung, Statistik).",
+      "l2": "Rechtsgrundlagen: Art. 6 Abs. 1 lit. b und f DSGVO.",
+      "l3": "Betroffene Rechte: Auskunft, Berichtigung, LÒ¶schung, EinschrÒ¤nkung, Widerspruch.",
+      "l4": "Kontakt fÒ¼r Datenschutz: datenschutz@vs-web-studio.de"
+    },
+    "agb": {
+      "h1": "AGB",
+      "subtitle": "Optionale allgemeine GeschÒ¤ftsbedingungen.",
+      "l1": "Leistungen werden gemÒ¤ÒŸ Angebot und vereinbartem Umfang erbracht.",
+      "l2": "Zahlungsbedingungen, Nutzungsrechte und GewÒ¤hrleistung richten sich nach dem Vertrag."
+    },
+    "cookies": {
+      "h1": "Cookie-Hinweise",
+      "subtitle": "Informationen zu eingesetzten Cookies und Messdiensten.",
+      "l1": "Technisch notwendige Cookies sichern die FunktionalitÒ¤t der Website.",
+      "l2": "Optionale Analyse-Cookies helfen bei der Optimierung von Inhalten und Kampagnen."
+    }
+  },
+  "alert": {
+    "success": "Erfolg! Deine Anfrage wurde gesendet.",
+    "error": "Fehler! Bitte versuche es spaeter erneut."
+  },
+  "contact2": {
+    "form": {
+      "success": "Danke! Wir melden uns bald bei dir.",
+      "error": "Senden fehlgeschlagen. Bitte erneut versuchen."
+    }
+  },
+  "feedback2": {
+    "form": {
+      "success": "Danke für dein Feedback!",
+      "error": "Feedback konnte nicht gesendet werden."
+    }
+  },
+  "aboutPage": {
+    "heroEyebrow": "VS Studio | Hildesheim | Baja Sajonia | Alemania",
+    "heroTitleLine1": "Sitios web y",
+    "heroTitleLine2": "sistemas de leads",
+    "heroTitleLine3": "para negocios locales",
+    "heroTitleLine4": "en Hildesheim",
+    "heroSubtitle": "Mas solicitudes cualificadas gracias a sitios web rapidos, rutas de contacto claras y marketing medible.",
+    "heroTrustline": "Local en Hildesheim. Estrategico en Baja Sajonia. Aplicable en toda Alemania.",
+    "primaryCta": "Analisis gratuito del sitio web",
+    "section": {
+      "about": "Sobre nosotros",
+      "localAdvantages": "Ventajas locales",
+      "how": "Como trabajamos",
+      "value": "Valor",
+      "trust": "Confianza"
+    },
+    "blocks": {
+      "who": {
+        "title": "Para negocios locales",
+        "text": "Sitios web, sistemas de leads y marketing para empresas que quieren mas solicitudes de forma previsible."
+      },
+      "focus": {
+        "title": "Un sistema en lugar de soluciones sueltas",
+        "text": "Sitio web, rutas de contacto, campanas y tracking funcionan como un proceso claro."
+      },
+      "locality": {
+        "title": "La cercania local como ventaja",
+        "subtitle": "Coordinacion rapida, prioridades claras y resultados medibles.",
+        "text1": "Trabajamos directamente con empresas locales, sin largas cadenas de agencias ni burocracia innecesaria.",
+        "i1": "Comunicacion directa sin rodeos",
+        "i2": "Implementacion rapida en vez de largas aprobaciones",
+        "i3": "Entendimiento de mercados y presupuestos locales",
+        "text2": "Las decisiones se toman mas rapido y los proyectos no se quedan semanas en ciclos de aprobacion.",
+        "text3": "Eso ahorra tiempo, reduce costes y acelera los resultados del marketing.",
+        "text4": "Conocemos la realidad de las pequenas y medianas empresas: presupuestos limitados, poco tiempo y necesidad de resultados claros.",
+        "text5": "Por eso trabajamos de forma pragmatica y estructurada, desde el analisis hasta la optimizacion."
+      }
+    },
+    "photoAlt": "Vladyslav, fundador de VS Web Studio en Hildesheim",
+    "photoCaption": "Vladyslav - fundador de VS Web Studio",
+    "photoFacts": {
+      "f1": "Enfoque: negocios locales",
+      "f2": "Ubicacion: Hildesheim",
+      "f3": "Proyectos: en toda Alemania"
+    },
+    "geo": {
+      "local": "Hildesheim",
+      "region": "Baja Sajonia",
+      "country": "Toda Alemania"
+    },
+    "localPriority": "Caminos cortos. Prioridades claras. Enfoque en resultados.",
+    "how": {
+      "s1": {
+        "title": "1. Entender",
+        "text": "Analizamos publico objetivo, oferta y mercado."
+      },
+      "s2": {
+        "title": "2. Implementar",
+        "text": "Lanzamos sitio web, sistema de leads y campanas."
+      },
+      "s3": {
+        "title": "3. Optimizar",
+        "text": "Analizamos datos y mejoramos resultados."
+      }
+    },
+    "cards": {
+      "work": {
+        "title": "Procesos claros",
+        "desc": "Caminos cortos. Responsabilidad clara."
+      },
+      "ai": {
+        "title": "AI First",
+        "desc": "Automatizacion donde realmente ahorra tiempo."
+      },
+      "leads": {
+        "title": "Enfoque en leads",
+        "desc": "Diseno y marketing trabajan juntos."
+      }
+    },
+    "results": {
+      "title": "Lo que reciben los clientes",
+      "i1": "Un sitio web rapido que carga bien en cualquier smartphone",
+      "i2": "Rutas de contacto claras: llamada, formulario, cita",
+      "i3": "Solicitudes medibles con tracking y datos de marketing"
+    },
+    "trust": {
+      "projects": {
+        "label": "Numero de proyectos",
+        "value": "120+",
+        "text": "Sitios web, funnels de leads y relanzamientos."
+      },
+      "industries": {
+        "label": "Sectores",
+        "value": "12",
+        "text": "Oficios, consultas, gastronomia, beauty, educacion y servicios locales."
+      },
+      "focus": {
+        "label": "Enfoque",
+        "value": "Local + Medible",
+        "text": "Hildesheim, Baja Sajonia y Alemania con un claro enfoque en leads."
+      }
+    },
+    "cta": {
+      "title": "Listos para solicitudes previsibles?",
+      "text": "En la primera llamada gratuita mostramos las mayores palancas para su sitio web, procesos de leads y publicidad."
+    },
+    "visual": {
+      "productBadge": "Lead System",
+      "flowLabel": "Flujo",
+      "flowValue": "De before a sistema y resultado",
+      "before": {
+        "label": "Antes",
+        "title": "Muchos clics, poca claridad",
+        "i1": "Paginas lentas",
+        "i2": "Rutas de contacto poco claras",
+        "i3": "Datos sin limpiar"
+      },
+      "system": {
+        "label": "Sistema",
+        "phoneBadge": "Website",
+        "cta": "Solicitar cita",
+        "pill1": "Website",
+        "pill2": "Contacto",
+        "pill3": "Tracking"
+      },
+      "result": {
+        "label": "Resultado",
+        "title": "Solicitudes cualificadas",
+        "text": "Medibles, respondidas mas rapido y visibles claramente en el funnel."
+      },
+      "anchor": {
+        "label": "Resultado",
+        "value": "Mas solicitudes cualificadas en lugar de solo trafico web"
+      }
+    }
+  },
+  "seoLanding": {
+    "signalsAria": "Áreas de servicio",
+    "signals": [
+      "Hildesheim",
+      "base SEO",
+      "servicios claros",
+      "más solicitudes"
+    ],
+    "finalCta": {
+      "title": "Solicitar consulta gratuita",
+      "text": "Describa brevemente su sector, objetivo y si ya existe una web. Después podemos proponer el siguiente paso adecuado.",
+      "button": "Enviar solicitud"
+    },
+    "pages": {
+      "webdesign-hildesheim": {
+        "eyebrow": "Diseño web Hildesheim",
+        "h1": "Diseño web Hildesheim para empresas locales",
+        "lead": "VS Web Studio crea sitios modernos que generan confianza, funcionan bien en móvil y facilitan solicitudes claras.",
+        "cta": "Solicitar consulta gratuita",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      },
+      "website-erstellen-lassen": {
+        "eyebrow": "Crear sitio web",
+        "h1": "Crear una web profesional, moderna y clara",
+        "lead": "Encargue una web que no solo se vea bien, sino que explique servicios y facilite el contacto.",
+        "cta": "Hablar del proyecto",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      },
+      "seo-hildesheim": {
+        "eyebrow": "SEO Hildesheim",
+        "h1": "SEO Hildesheim - que le encuentren mejor",
+        "lead": "Base SEO para negocios locales: páginas claras, palabras clave locales, técnica rápida y contenido comprensible.",
+        "cta": "Revisar base SEO",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      },
+      "lead-systeme": {
+        "eyebrow": "Sistemas de leads",
+        "h1": "Sistemas de leads para empresas locales",
+        "lead": "Más solicitudes en lugar de solo visitantes: formularios, procesos y automatización.",
+        "cta": "Solicitar sistema de leads",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      },
+      "websites-fuer-handwerker": {
+        "eyebrow": "Web para oficios",
+        "h1": "Web para profesionales y oficios",
+        "lead": "Sitios modernos para oficios con servicios claros, referencias, SEO local y foco en solicitudes.",
+        "cta": "Modernizar la web",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      },
+      "faq": {
+        "eyebrow": "FAQ",
+        "h1": "Preguntas frecuentes",
+        "lead": "Respuestas sobre diseño web, creación de sitios, SEO, costes, plazos y colaboración con VS Web Studio.",
+        "cta": "Hacer otra pregunta",
+        "sections": [
+          {
+            "title": "Sitios modernos que generan confianza",
+            "text": "Una buena web explica en segundos quién es, qué ofrece y cómo pueden contactarle.",
+            "points": [
+              "inicio claro",
+              "servicios comprensibles",
+              "optimización móvil"
+            ]
+          },
+          {
+            "title": "¿Para qué sectores?",
+            "text": "El foco está en oficios, restaurantes, consultas, estudios y servicios locales en Hildesheim y Baja Sajonia.",
+            "points": [
+              "oficios",
+              "restaurantes y cafés",
+              "consultas, estudios y servicios"
+            ]
+          },
+          {
+            "title": "¿Qué incluye?",
+            "text": "Según el proyecto se crea una landing page o una web corporativa con base SEO y vías de contacto.",
+            "points": [
+              "diseño responsive",
+              "base SEO",
+              "formulario y CTAs claros"
+            ]
+          },
+          {
+            "title": "Por qué importa el diseño local",
+            "text": "Los clientes locales buscan servicio, ubicación, confianza y contacto rápido. La estructura se orienta a eso.",
+            "points": [
+              "keywords locales",
+              "soporte Google Business",
+              "foco en solicitudes"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "portfolioPage": {
+    "hero": {
+      "imageAlt": "Los sitios web son solo el comienzo. Creo sistemas digitales conectados: desde CRM y automatización de leads hasta redes sociales, bots de IA y procesos inteligentes de atención al cliente.",
+      "eyebrow": "Hildesheim · Digital Growth Portfolio",
+      "title": "Soluciones digitales que convierten",
+      "accent": "la atención en crecimiento.",
+      "description": "Los sitios web son solo el comienzo. Creo sistemas digitales conectados: desde CRM y automatización de leads hasta redes sociales, bots de IA y procesos inteligentes de atención al cliente.",
+      "primary": "Ver 10 proyectos",
+      "secondary": "Hablar de una solución",
+      "scroll": "↓",
+      "stats": {
+        "projects": "proyectos reales",
+        "areas": "áreas de solución",
+        "goal": "objetivo: más clientes"
+      }
+    },
+    "industries": {
+      "aria": "Industries we want to support digitally",
+      "label": "Creamos soluciones para estos sectores",
+      "note": "Sectores objetivo de ejemplo; no implica relaciones existentes con clientes.",
+      "items": {
+        "handwerk": "Handwerk",
+        "practices": "Praxen",
+        "workshops": "Werkstätten",
+        "gastronomy": "Gastronomie",
+        "beauty": "Beauty",
+        "realEstate": "Immobilien",
+        "lawFirms": "Kanzlei",
+        "fitness": "Fitness",
+        "coaching": "Coaching",
+        "retail": "Servicios locales"
+      }
+    },
+    "projects": {
+      "eyebrow": "Selected work / 2025—2026",
+      "title": "Experiencia que se puede ver.",
+      "description": "Proyectos reales seleccionados de mi GitHub, con web activa, código, público objetivo, tarea y valor empresarial concreto.",
+      "previewAlt": "Experiencia que se puede ver.: {{title}}",
+      "impact": "Impacto empresarial",
+      "live": "Proyecto activo",
+      "source": "GitHub",
+      "github": "GitHub",
+      "items": {
+        "handwerk": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "workshop": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "beauty": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "studio": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "sabsus": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "airtexno": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "srm": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "meterflow": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "healthai": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        },
+        "photography": {
+          "sector": "Proyecto activo",
+          "description": "Solución digital diseñada y desarrollada para un escenario empresarial real.",
+          "impact": "Simplifica el recorrido del cliente y ayuda al equipo a trabajar con mayor eficiencia."
+        }
+      }
+    },
+    "capabilities": {
+      "eyebrow": "Beyond websites",
+      "title": "Un sistema digital en lugar de herramientas aisladas.",
+      "intro": "Cada solución comienza con tus procesos, tus clientes y un objetivo empresarial claro.",
+      "items": {
+        "websites": {
+          "title": "Webs de conversión",
+          "description": "Definimos objetivos, público, servicios, contenido y consultas; después creamos estructura, prototipo, desarrollo responsive, formularios, analítica, pruebas y lanzamiento."
+        },
+        "crm": {
+          "title": "CRM y embudos de leads",
+          "description": "El CRM reúne contactos, consultas, tareas, ofertas y seguimientos en un solo lugar para no perder información ni oportunidades."
+        },
+        "ai": {
+          "title": "Agentes de IA y chatbots",
+          "description": "Responden preguntas, califican leads, reservan citas y ayudan en la web, WhatsApp y otros canales con transferencia clara a una persona."
+        },
+        "social": {
+          "title": "Sistemas de redes sociales",
+          "description": "Organizamos perfiles, planificación, aprobación y publicación; conectamos campañas con landing pages e integramos bots para preguntas frecuentes."
+        },
+        "automation": {
+          "title": "Automatización empresarial",
+          "description": "Conectamos formularios, correo, calendarios, CRM, facturas y avisos para que los datos fluyan automáticamente y se reduzca el trabajo rutinario."
+        },
+        "analytics": {
+          "title": "Analítica y crecimiento",
+          "description": "Configuramos eventos, paneles e informes que muestran qué canales y procesos generan consultas, ventas y crecimiento."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "De Hildesheim a tu empresa",
+      "title": "¿Qué debería funcionar automáticamente en tu empresa?",
+      "description": "Empezamos por tu objetivo, no por una herramienta: mejores clientes, menos rutina y un sistema que crece con la empresa.",
+      "button": "Consulta inicial gratuita"
+    }
+  }
+}
