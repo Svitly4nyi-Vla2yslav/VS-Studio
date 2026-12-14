@@ -1,5 +1,5 @@
 import type { AssistantService } from '../../features/ai-assistant/types';
-import { CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange } from '../pricingCatalog';
+import { CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange, getWebsitePricingReference } from '../pricingCatalog';
 
 export const servicesUk: AssistantService[] = [
   {
@@ -14,8 +14,7 @@ export const servicesUk: AssistantService[] = [
     pricingModel: 'one_time',
     estimateRange: getPackageRange('starter'),
     timeline: 'приблизно 2-4 тижні',
-    estimateHint:
-      `На сторінці Pricing пакет Starter зазвичай EUR ${WEBSITE_PRICING_PACKAGES.starter.rangeFrom}-${WEBSITE_PRICING_PACKAGES.starter.rangeTo}; для більшого обсягу підходить Business від EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}. Configurator після вибору параметрів показує EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
+    estimateHint: getWebsitePricingReference('uk'),
     keywords: ['сайт', 'вебсайт', 'сторінка', 'лендинг', 'створити', 'новий сайт'],
   },
   {
@@ -25,13 +24,11 @@ export const servicesUk: AssistantService[] = [
       'Оновлення існуючого сайту зі зрозумілішою структурою, сильнішою довірою та кращими шляхами до заявки.',
     businessValue:
       'Корисно, коли трафік уже є, але сайт виглядає застаріло або слабко конвертує.',
-    pricingFrom: `від EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.business.priceFrom,
+    pricingFrom: "Ціна за індивідуальним кошторисом",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('business'),
     timeline: 'приблизно 1-3 тижні',
-    estimateHint:
-      `Обсяг залежить насамперед від кількості сторінок, контенту та технічних обмежень поточного сайту. Діапазон Business на Pricing зазвичай EUR ${WEBSITE_PRICING_PACKAGES.business.rangeFrom}-${WEBSITE_PRICING_PACKAGES.business.rangeTo}.`,
+    estimateHint: "Оновлення існуючого сайту оцінюється окремо за обсягом робіт. Новий стандартний односторінковий сайт коштує 269 €, інші зміни — за кошторисом.",
     keywords: ['редизайн', 'оновити сайт', 'оновити', 'поточний сайт', 'існуючий сайт', 'оновлення сайту', 'перезапуск', 'покращити сайт'],
   },
   {
@@ -41,13 +38,11 @@ export const servicesUk: AssistantService[] = [
       'Google Ads, Meta Ads або локальні кампанії з коректним трекінгом і фокусом на якісних лідах.',
     businessValue:
       'Добрий варіант, коли потрібно отримувати прогнозований попит або прискорити поточну воронку.',
-    pricingFrom: `від EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom} плюс рекламний бюджет`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Ціна за індивідуальним кошторисом",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'запуск зазвичай 5-10 робочих днів',
-    estimateHint:
-      `Для реклами потрібні і налаштування, і адекватний рекламний бюджет, і чіткі цілі конверсій. На Pricing налаштування реклами входить у Pro від EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}.`,
+    estimateHint: "Рекламні кампанії та рекламний бюджет не входять у пакети сайтів. Налаштування й витрати на сторонні сервіси оцінюються окремо.",
     keywords: ['реклама', 'ads', 'google ads', 'meta ads', 'кампанія', 'кампанії'],
   },
   {
@@ -57,13 +52,11 @@ export const servicesUk: AssistantService[] = [
       'AI-асистент для питань на сайті, кваліфікації лідів, запитів на дзвінок і первинного збору заявки.',
     businessValue:
       'Особливо корисно, коли потенційні клієнти мають отримувати швидку відповідь і наступний крок навіть поза робочим часом.',
-    pricingFrom: `від EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Ціна за індивідуальним кошторисом",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'приблизно 2-5 тижнів',
-    estimateHint:
-      `Рамка залежить від обсягу бази знань, логіки лідів, мультимовності та передачі до команди. На Pricing AI-кваліфікація лідів входить у Pro від EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}.`,
+    estimateHint: "Повноцінний AI-чатбот з інтеграціями оцінюється окремо і не входить у пакет BUSINESS.",
     keywords: ['ai', 'чатбот', 'асистент', 'автоматизація', 'ліди'],
   },
   {
@@ -73,13 +66,11 @@ export const servicesUk: AssistantService[] = [
       'Коректний event-tracking для форм, дзвінків, бронювань і оцінки кампаній.',
     businessValue:
       'Важливо, коли рішення мають базуватися не на відчуттях, а на зрозумілих даних.',
-    pricingFrom: `від EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.starter.priceFrom,
+    pricingFrom: "Ціна за індивідуальним кошторисом",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('starter'),
     timeline: 'приблизно 3-7 робочих днів',
-    estimateHint:
-      `Базовий tracking входить у Starter від EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom}; CRM або marketing dashboard частіше належать до Business чи Pro.`,
+    estimateHint: "Розширена аналітика і трекінг оцінюються окремо; базове SEO й контактна форма входять у стандартні пакети.",
     keywords: ['трекінг', 'аналітика', 'ga4', 'піксель', 'події', 'вимірювання'],
   },
   {
@@ -97,8 +88,7 @@ export const servicesUk: AssistantService[] = [
       to: WEBSITE_PRICING_PACKAGES.pro.supportMonthly,
     },
     timeline: 'постійно',
-    estimateHint:
-      `Відповідний тариф залежить від частоти оновлень: Starter EUR ${WEBSITE_PRICING_PACKAGES.starter.supportMonthly}/місяць, Business EUR ${WEBSITE_PRICING_PACKAGES.business.supportMonthly}/місяць, Pro EUR ${WEBSITE_PRICING_PACKAGES.pro.supportMonthly}/місяць.`,
+    estimateHint: "Хостинг і підтримка після одноразової купівлі: START 16 €, PLUS 33 €, BUSINESS 59 € на місяць (необов'язково, щомісячне скасування). Година щомісячної роботи входить лише до річного Website-Abo.",
     keywords: ['підтримка', 'підтримку', 'постійна підтримка', 'шукаю підтримку', 'супровід', 'догляд', 'оновлення', 'допомога'],
   },
 ];
