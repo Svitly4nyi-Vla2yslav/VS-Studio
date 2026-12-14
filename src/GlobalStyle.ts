@@ -1,5 +1,3 @@
-import "modern-normalize/modern-normalize.css";
-
 import { css } from "@emotion/react";
 import GeistRegular from "../src/assets/fonts/Geist-Regular.ttf";
 import GeistMedium from "../src/assets/fonts/Geist-Medium.ttf";
