@@ -224,7 +224,7 @@ const createHomeFaqNode = () => ({
 const createPricingNode = () => ({
   '@type': 'OfferCatalog',
   '@id': `${site.baseUrl}/preise#offers`,
-  name: 'Website- und Lead-System Pakete',
+  name: 'Website-Festpreis-Pakete',
   itemListElement: config.pricingPackages.map((item, index) => ({
     '@type': 'Offer',
     position: index + 1,
@@ -233,7 +233,7 @@ const createPricingNode = () => ({
     priceSpecification: {
       '@type': 'PriceSpecification',
       priceCurrency: 'EUR',
-      description: item.price,
+      price: item.price,
     },
   })),
 });

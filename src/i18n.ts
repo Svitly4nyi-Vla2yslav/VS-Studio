@@ -5,7 +5,7 @@ import LanguageDetector from "i18next-browser-languagedetector";
 import { dankeTranslations } from "./dankeTranslations";
 
 // Ця версія додається до URL файлів перекладів, щоб браузер не тримав старі i18n-тексти в кеші.
-const TRANSLATION_ASSET_VERSION = "20261102-repaired-translations";
+const TRANSLATION_ASSET_VERSION = "20261214-website-abo-full-v2";
 
 export const SUPPORTED_LANGUAGES = [
   "de",

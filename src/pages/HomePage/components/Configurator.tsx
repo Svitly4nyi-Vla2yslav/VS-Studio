@@ -580,7 +580,7 @@ const Configurator: React.FC = () => {
         value: `${websiteOffer.supportMonthly} EUR`,
       }),
       translate('home.configurator.brief.website_abo', 'Website-Abo: {{value}}', {
-        value: `${websiteOffer.websiteAboMonthly} EUR/Monat + ${websiteOffer.websiteAboSetup} EUR Einrichtung, ${WEBSITE_ABO_MIN_MONTHS} Monate Mindestlaufzeit`,
+        value: `${websiteOffer.websiteAboMonthly} EUR/Monat + ${websiteOffer.websiteAboSetup} EUR Einrichtung, ${WEBSITE_ABO_MIN_MONTHS} Monate Mindestlaufzeit; Website-Erstellung, Standard-Hosting, .de-Domain und 1 Stunde Betreuung pro Monat inklusive`,
       }),
     ].join('\n');
   }, [
@@ -802,6 +802,9 @@ const Configurator: React.FC = () => {
                     <p><strong>{websiteOffer.websiteAboMonthly} EUR/Monat</strong></p>
                     <p>{translate('home.configurator.aboSetup', 'Einrichtung')}: {websiteOffer.websiteAboSetup} EUR</p>
                     <p>{translate('home.configurator.aboChanges', '{{minutes}} Minuten Inhaltsänderungen/Monat inklusive', { minutes: websiteOffer.websiteAboChangeMinutes })}</p>
+                    <p>{translate('home.configurator.aboHourPolicy', 'Eine Stunde Betreuung pro Monat, flexibel für Aktualisierungen oder technische Prüfung nutzbar.')}</p>
+                    <p>{translate('home.configurator.aboIncludes', 'Website-Erstellung, Standard-Hosting, eine verfügbare .de-Domain und technische Pflege inklusive.')}</p>
+                    <p>{translate('home.configurator.aboAfterYear', 'Nach 12 Monaten monatlich kündbar; Hosting und Betreuung enden mit dem Vertrag. Domain und Inhalte auf Wunsch übertragbar.')}</p>
                   </article>
                 </div>
                 <NavLink to={websiteOffer.cta} state={{ prefillNeed: contactBrief }} className='btn btn-primary offer-cta'>

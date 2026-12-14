@@ -341,12 +341,13 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
-      "supportMonthly": "Support / Monat",
-      "supportYearly": "Support / Jahr (-30%)",
+      "supportMonthly": "Mentenanță lunară opțională după achiziție, fără o oră garantată",
+      "supportYearly": "Abonament site (creare și hosting)",
       "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
       "bullets": {
         "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
@@ -376,7 +377,14 @@
         "launch_price": "Startpreis: {{value}}",
         "support_monthly": "Support / Monat: {{value}}",
         "support_yearly": "Support / Jahr (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Abonament site (creare și hosting)",
+      "aboSetup": "Instalare unică",
+      "aboChanges": "{{minutes}} de minute lunar pentru actualizări de conținut și verificări",
+      "aboIncludes": "Abonamentul include realizarea site-ului, hosting standard, un domeniu .de disponibil și mentenanță tehnică",
+      "aboAfterYear": "După 12 luni abonamentul poate fi anulat lunar. Hostingul și mentenanța încetează odată cu contractul; domeniul și conținutul clientului pot fi transferate.",
+      "aboPurchase": "La achiziție unică, clientul își plătește domeniul și hostingul sau alege mentenanță opțională.",
+      "aboHourPolicy": "Rezervăm lunar o oră pentru site, flexibil (de ex. 3 × 20 minute). Dacă nu sunt modificări, verificăm partea tehnică și conținutul."
     },
     "trust": {
       "title": "Ce primesti in 14 zile",
@@ -612,7 +620,7 @@
     "hero": {
       "titleLine1": "Website and Lead System",
       "titleLine2": "pentru afaceri locale",
-      "titleLine3": "de la EUR 490",
+      "titleLine3": "EUR 269",
       "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
       "cta": "Prima consultatie gratuita",
       "metrics": {
@@ -651,102 +659,72 @@
       "subscriptionIncludesTitle": "Inclus",
       "outcomeLabel": "Rezultat:",
       "starter": {
-        "name": "Starter",
-        "desc": "Pentru afaceri locale mici care vor să fie vizibile online rapid și profesionist.",
-        "price": "de la EUR 490",
-        "range": "de obicei EUR 490–590",
+        "name": "START",
+        "desc": "Pachete clare de website pentru întreprinderi mici.",
+        "price": "EUR 269",
+        "range": "Prețurile sunt pentru serviciile standard descrise; reclamele, chatboturile AI, magazinele și API complexe se estimează separat.",
         "core": [
-          "Landing page",
-          "Formular lead + zonă de contact",
-          "GA4 + setup SEO de bază"
+          "Site cu o singură pagină, până la 5 secțiuni",
+          "Formular de contact, listă de prețuri și galerie",
+          "Design adaptabil și SEO de bază"
         ],
         "plus": [
-          "Optimizare mobilă",
-          "Tracking de bază conform DSGVO"
+          "Textele și imaginile sunt oferite de client",
+          "1 rundă de revizuiri"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / lună",
-            "meta": "Abonamentul de suport este separat de crearea site-ului"
-          },
-          "yearly": {
-            "price": "EUR 521 / an",
-            "meta": "12 luni cu reducere de 30%"
-          },
-          "includes": [
-            "Actualizări tehnice și backupuri",
-            "Monitorizarea formularelor, conversiilor și trackingului de bază",
-            "Până la 1 bloc mic de modificări pe lună"
-          ]
-        },
-        "outcome": "Prezență online profesionistă pentru primele cereri calificate."
+        "outcome": "Pachete clare de website pentru întreprinderi mici."
       },
       "business": {
-        "name": "Business",
-        "desc": "Pentru afaceri locale care au nevoie de mai multe cereri, structură mai bună și analiză clară.",
-        "price": "de la EUR 590",
-        "range": "de obicei EUR 590–790",
+        "name": "PLUS",
+        "desc": "Pachete clare de website pentru întreprinderi mici.",
+        "price": "EUR 469",
+        "range": "Prețurile sunt pentru serviciile standard descrise; reclamele, chatboturile AI, magazinele și API complexe se estimează separat.",
         "core": [
-          "Website multipagină până la 5 pagini",
-          "Integrare CRM + lead tracking",
-          "Dashboard analytics"
+          "Site cu până la 5 pagini",
+          "Formular de contact, listă de prețuri și galerie",
+          "Design adaptabil și SEO de bază"
         ],
         "plus": [
-          "Structură SEO după servicii",
-          "Optimizare conversii"
+          "Textele și imaginile sunt oferite de client",
+          "1 rundă de revizuiri"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / lună",
-            "meta": "Abonamentul de suport este separat de crearea site-ului"
-          },
-          "yearly": {
-            "price": "EUR 722 / an",
-            "meta": "12 luni cu reducere de 30%"
-          },
-          "includes": [
-            "Actualizări regulate pentru conținut și pagini",
-            "Control CRM, lead tracking și dashboard",
-            "Până la 2 sarcini de optimizare pe lună"
-          ]
-        },
-        "outcome": "Flux de leaduri planificabil cu analiză clară."
+        "outcome": "Pachete clare de website pentru întreprinderi mici."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Pentru companii care vor să lege website-ul, reclamele și automatizarea.",
-        "price": "de la EUR 790",
-        "range": "de obicei EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Pachete clare de website pentru întreprinderi mici.",
+        "price": "EUR 769",
+        "range": "Prețurile sunt pentru serviciile standard descrise; reclamele, chatboturile AI, magazinele și API complexe se estimează separat.",
         "core": [
-          "Website + setup ads",
-          "Google Ads sau Meta Ads",
-          "Dashboard marketing + tracking"
+          "Site cu până la 10 pagini",
+          "Formular de contact, listă de prețuri și galerie",
+          "Integrări simple convenite și structură SEO"
         ],
         "plus": [
-          "Calificare leaduri cu AI",
-          "Workflow-uri de automatizare"
+          "Textele și imaginile sunt oferite de client",
+          "2 runde de revizuiri"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / lună",
-            "meta": "Abonamentul de suport este separat de crearea site-ului"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / an",
-            "meta": "12 luni cu reducere de 30%"
-          },
-          "includes": [
-            "Control săptămânal pentru website, ads și workflow-uri de automatizare",
-            "Optimizare CPL, funnel și calificare leaduri",
-            "Până la 4 sarcini growth pe lună plus suport prioritar"
-          ]
-        },
-        "outcome": "Mai multă cerere cu costuri per lead controlate."
+        "outcome": "Pachete clare de website pentru întreprinderi mici."
       },
-      "subtitle": "Ofertă introductivă pentru primii clienți: creare clară de website și suport opțional.",
+      "subtitle": "Pachete clare de website pentru întreprinderi mici. Abonament site (creare și hosting)",
       "websiteCreationLabel": "Creare website",
-      "introOfferNote": "Preț introductiv pentru primii clienți",
-      "optionalSupportLabel": "Suport opțional"
+      "introOfferNote": "Prețurile sunt pentru serviciile standard descrise; reclamele, chatboturile AI, magazinele și API complexe se estimează separat.",
+      "optionalSupportLabel": "Suport opțional",
+      "websiteAboLabel": "Abonament site (creare și hosting)",
+      "websiteAboIntro": "Creare și mentenanță incluse",
+      "aboIncludes": "Abonamentul include realizarea site-ului, hosting standard, un domeniu .de disponibil și mentenanță tehnică",
+      "includedChanges": "{{minutes}} de minute lunar pentru actualizări de conținut și verificări",
+      "afterYear": "După 12 luni abonamentul poate fi anulat lunar. Hostingul și mentenanța încetează odată cu contractul; domeniul și conținutul clientului pot fi transferate.",
+      "purchaseNote": "La achiziție unică, clientul își plătește domeniul și hostingul sau alege mentenanță opțională.",
+      "maintenanceNote": "Mentenanță lunară opțională după achiziție, fără o oră garantată",
+      "maintenanceLabel": "Mentenanță lunară opțională după achiziție, fără o oră garantată",
+      "firstYearCost": "Cost total pentru primele 12 luni",
+      "includingSetup": "cu instalare inclusă",
+      "perMonth": "lună",
+      "minimumTerm": "Perioadă minimă",
+      "months": "luni",
+      "setupFee": "Instalare unică",
+      "aboHourPolicy": "Rezervăm lunar o oră pentru site, flexibil (de ex. 3 × 20 minute). Dacă nu sunt modificări, verificăm partea tehnică și conținutul."
     },
     "comparison": {
       "title": "Feature Comparison",
@@ -754,17 +732,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Multi-page Website",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "landing": "Site adaptabil",
+        "multi": "Site cu mai multe pagini",
+        "crm": "Formular de contact",
+        "ai": "Blog sau știri",
+        "ads": "SEO extins",
+        "dashboard": "Galerie și servicii"
       }
     },
     "trust": {
@@ -1530,4 +1508,3 @@
     }
   }
 }
-

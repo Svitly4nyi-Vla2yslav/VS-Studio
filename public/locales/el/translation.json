@@ -341,12 +341,13 @@
       "empty": "Wählen Sie mindestens eine Option in jedem Block. Mehrfachauswahl ist möglich; bei \"Andere\" wird keine Zusatzgebühr berechnet.",
       "recommended": "Empfohlen:",
       "pack": {
-        "starter": "Starter",
-        "business": "Business"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "launchPrice": "Startpreis:",
-      "supportMonthly": "Support / Monat",
-      "supportYearly": "Support / Jahr (-30%)",
+      "supportMonthly": "Προαιρετική μηνιαία συντήρηση μετά την αγορά, χωρίς εγγυημένη ώρα",
+      "supportYearly": "Συνδρομή ιστοσελίδας (κατασκευή + hosting)",
       "cta": "Kontaktanfrage und exakter Kostenvoranschlag",
       "bullets": {
         "prototype": "Prototyp und Struktur mit Fokus auf Anfragen",
@@ -376,7 +377,14 @@
         "launch_price": "Startpreis: {{value}}",
         "support_monthly": "Support / Monat: {{value}}",
         "support_yearly": "Support / Jahr (-30%): {{value}}"
-      }
+      },
+      "websiteAboLabel": "Συνδρομή ιστοσελίδας (κατασκευή + hosting)",
+      "aboSetup": "Εφάπαξ εγκατάσταση",
+      "aboChanges": "{{minutes}} λεπτά τον μήνα για ενημερώσεις περιεχομένου και ελέγχους",
+      "aboIncludes": "Η συνδρομή περιλαμβάνει κατασκευή ιστοσελίδας, βασικό hosting, ένα διαθέσιμο domain .de και τεχνική συντήρηση",
+      "aboAfterYear": "Μετά τους 12 μήνες μπορείτε να ακυρώσετε κάθε μήνα. Το hosting και η συντήρηση λήγουν με τη σύμβαση, ενώ το domain και το περιεχόμενο μπορούν να μεταφερθούν.",
+      "aboPurchase": "Σε εφάπαξ αγορά ο πελάτης πληρώνει ξεχωριστά domain και hosting ή επιλέγει προαιρετική υποστήριξη.",
+      "aboHourPolicy": "Κάθε μήνα αφιερώνουμε μία ώρα στον ιστότοπό σας, ευέλικτα (π.χ. 3 × 20 λεπτά). Χωρίς αλλαγές, κάνουμε τεχνικούς ελέγχους και έλεγχο περιεχομένου."
     },
     "trust": {
       "title": "Τι θα παρεις σε 14 ημερες",
@@ -612,7 +620,7 @@
     "hero": {
       "titleLine1": "Website and Lead System",
       "titleLine2": "gia topikes epixeiriseis",
-      "titleLine3": "apo EUR 490",
+      "titleLine3": "EUR 269",
       "subtitle": "Premium setup for local businesses in Germany: clear funnel, measurable leads, clean handover to sales.",
       "cta": "Dorean proti synantisi",
       "metrics": {
@@ -651,102 +659,72 @@
       "subscriptionIncludesTitle": "Περιλαμβάνει",
       "outcomeLabel": "Αποτέλεσμα:",
       "starter": {
-        "name": "Starter",
-        "desc": "Για μικρές τοπικές επιχειρήσεις που θέλουν γρήγορα επαγγελματική online παρουσία.",
-        "price": "από EUR 490",
-        "range": "συνήθως EUR 490–590",
+        "name": "START",
+        "desc": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις.",
+        "price": "EUR 269",
+        "range": "Οι τιμές αφορούν το αναφερόμενο βασικό έργο· διαφημίσεις, AI chatbots, καταστήματα και σύνθετα API τιμολογούνται ξεχωριστά.",
         "core": [
-          "Landing page",
-          "Φόρμα lead + περιοχή επικοινωνίας",
-          "GA4 + βασική ρύθμιση SEO"
+          "Μονοσέλιδη ιστοσελίδα έως 5 ενότητες",
+          "Φόρμα επικοινωνίας, τιμοκατάλογος και συλλογή",
+          "Προσαρμοστικός σχεδιασμός και βασικό SEO"
         ],
         "plus": [
-          "Βελτιστοποίηση για κινητά",
-          "Βασικό tracking συμβατό με DSGVO"
+          "Κείμενα και εικόνες παρέχονται από τον πελάτη",
+          "1 κύκλος διορθώσεων"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 62 / μήνα",
-            "meta": "Η συνδρομή υποστήριξης είναι ξεχωριστή από τη δημιουργία ιστοσελίδας"
-          },
-          "yearly": {
-            "price": "EUR 521 / έτος",
-            "meta": "12 μήνες με έκπτωση 30%"
-          },
-          "includes": [
-            "Τεχνικές ενημερώσεις και backups",
-            "Monitoring φορμών, conversions και βασικού tracking",
-            "Έως 1 μικρό block αλλαγών ανά μήνα"
-          ]
-        },
-        "outcome": "Επαγγελματική online παρουσία για τα πρώτα qualified αιτήματα."
+        "outcome": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις."
       },
       "business": {
-        "name": "Business",
-        "desc": "Για τοπικές επιχειρήσεις που χρειάζονται περισσότερα αιτήματα, καλύτερη δομή και καθαρή ανάλυση.",
-        "price": "από EUR 590",
-        "range": "συνήθως EUR 590–790",
+        "name": "PLUS",
+        "desc": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις.",
+        "price": "EUR 469",
+        "range": "Οι τιμές αφορούν το αναφερόμενο βασικό έργο· διαφημίσεις, AI chatbots, καταστήματα και σύνθετα API τιμολογούνται ξεχωριστά.",
         "core": [
-          "Website έως 5 σελίδες",
-          "CRM integration + lead tracking",
-          "Analytics dashboard"
+          "Ιστοσελίδα έως 5 σελίδες",
+          "Φόρμα επικοινωνίας, τιμοκατάλογος και συλλογή",
+          "Προσαρμοστικός σχεδιασμός και βασικό SEO"
         ],
         "plus": [
-          "SEO δομή ανά υπηρεσία",
-          "Βελτιστοποίηση conversion"
+          "Κείμενα και εικόνες παρέχονται από τον πελάτη",
+          "1 κύκλος διορθώσεων"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 86 / μήνα",
-            "meta": "Η συνδρομή υποστήριξης είναι ξεχωριστή από τη δημιουργία ιστοσελίδας"
-          },
-          "yearly": {
-            "price": "EUR 722 / έτος",
-            "meta": "12 μήνες με έκπτωση 30%"
-          },
-          "includes": [
-            "Τακτικές ενημερώσεις για περιεχόμενο και σελίδες",
-            "Έλεγχος CRM, lead tracking και dashboard",
-            "Έως 2 εργασίες βελτιστοποίησης ανά μήνα"
-          ]
-        },
-        "outcome": "Προβλέψιμη ροή leads με καθαρή ανάλυση."
+        "outcome": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις."
       },
       "pro": {
-        "name": "Pro",
-        "desc": "Για εταιρείες που θέλουν να συνδέσουν website, ads και αυτοματοποίηση.",
-        "price": "από EUR 790",
-        "range": "συνήθως EUR 790–990",
+        "name": "BUSINESS",
+        "desc": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις.",
+        "price": "EUR 769",
+        "range": "Οι τιμές αφορούν το αναφερόμενο βασικό έργο· διαφημίσεις, AI chatbots, καταστήματα και σύνθετα API τιμολογούνται ξεχωριστά.",
         "core": [
-          "Website + setup ads",
-          "Google Ads ή Meta Ads",
-          "Marketing dashboard + tracking"
+          "Ιστοσελίδα έως 10 σελίδες",
+          "Φόρμα επικοινωνίας, τιμοκατάλογος και συλλογή",
+          "Απλές συμφωνημένες ενσωματώσεις και δομή SEO"
         ],
         "plus": [
-          "AI lead qualification",
-          "Workflows αυτοματοποίησης"
+          "Κείμενα και εικόνες παρέχονται από τον πελάτη",
+          "2 κύκλοι διορθώσεων"
         ],
-        "subscription": {
-          "monthly": {
-            "price": "EUR 160 / μήνα",
-            "meta": "Η συνδρομή υποστήριξης είναι ξεχωριστή από τη δημιουργία ιστοσελίδας"
-          },
-          "yearly": {
-            "price": "EUR 1.344 / έτος",
-            "meta": "12 μήνες με έκπτωση 30%"
-          },
-          "includes": [
-            "Εβδομαδιαίος έλεγχος website, ads και workflows αυτοματοποίησης",
-            "Βελτιστοποίηση CPL, funnel και lead qualification",
-            "Έως 4 growth tasks ανά μήνα και υποστήριξη προτεραιότητας"
-          ]
-        },
-        "outcome": "Περισσότερη ζήτηση με ελεγχόμενο κόστος ανά lead."
+        "outcome": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις."
       },
-      "subtitle": "Εισαγωγική προσφορά για τους πρώτους πελάτες: καθαρή δημιουργία website και προαιρετική υποστήριξη.",
+      "subtitle": "Σαφή πακέτα ιστοσελίδων για μικρές επιχειρήσεις. Συνδρομή ιστοσελίδας (κατασκευή + hosting)",
       "websiteCreationLabel": "Δημιουργία website",
-      "introOfferNote": "Εισαγωγική τιμή για τους πρώτους πελάτες",
-      "optionalSupportLabel": "Προαιρετική υποστήριξη"
+      "introOfferNote": "Οι τιμές αφορούν το αναφερόμενο βασικό έργο· διαφημίσεις, AI chatbots, καταστήματα και σύνθετα API τιμολογούνται ξεχωριστά.",
+      "optionalSupportLabel": "Προαιρετική υποστήριξη",
+      "websiteAboLabel": "Συνδρομή ιστοσελίδας (κατασκευή + hosting)",
+      "websiteAboIntro": "Κατασκευή και συντήρηση περιλαμβάνονται",
+      "aboIncludes": "Η συνδρομή περιλαμβάνει κατασκευή ιστοσελίδας, βασικό hosting, ένα διαθέσιμο domain .de και τεχνική συντήρηση",
+      "includedChanges": "{{minutes}} λεπτά τον μήνα για ενημερώσεις περιεχομένου και ελέγχους",
+      "afterYear": "Μετά τους 12 μήνες μπορείτε να ακυρώσετε κάθε μήνα. Το hosting και η συντήρηση λήγουν με τη σύμβαση, ενώ το domain και το περιεχόμενο μπορούν να μεταφερθούν.",
+      "purchaseNote": "Σε εφάπαξ αγορά ο πελάτης πληρώνει ξεχωριστά domain και hosting ή επιλέγει προαιρετική υποστήριξη.",
+      "maintenanceNote": "Προαιρετική μηνιαία συντήρηση μετά την αγορά, χωρίς εγγυημένη ώρα",
+      "maintenanceLabel": "Προαιρετική μηνιαία συντήρηση μετά την αγορά, χωρίς εγγυημένη ώρα",
+      "firstYearCost": "Συνολικό κόστος των πρώτων 12 μηνών",
+      "includingSetup": "με εφάπαξ εγκατάσταση",
+      "perMonth": "μήνα",
+      "minimumTerm": "Ελάχιστη διάρκεια",
+      "months": "μήνες",
+      "setupFee": "Εφάπαξ εγκατάσταση",
+      "aboHourPolicy": "Κάθε μήνα αφιερώνουμε μία ώρα στον ιστότοπό σας, ευέλικτα (π.χ. 3 × 20 λεπτά). Χωρίς αλλαγές, κάνουμε τεχνικούς ελέγχους και έλεγχο περιεχομένου."
     },
     "comparison": {
       "title": "Feature Comparison",
@@ -754,17 +732,17 @@
       "no": "-",
       "headers": {
         "feature": "Feature",
-        "starter": "Starter",
-        "business": "Business",
-        "pro": "Pro"
+        "starter": "START",
+        "business": "PLUS",
+        "pro": "BUSINESS"
       },
       "rows": {
-        "landing": "Landing Page",
-        "multi": "Multi-page Website",
-        "crm": "CRM Integration",
-        "ai": "AI Lead Qualification",
-        "ads": "Ads Setup",
-        "dashboard": "Analytics Dashboard"
+        "landing": "Προσαρμοστική ιστοσελίδα",
+        "multi": "Πολυσέλιδη ιστοσελίδα",
+        "crm": "Φόρμα επικοινωνίας",
+        "ai": "Ιστολόγιο ή νέα",
+        "ads": "Εκτεταμένο SEO",
+        "dashboard": "Συλλογή και υπηρεσίες"
       }
     },
     "trust": {
@@ -1530,4 +1508,3 @@
     }
   }
 }
-

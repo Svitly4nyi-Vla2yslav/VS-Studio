@@ -122,7 +122,7 @@ const COMPLEX_INTEGRATION_KEYWORDS = [
   'складна інтеграція',
   'нестандартна інтеграція',
 ];
-const PRICING_KEYWORDS = ['preis', 'preise', 'kosten', 'pricing', 'cost', 'quote', 'angebot', 'вартість', 'ціна'];
+const PRICING_KEYWORDS = ['preis', 'preise', 'kosten', 'pricing', 'cost', 'quote', 'angebot', 'вартість', 'ціна', 'abo', 'abonnement', 'subscription', 'monthly', 'monatlich', 'підписка', 'підписку', 'подписка'];
 const TIMELINE_KEYWORDS = ['dauer', 'timeline', 'zeit', 'wie lange', 'launch', 'строк', 'коли'];
 const BOOKING_KEYWORDS = [
   'termin',
@@ -720,7 +720,7 @@ export const buildContextBlock = (language: AssistantLanguage) => {
   return [
     'Pricing reference:',
     getWebsitePricingReference(language),
-    'Use only these current pricing values for website packages, configurator ranges, support, ads setup, tracking, and AI lead qualification.',
+    'Only quote the listed standard website prices and full 12-month subscription terms from the pricing reference. Do not treat website package prices as fixed prices for ads, AI chatbots, complex integrations or custom tracking; these need a separate quote.',
     'Services:',
     ...services.map(
       service =>
@@ -734,7 +734,7 @@ export const buildContextBlock = (language: AssistantLanguage) => {
 };
 
 const buildEstimate = (service: AssistantService, language: AssistantLanguage, enoughInfo: boolean) => {
-  if (!enoughInfo) return service.estimateHint;
+  if (!enoughInfo || service.pricingNumericFrom <= 0) return service.estimateHint;
   const low = service.estimateRange?.from ?? service.pricingNumericFrom;
   const high =
     service.estimateRange?.to ?? Math.round(service.pricingNumericFrom * (service.pricingModel === 'monthly' ? 1.8 : 1.7));
@@ -744,6 +744,8 @@ const buildEstimate = (service: AssistantService, language: AssistantLanguage, e
 };
 
 const buildGeneralPricingAnswer = (language: AssistantLanguage) => getWebsitePricingReference(language);
+
+const isSubscriptionQuestion = (message: string) => /\b(abo|abonnement|subscription|monatlich|monthly)\b|підписк|подписк/i.test(message);
 
 export const generateLocalResponse = (
   messages: AssistantMessage[],
@@ -854,6 +856,17 @@ export const generateLocalResponse = (
       detectedLanguage: language,
       detectedIntent: 'service_info',
       confidence: 0.84,
+      nextStep: 'none',
+      fallbackMode: true,
+    };
+  }
+
+  if (intent === 'pricing' && isSubscriptionQuestion(lastUserContent)) {
+    return {
+      answer: buildGeneralPricingAnswer(language),
+      detectedLanguage: language,
+      detectedIntent: 'pricing',
+      confidence: 0.9,
       nextStep: 'none',
       fallbackMode: true,
     };

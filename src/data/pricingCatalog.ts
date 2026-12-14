@@ -12,7 +12,7 @@ export const WEBSITE_PRICING_PACKAGES = {
     supportYearly: 192,
     websiteAboMonthly: 29,
     websiteAboSetup: 149,
-    websiteAboChangeMinutes: 15,
+    websiteAboChangeMinutes: 60,
   },
   business: {
     name: 'PLUS',
@@ -23,7 +23,7 @@ export const WEBSITE_PRICING_PACKAGES = {
     supportYearly: 396,
     websiteAboMonthly: 59,
     websiteAboSetup: 69,
-    websiteAboChangeMinutes: 30,
+    websiteAboChangeMinutes: 60,
   },
   pro: {
     name: 'BUSINESS',
@@ -99,31 +99,32 @@ export const getPackageRange = (key: WebsitePricingPackageKey) => {
 
 export const getWebsitePricingReference = (language: 'de' | 'en' | 'uk') => {
   const starter = WEBSITE_PRICING_PACKAGES.starter;
-  const business = WEBSITE_PRICING_PACKAGES.business;
-  const pro = WEBSITE_PRICING_PACKAGES.pro;
+  const plus = WEBSITE_PRICING_PACKAGES.business;
+  const business = WEBSITE_PRICING_PACKAGES.pro;
   const music = AI_MUSIC_PACKAGES;
 
   if (language === 'uk') {
     return [
-      `Пакети: START ${starter.priceFrom} EUR, PLUS ${business.priceFrom} EUR, BUSINESS ${pro.priceFrom} EUR (створення сайту).`,
-      `Configurator після вибору параметрів показує стартовий діапазон EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
-      `Окрема підтримка: ${starter.supportMonthly}/${business.supportMonthly}/${pro.supportMonthly} EUR/міс. Website-Abo: ${starter.websiteAboMonthly}/${business.websiteAboMonthly}/${pro.websiteAboMonthly} EUR/міс. плюс запуск ${starter.websiteAboSetup}/${business.websiteAboSetup}/${pro.websiteAboSetup} EUR; мінімум ${WEBSITE_ABO_MIN_MONTHS} місяців.`,
+      `Купівля сайту (разово): START ${starter.priceFrom} €, односторінковий сайт з контактною формою, прайсом і галереєю; PLUS ${plus.priceFrom} €, до 5 сторінок; BUSINESS ${business.priceFrom} €, до 10 сторінок і прості інтеграції за погодженим обсягом.`,
+      `Альтернатива: Website-Abo зі створенням сайту, стандартним хостингом, однією доступною .de-доменом, технічною підтримкою та до ${starter.websiteAboChangeMinutes} хвилин оновлення контенту ЩОМІСЯЦЯ для кожного тарифу: START ${starter.websiteAboMonthly} €/міс. + ${starter.websiteAboSetup} € запуск; PLUS ${plus.websiteAboMonthly} €/міс. + ${plus.websiteAboSetup} € запуск; BUSINESS ${business.websiteAboMonthly} €/міс. + ${business.websiteAboSetup} € запуск. Мінімум ${WEBSITE_ABO_MIN_MONTHS} місяців, потім можна відмовитися. При припиненні підписки хостинг і підтримка закінчуються; домен можна передати клієнту. Складні API, магазини, зовнішні ліцензії та додаткові витрати погоджуються окремо.`,
+      `Для купленого сайту хостинг і підтримка необов'язкові: ${starter.supportMonthly}/${plus.supportMonthly}/${business.supportMonthly} €/місяць залежно від тарифу, або клієнт оплачує власні домен і хостинг сам.`,
+      `AI-музика: Short AI Jingle ${music.basic.price} €, Business Promo Song ${music.standard.price} €, Full Brand Music Pack ${music.premium.price} €. Реклама, повноцінний AI-чатбот і складні автоматизації не входять автоматично в ціни стандартних сайтів, оцінюються окремо.`,
     ].join(' ');
   }
 
   if (language === 'en') {
     return [
-      `Website purchase: START EUR ${starter.priceFrom}, PLUS EUR ${business.priceFrom}, BUSINESS EUR ${pro.priceFrom}.`,
-      `After selecting project parameters, the Configurator shows a launch range of EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
-      `Optional maintenance: EUR ${starter.supportMonthly}/${business.supportMonthly}/${pro.supportMonthly} per month. Website subscription: EUR ${starter.websiteAboMonthly}/${business.websiteAboMonthly}/${pro.websiteAboMonthly} per month plus setup EUR ${starter.websiteAboSetup}/${business.websiteAboSetup}/${pro.websiteAboSetup}; minimum ${WEBSITE_ABO_MIN_MONTHS} months.`,
-      `AI Songs & Jingles packages: Short AI Jingle EUR ${music.basic.price}, Business Promo Song EUR ${music.standard.price}, Full Brand Music Pack EUR ${music.premium.price}. Extras: additional 15 seconds EUR ${AI_MUSIC_PRICING.additional15Seconds}, extra revision EUR ${AI_MUSIC_PRICING.extraRevision}, additional language version EUR ${AI_MUSIC_PRICING.additionalLanguageVersion}, social media cut EUR ${AI_MUSIC_PRICING.socialMediaCut}, express delivery EUR ${AI_MUSIC_PRICING.expressDelivery}.`,
+      `One-time website purchase: START €${starter.priceFrom} for a one-page site with contact form, prices and gallery; PLUS €${plus.priceFrom} for up to 5 pages; BUSINESS €${business.priceFrom} for up to 10 pages with simple agreed integrations.`,
+      `Alternatively, Website-Abo includes website creation, standard hosting, one available .de domain, technical maintenance and up to ${starter.websiteAboChangeMinutes} minutes of content updates EACH MONTH on every plan: START €${starter.websiteAboMonthly}/month + €${starter.websiteAboSetup} setup; PLUS €${plus.websiteAboMonthly}/month + €${plus.websiteAboSetup} setup; BUSINESS €${business.websiteAboMonthly}/month + €${business.websiteAboSetup} setup. Minimum term ${WEBSITE_ABO_MIN_MONTHS} months, cancellable afterwards. Hosting and maintenance stop when the subscription ends; the domain can be transferred to the customer. Complex APIs, shops, third-party licences and extras are quoted separately.`,
+      `After one-time purchase, managed hosting and maintenance are optional: €${starter.supportMonthly}/€${plus.supportMonthly}/€${business.supportMonthly} per month according to scope, or the customer pays for their own domain and hosting directly.`,
+      `AI music: Short AI Jingle €${music.basic.price}, Business Promo Song €${music.standard.price}, Full Brand Music Pack €${music.premium.price}. Ads campaigns, full AI chatbots and complex automations are not automatically included in website packages and require separate estimates.`,
     ].join(' ');
   }
 
   return [
-    `Website-Kauf: START EUR ${starter.priceFrom}, PLUS EUR ${business.priceFrom}, BUSINESS EUR ${pro.priceFrom}.`,
-    `Nach Auswahl der Projektparameter zeigt der Configurator einen Startbereich von EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
-    `Optionale Pflege: ${starter.supportMonthly}/${business.supportMonthly}/${pro.supportMonthly} EUR/Monat. Website-Abo: ${starter.websiteAboMonthly}/${business.websiteAboMonthly}/${pro.websiteAboMonthly} EUR/Monat zzgl. Einrichtung ${starter.websiteAboSetup}/${business.websiteAboSetup}/${pro.websiteAboSetup} EUR; Mindestlaufzeit ${WEBSITE_ABO_MIN_MONTHS} Monate.`,
-    `KI-Songs & Jingles Pakete: Short AI Jingle EUR ${music.basic.price}, Business Promo Song EUR ${music.standard.price}, Full Brand Music Pack EUR ${music.premium.price}. Extras: weitere 15 Sekunden EUR ${AI_MUSIC_PRICING.additional15Seconds}, Extra-Revision EUR ${AI_MUSIC_PRICING.extraRevision}, zusaetzliche Sprachversion EUR ${AI_MUSIC_PRICING.additionalLanguageVersion}, Social-Media-Cut EUR ${AI_MUSIC_PRICING.socialMediaCut}, Express-Lieferung EUR ${AI_MUSIC_PRICING.expressDelivery}.`,
+    `Website einmalig kaufen: START ${starter.priceFrom} € (Onepager mit Kontaktformular, Preisen und Galerie), PLUS ${plus.priceFrom} € (bis 5 Seiten), BUSINESS ${business.priceFrom} € (bis 10 Seiten und einfache vereinbarte Integrationen).`,
+    `Alternativ: Website-Abo mit Erstellung, Standard-Hosting, einer verfügbaren .de-Domain, technischer Pflege und bis zu ${starter.websiteAboChangeMinutes} Minuten Inhaltsänderungen PRO MONAT in jedem Paket. START ${starter.websiteAboMonthly} €/Monat + ${starter.websiteAboSetup} € Einrichtung; PLUS ${plus.websiteAboMonthly} €/Monat + ${plus.websiteAboSetup} € Einrichtung; BUSINESS ${business.websiteAboMonthly} €/Monat + ${business.websiteAboSetup} € Einrichtung. Mindestlaufzeit ${WEBSITE_ABO_MIN_MONTHS} Monate, danach kündbar. Nach Vertragsende enden Hosting und Pflege, die Domain kann an den Kunden übertragen werden. Komplexe APIs, Shops, Drittanbieter-Lizenzen und Zusatzleistungen werden gesondert angeboten.`,
+    `Nach dem Einmalkauf ist Hosting & Pflege optional: ${starter.supportMonthly}/${plus.supportMonthly}/${business.supportMonthly} € pro Monat je nach Umfang; Domain und Hosting können Kunden selbst bezahlen.`,
+    `KI-Musik: Short AI Jingle ${music.basic.price} €, Business Promo Song ${music.standard.price} €, Full Brand Music Pack ${music.premium.price} €. Werbekampagnen, umfassende KI-Chatbots und komplexe Automationen sind nicht pauschal in den Website-Paketen enthalten und werden individuell angeboten.`,
   ].join(' ');
 };

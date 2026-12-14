@@ -1,5 +1,5 @@
 import type { AssistantService } from '../../features/ai-assistant/types';
-import { AI_MUSIC_PACKAGES, CONFIGURATOR_PRICING, WEBSITE_PRICING_PACKAGES, getPackageRange } from '../pricingCatalog';
+import { AI_MUSIC_PACKAGES, WEBSITE_PRICING_PACKAGES, getPackageRange, getWebsitePricingReference } from '../pricingCatalog';
 
 export const servicesDe: AssistantService[] = [
   {
@@ -14,8 +14,7 @@ export const servicesDe: AssistantService[] = [
     pricingModel: 'one_time',
     estimateRange: getPackageRange('starter'),
     timeline: 'ca. 2 bis 4 Wochen',
-    estimateHint:
-      `Auf der Pricing-Seite liegt Starter meist bei EUR ${WEBSITE_PRICING_PACKAGES.starter.rangeFrom}-${WEBSITE_PRICING_PACKAGES.starter.rangeTo}; mit mehr Umfang passt Business ab EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}. Der Configurator zeigt nach Auswahl der Parameter EUR ${CONFIGURATOR_PRICING.launchMin}-${CONFIGURATOR_PRICING.launchMax}.`,
+    estimateHint: getWebsitePricingReference('de'),
     keywords: ['website', 'webseite', 'homepage', 'seite', 'neu', 'erstellen', 'landingpage'],
   },
   {
@@ -25,13 +24,11 @@ export const servicesDe: AssistantService[] = [
       'Ein Relaunch für bestehende Websites mit besserer Struktur, stärkerem Vertrauen und klareren Conversion-Pfaden.',
     businessValue:
       'Sinnvoll, wenn bereits Traffic vorhanden ist, die Seite aber veraltet wirkt oder zu wenig Anfragen erzeugt.',
-    pricingFrom: `ab EUR ${WEBSITE_PRICING_PACKAGES.business.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.business.priceFrom,
+    pricingFrom: "Preis nach individuellem Angebot",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('business'),
     timeline: 'ca. 1 bis 3 Wochen',
-    estimateHint:
-      `Der Umfang hängt vor allem davon ab, wie viele Seiten, Inhalte und technische Altlasten übernommen werden sollen. Der Business-Rahmen auf der Pricing-Seite liegt meist bei EUR ${WEBSITE_PRICING_PACKAGES.business.rangeFrom}-${WEBSITE_PRICING_PACKAGES.business.rangeTo}.`,
+    estimateHint: "Redesign und Umfang einer bestehenden Website werden separat kalkuliert. Ein einfacher Onepager kostet bei einer Neuerstellung 269 €, größere Projekte nach Aufwand.",
     keywords: ['redesign', 'relaunch', 'überarbeiten', 'ueberarbeiten', 'modernisieren'],
   },
   {
@@ -41,13 +38,11 @@ export const servicesDe: AssistantService[] = [
       'Google Ads, Meta Ads oder lokale Kampagnen mit sauberem Tracking und Fokus auf qualifizierte Leads.',
     businessValue:
       'Gut geeignet, wenn planbare Nachfrage aufgebaut oder ein bestehender Funnel beschleunigt werden soll.',
-    pricingFrom: `ab EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom} plus Werbebudget`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Preis nach individuellem Angebot",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'Setup meist innerhalb von 5 bis 10 Werktagen',
-    estimateHint:
-      `Für Ads braucht es neben dem Setup auch ein passendes Werbebudget und saubere Conversion-Ziele. Auf der Pricing-Seite ist Ads im Pro-Paket ab EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom} enthalten.`,
+    estimateHint: "Werbekampagnen und Werbebudget sind nicht in den Website-Paketen enthalten. Angebot und Drittanbieterbudget werden separat kalkuliert.",
     keywords: ['ads', 'werbung', 'google ads', 'meta ads', 'kampagne', 'kampagnen'],
   },
   {
@@ -57,13 +52,11 @@ export const servicesDe: AssistantService[] = [
       'Ein KI-Assistent für Website-Fragen, Lead-Qualifizierung, Terminwünsche und erste Projektanfragen.',
     businessValue:
       'Besonders sinnvoll, wenn Interessenten auch außerhalb der Bürozeiten schnell Antworten und einen klaren nächsten Schritt erhalten sollen.',
-    pricingFrom: `ab EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.pro.priceFrom,
+    pricingFrom: "Preis nach individuellem Angebot",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('pro'),
     timeline: 'ca. 2 bis 5 Wochen',
-    estimateHint:
-      `Der Rahmen hängt davon ab, wie viel Wissensbasis, Lead-Logik, Mehrsprachigkeit und Übergabe eingebaut werden soll. Auf der Pricing-Seite ist KI-Lead-Qualifizierung im Pro-Paket ab EUR ${WEBSITE_PRICING_PACKAGES.pro.priceFrom} enthalten.`,
+    estimateHint: "Ein vollwertiger KI-Chatbot mit Schnittstellen wird separat kalkuliert und ist nicht im BUSINESS-Website-Paket enthalten.",
     keywords: ['ai', 'ki', 'chatbot', 'assistant', 'assistent', 'automatisierung'],
   },
   {
@@ -107,13 +100,11 @@ export const servicesDe: AssistantService[] = [
       'Sauberes Event-Tracking für Formulare, Anrufe, Buchungen und Kampagnen-Auswertung.',
     businessValue:
       'Wichtig, wenn Entscheidungen nicht mehr auf Bauchgefühl, sondern auf klaren Daten basieren sollen.',
-    pricingFrom: `ab EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom}`,
-    pricingNumericFrom: WEBSITE_PRICING_PACKAGES.starter.priceFrom,
+    pricingFrom: "Preis nach individuellem Angebot",
+    pricingNumericFrom: 0,
     pricingModel: 'one_time',
-    estimateRange: getPackageRange('starter'),
     timeline: 'ca. 3 bis 7 Werktage',
-    estimateHint:
-      `Basis-Tracking ist im Starter-Paket ab EUR ${WEBSITE_PRICING_PACKAGES.starter.priceFrom} enthalten; CRM- oder Marketing-Dashboards liegen eher bei Business oder Pro.`,
+    estimateHint: "Erweitertes Analytics/Tracking wird separat vereinbart; Basis-SEO und Kontaktformular gehören bereits zum Website-Standard.",
     keywords: ['tracking', 'analytics', 'ga4', 'pixel', 'messung', 'events'],
   },
   {
@@ -131,8 +122,7 @@ export const servicesDe: AssistantService[] = [
       to: WEBSITE_PRICING_PACKAGES.pro.supportMonthly,
     },
     timeline: 'laufend',
-    estimateHint:
-      `Der passende Support-Tarif richtet sich danach, wie häufig Inhalte, Kampagnen oder technische Themen anfallen: Starter EUR ${WEBSITE_PRICING_PACKAGES.starter.supportMonthly}/Monat, Business EUR ${WEBSITE_PRICING_PACKAGES.business.supportMonthly}/Monat, Pro EUR ${WEBSITE_PRICING_PACKAGES.pro.supportMonthly}/Monat.`,
+    estimateHint: "Hosting & Pflege nach dem Einmalkauf: START 16 €, PLUS 33 €, BUSINESS 59 € pro Monat (optional, monatlich kündbar). Die monatliche Stunde Betreuung ist ausschließlich im 12-monatigen Website-Abo enthalten.",
     keywords: ['support', 'betreuung', 'wartung', 'pflege', 'hilfe'],
   },
 ];
