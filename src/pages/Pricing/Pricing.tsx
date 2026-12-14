@@ -788,7 +788,7 @@ const PricingPage: React.FC = () => {
               </CompareRow>
               <CompareRow>
                 <span>{t('pricing.comparison.rows.crm')}</span>
-                <span>{t('pricing.comparison.no')}</span>
+                <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
               </CompareRow>
@@ -806,7 +806,7 @@ const PricingPage: React.FC = () => {
               </CompareRow>
               <CompareRow>
                 <span>{t('pricing.comparison.rows.dashboard')}</span>
-                <span>{t('pricing.comparison.no')}</span>
+                <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
               </CompareRow>
