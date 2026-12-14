@@ -590,6 +590,7 @@ const PricingPage: React.FC = () => {
     outcome: t(`pricing.packages.${key}.outcome`),
     websiteAboMonthly: WEBSITE_PRICING_PACKAGES[key].websiteAboMonthly,
     websiteAboSetup: WEBSITE_PRICING_PACKAGES[key].websiteAboSetup,
+    websiteAboFirstYear: WEBSITE_ABO_MIN_MONTHS * WEBSITE_PRICING_PACKAGES[key].websiteAboMonthly + WEBSITE_PRICING_PACKAGES[key].websiteAboSetup,
     maintenanceMonthly: WEBSITE_PRICING_PACKAGES[key].supportMonthly,
     changeMinutes: WEBSITE_PRICING_PACKAGES[key].websiteAboChangeMinutes,
   }));
@@ -726,9 +727,13 @@ const PricingPage: React.FC = () => {
                     <SubscriptionPrice>{pkg.websiteAboMonthly} € / {t('pricing.packages.perMonth')}</SubscriptionPrice>
                     <SubscriptionMeta>{t('pricing.packages.setupFee')}: {pkg.websiteAboSetup} €</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.minimumTerm')}: {WEBSITE_ABO_MIN_MONTHS} {t('pricing.packages.months')}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.aboIncludes')}</SubscriptionMeta>
                     <SubscriptionMeta>{t('pricing.packages.includedChanges', { minutes: pkg.changeMinutes })}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.firstYearCost')}: {pkg.websiteAboFirstYear} € {t('pricing.packages.includingSetup')}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.afterYear')}</SubscriptionMeta>
                     <CardGroupTitle>{t('pricing.packages.maintenanceLabel')}</CardGroupTitle>
                     <SubscriptionMeta>{pkg.maintenanceMonthly} € / {t('pricing.packages.perMonth')} · {t('pricing.packages.maintenanceNote')}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.purchaseNote')}</SubscriptionMeta>
                   </SubscriptionBox>
                   <Outcome><strong>{t('pricing.packages.outcomeLabel')}</strong> {pkg.outcome}</Outcome>
                 </PricingCard>
