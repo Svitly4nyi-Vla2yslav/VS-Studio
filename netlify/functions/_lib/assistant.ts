@@ -720,7 +720,7 @@ export const buildContextBlock = (language: AssistantLanguage) => {
   return [
     'Pricing reference:',
     getWebsitePricingReference(language),
-    'Use only these current pricing values for website packages, configurator ranges, support, ads setup, tracking, and AI lead qualification.',
+    'Only quote the listed standard website prices and full 12-month subscription terms from the pricing reference. Do not treat website package prices as fixed prices for ads, AI chatbots, complex integrations or custom tracking; these need a separate quote.',
     'Services:',
     ...services.map(
       service =>
