@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { AI_MUSIC_PRICING, CONFIGURATOR_PRICING } from '../../../data/pricingCatalog';
+import { AI_MUSIC_PRICING, CONFIGURATOR_PRICING, WEBSITE_ABO_MIN_MONTHS, WEBSITE_PRICING_PACKAGES } from '../../../data/pricingCatalog';
 import Segmented from './Segmented';
 import { segmentData } from './homePageData';
 import type { SegmentOption } from './types';
@@ -15,8 +15,9 @@ type WebsiteOfferResult =
       totalFrom: number;
       totalTo: number;
       supportMonthly: number;
-      supportYearlyRaw: number;
-      supportYearly: number;
+      websiteAboMonthly: number;
+      websiteAboSetup: number;
+      websiteAboChangeMinutes: number;
       cta: string;
     };
 
@@ -411,8 +412,11 @@ const Configurator: React.FC = () => {
         : pack === 'Business'
           ? CONFIGURATOR_PRICING.businessSupportMonthly
           : CONFIGURATOR_PRICING.starterSupportMonthly;
-    const supportYearlyRaw = supportMonthly * 12;
-    const supportYearly = Math.round(supportYearlyRaw * 0.7);
+    const selectedPackage = pack === 'Pro'
+      ? WEBSITE_PRICING_PACKAGES.pro
+      : pack === 'Business'
+        ? WEBSITE_PRICING_PACKAGES.business
+        : WEBSITE_PRICING_PACKAGES.starter;
 
     const bullets = [
       translate('home.configurator.bullets.prototype', 'Prototyp und Struktur mit Fokus auf Anfragen'),
@@ -438,8 +442,9 @@ const Configurator: React.FC = () => {
       totalFrom,
       totalTo,
       supportMonthly,
-      supportYearlyRaw,
-      supportYearly,
+      websiteAboMonthly: selectedPackage.websiteAboMonthly,
+      websiteAboSetup: selectedPackage.websiteAboSetup,
+      websiteAboChangeMinutes: selectedPackage.websiteAboChangeMinutes,
       cta: '/kontakt',
     };
   }, [ads, content, domain, goal, hosting, integration, languages, pages, seo, t, term, translatedSegmentData]);
@@ -574,8 +579,8 @@ const Configurator: React.FC = () => {
       translate('home.configurator.brief.support_monthly', 'Support / Monat: {{value}}', {
         value: `${websiteOffer.supportMonthly} EUR`,
       }),
-      translate('home.configurator.brief.support_yearly', 'Support / Jahr (-30%): {{value}}', {
-        value: `${websiteOffer.supportYearly} EUR`,
+      translate('home.configurator.brief.website_abo', 'Website-Abo: {{value}}', {
+        value: `${websiteOffer.websiteAboMonthly} EUR/Monat + ${websiteOffer.websiteAboSetup} EUR Einrichtung, ${WEBSITE_ABO_MIN_MONTHS} Monate Mindestlaufzeit`,
       }),
     ].join('\n');
   }, [
@@ -793,11 +798,10 @@ const Configurator: React.FC = () => {
                     </p>
                   </article>
                   <article className='support-card'>
-                    <h3>{translate('home.configurator.supportYearly', 'Support / Jahr (-30%)')}</h3>
-                    <p>
-                      <strong>{websiteOffer.supportYearly} EUR</strong>{' '}
-                      <span className='support-old'>{websiteOffer.supportYearlyRaw} EUR</span>
-                    </p>
+                    <h3>{translate('home.configurator.websiteAboLabel', 'Website-Abo (12 Monate)')}</h3>
+                    <p><strong>{websiteOffer.websiteAboMonthly} EUR/Monat</strong></p>
+                    <p>{translate('home.configurator.aboSetup', 'Einrichtung')}: {websiteOffer.websiteAboSetup} EUR</p>
+                    <p>{translate('home.configurator.aboChanges', '{{minutes}} Minuten Inhaltsänderungen/Monat inklusive', { minutes: websiteOffer.websiteAboChangeMinutes })}</p>
                   </article>
                 </div>
                 <NavLink to={websiteOffer.cta} state={{ prefillNeed: contactBrief }} className='btn btn-primary offer-cta'>

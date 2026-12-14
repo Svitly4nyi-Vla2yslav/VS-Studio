@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { motion, easeOut } from 'framer-motion';
 import styled, { keyframes } from 'styled-components';
 import { useTranslation } from 'react-i18next';
@@ -12,7 +11,7 @@ import {
   FaTools,
   FaUsers,
 } from 'react-icons/fa';
-import { AI_MUSIC_PACKAGES, WEBSITE_PRICING_PACKAGES } from '../../data/pricingCatalog';
+import { AI_MUSIC_PACKAGES, WEBSITE_ABO_MIN_MONTHS, WEBSITE_PRICING_PACKAGES } from '../../data/pricingCatalog';
 import pricingHeroImage from '../../assets/hero-image/Preise.webp';
 import { PageContainer, PageRoot, PrimaryButtonLink, Section } from '../shared/styles/PagePrimitives.styles';
 
@@ -307,39 +306,6 @@ const SectionSubtitle = styled.p`
   line-height: 1.55;
 `;
 
-const BillingToggle = styled.div`
-  display: inline-flex;
-  gap: 6px;
-  margin-top: 14px;
-  margin-bottom: 8px;
-  padding: 6px;
-  border-radius: 999px;
-  border: 1px solid var(--obsidian-border);
-  background: rgba(7, 7, 9, .76);
-`;
-
-const BillingButton = styled.button<{ $active?: boolean }>`
-  border: 0;
-  min-height: 40px;
-  padding: 0 16px;
-  border-radius: 999px;
-  color: ${({ $active }) => ($active ? '#171108' : 'var(--champagne-text)')};
-  background: ${({ $active }) =>
-    $active ? 'var(--gold-metal-soft)' : 'transparent'};
-  box-shadow: ${({ $active }) => ($active ? '0 8px 20px rgba(255, 201, 125, 0.24)' : 'none')};
-  font-weight: 700;
-  cursor: pointer;
-  transition:
-    background var(--dur-mid) var(--ease-smooth),
-    color var(--dur-mid) var(--ease-smooth),
-    transform var(--dur-mid) var(--ease-smooth);
-
-  &:hover,
-  &:focus-visible {
-    transform: translateY(-1px);
-  }
-`;
-
 const PricingCard = styled(motion.article)<{ $recommended?: boolean }>`
   position: relative;
   border-radius: 16px;
@@ -604,21 +570,6 @@ const PricingPage: React.FC = () => {
     const withLocalizedValue = localizedText.replace(/[\d.,]+/, formattedValue);
     return withLocalizedValue !== localizedText ? withLocalizedValue : `EUR ${formattedValue}`;
   };
-  const injectRange = (localizedText: string, from: number, to: number) => {
-    const withRange = localizedText.replace(
-      /(EUR\s*)[\d.,]+\s*[-–]\s*[\d.,]+/,
-      `$1${formatPricingNumber(from)}–${formatPricingNumber(to)}`
-    );
-
-    return withRange !== localizedText
-      ? withRange
-      : `EUR ${formatPricingNumber(from)}–${formatPricingNumber(to)}`;
-  };
-
-  // Ця змінна зберігає активний режим відображення support abo:
-  // місячний або річний. Логіку перемикача не змінюємо.
-  const [billingPeriod, setBillingPeriod] = useState<'monthly' | 'yearly'>('monthly');
-
   // Цей список визначає, які пакети показувати і в якому порядку.
   // Самі назви, ціни та списки features нижче беруться через i18n-ключі.
   const packageKeys = ['starter', 'business', 'pro'] as const;
@@ -633,24 +584,14 @@ const PricingPage: React.FC = () => {
     name: t(`pricing.packages.${key}.name`),
     desc: t(`pricing.packages.${key}.desc`),
     price: injectPrice(t(`pricing.packages.${key}.price`), WEBSITE_PRICING_PACKAGES[key].priceFrom),
-    range: injectRange(
-      t(`pricing.packages.${key}.range`),
-      WEBSITE_PRICING_PACKAGES[key].rangeFrom,
-      WEBSITE_PRICING_PACKAGES[key].rangeTo
-    ),
+    range: t(`pricing.packages.${key}.range`),
     core: t(`pricing.packages.${key}.core`, { returnObjects: true }) as string[],
     plus: t(`pricing.packages.${key}.plus`, { returnObjects: true }) as string[],
     outcome: t(`pricing.packages.${key}.outcome`),
-    // Ці два рядки відповідають за текст support abo залежно від активного
-    // режиму Monat/Jahr. Саму логіку перемикання не переписуємо.
-    subscriptionPrice: injectPrice(
-      t(`pricing.packages.${key}.subscription.${billingPeriod}.price`),
-      billingPeriod === 'monthly'
-        ? WEBSITE_PRICING_PACKAGES[key].supportMonthly
-        : WEBSITE_PRICING_PACKAGES[key].supportYearly
-    ),
-    subscriptionMeta: t(`pricing.packages.${key}.subscription.${billingPeriod}.meta`),
-    subscriptionItems: t(`pricing.packages.${key}.subscription.includes`, { returnObjects: true }) as string[],
+    websiteAboMonthly: WEBSITE_PRICING_PACKAGES[key].websiteAboMonthly,
+    websiteAboSetup: WEBSITE_PRICING_PACKAGES[key].websiteAboSetup,
+    maintenanceMonthly: WEBSITE_PRICING_PACKAGES[key].supportMonthly,
+    changeMinutes: WEBSITE_PRICING_PACKAGES[key].websiteAboChangeMinutes,
   }));
 
   const aiMusicPackages = aiMusicPackageKeys.map(key => ({
@@ -748,22 +689,6 @@ const PricingPage: React.FC = () => {
           <Section>
             <h2>{t('pricing.packages.title')}</h2>
             <SectionSubtitle>{t('pricing.packages.subtitle')}</SectionSubtitle>
-            <BillingToggle role='tablist' aria-label={t('pricing.packages.subscriptionTitle')}>
-              <BillingButton
-                type='button'
-                $active={billingPeriod === 'monthly'}
-                onClick={() => setBillingPeriod('monthly')}
-              >
-                {t('pricing.packages.billing.monthly')}
-              </BillingButton>
-              <BillingButton
-                type='button'
-                $active={billingPeriod === 'yearly'}
-                onClick={() => setBillingPeriod('yearly')}
-              >
-                {t('pricing.packages.billing.yearly')}
-              </BillingButton>
-            </BillingToggle>
             <PricingGrid>
               {packages.map(pkg => (
                 <PricingCard
@@ -796,18 +721,14 @@ const PricingPage: React.FC = () => {
                     ))}
                   </FeatureList>
                   <SubscriptionBox>
-                    <SubscriptionLabel>{t('pricing.packages.optionalSupportLabel')}</SubscriptionLabel>
-                    <SubscriptionName>{t('pricing.packages.subscriptionTitle')}</SubscriptionName>
-                    {/* Цей блок показує ціну support abo, яку перемикає Monat/Jahr. */}
-                    <SubscriptionPrice>{pkg.subscriptionPrice}</SubscriptionPrice>
-                    <SubscriptionMeta>{pkg.subscriptionMeta}</SubscriptionMeta>
-                    <CardGroupTitle>{t('pricing.packages.subscriptionIncludesTitle')}</CardGroupTitle>
-                    <FeatureList>
-                      {/* Цей map() показує, що входить в optional support. */}
-                      {pkg.subscriptionItems.map(item => (
-                        <li key={item}><FaCheck /> {item}</li>
-                      ))}
-                    </FeatureList>
+                    <SubscriptionLabel>{t('pricing.packages.websiteAboLabel')}</SubscriptionLabel>
+                    <SubscriptionName>{t('pricing.packages.websiteAboIntro')}</SubscriptionName>
+                    <SubscriptionPrice>{pkg.websiteAboMonthly} € / {t('pricing.packages.perMonth')}</SubscriptionPrice>
+                    <SubscriptionMeta>{t('pricing.packages.setupFee')}: {pkg.websiteAboSetup} €</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.minimumTerm')}: {WEBSITE_ABO_MIN_MONTHS} {t('pricing.packages.months')}</SubscriptionMeta>
+                    <SubscriptionMeta>{t('pricing.packages.includedChanges', { minutes: pkg.changeMinutes })}</SubscriptionMeta>
+                    <CardGroupTitle>{t('pricing.packages.maintenanceLabel')}</CardGroupTitle>
+                    <SubscriptionMeta>{pkg.maintenanceMonthly} € / {t('pricing.packages.perMonth')} · {t('pricing.packages.maintenanceNote')}</SubscriptionMeta>
                   </SubscriptionBox>
                   <Outcome><strong>{t('pricing.packages.outcomeLabel')}</strong> {pkg.outcome}</Outcome>
                 </PricingCard>
@@ -867,7 +788,7 @@ const PricingPage: React.FC = () => {
               </CompareRow>
               <CompareRow>
                 <span>{t('pricing.comparison.rows.crm')}</span>
-                <span>{t('pricing.comparison.no')}</span>
+                <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
               </CompareRow>
@@ -885,7 +806,7 @@ const PricingPage: React.FC = () => {
               </CompareRow>
               <CompareRow>
                 <span>{t('pricing.comparison.rows.dashboard')}</span>
-                <span>{t('pricing.comparison.no')}</span>
+                <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
                 <CheckCell><FaCheck /> {t('pricing.comparison.yes')}</CheckCell>
               </CompareRow>
