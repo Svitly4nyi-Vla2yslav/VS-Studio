@@ -34,7 +34,7 @@ interface HomeFaqEntry {
 
 interface PricingPackage {
   name: string;
-  price: string;
+  price: number;
   description: string;
 }
 
