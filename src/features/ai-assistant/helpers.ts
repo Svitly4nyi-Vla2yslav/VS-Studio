@@ -143,7 +143,7 @@ const COMPLEX_INTEGRATION_KEYWORDS = [
   'складна інтеграція',
   'нестандартна інтеграція',
 ];
-const PRICING_KEYWORDS = ['preis', 'preise', 'kosten', 'pricing', 'cost', 'quote', 'angebot', 'вартість', 'ціна'];
+const PRICING_KEYWORDS = ['preis', 'preise', 'kosten', 'pricing', 'cost', 'quote', 'angebot', 'вартість', 'ціна', 'abo', 'abonnement', 'subscription', 'monthly', 'monatlich', 'підписка', 'підписку', 'подписка'];
 const TIMELINE_KEYWORDS = ['dauer', 'timeline', 'zeit', 'wie lange', 'launch', 'строк', 'коли', 'скільки часу'];
 const BOOKING_KEYWORDS = [
   'termin',
@@ -707,7 +707,7 @@ const buildEstimateText = (
   scope: string,
   hasBusinessType: boolean
 ) => {
-  if (!scope || scope.length < 30 || !hasBusinessType) return null;
+  if (!scope || scope.length < 30 || !hasBusinessType || service.pricingNumericFrom <= 0) return service.pricingNumericFrom <= 0 ? service.estimateHint : null;
 
   const low = service.estimateRange?.from ?? service.pricingNumericFrom;
   const high =
@@ -795,6 +795,8 @@ export const buildAssistantContextBlock = (language: AssistantLanguage) => {
 };
 
 const buildGeneralPricingAnswer = (language: AssistantLanguage) => getWebsitePricingReference(language);
+
+const isSubscriptionQuestion = (message: string) => /\b(abo|abonnement|subscription|monatlich|monthly)\b|підписк|подписк/i.test(message);
 
 export const generateAssistantLocalReply = ({
   messages,
@@ -902,6 +904,17 @@ export const generateAssistantLocalReply = ({
       detectedLanguage: language,
       detectedIntent: 'service_info',
       confidence: 0.84,
+      nextStep: 'none',
+      fallbackMode: true,
+    };
+  }
+
+  if (intent === 'pricing' && isSubscriptionQuestion(lastUserContent)) {
+    return {
+      answer: buildGeneralPricingAnswer(language),
+      detectedLanguage: language,
+      detectedIntent: 'pricing',
+      confidence: 0.9,
       nextStep: 'none',
       fallbackMode: true,
     };
