@@ -1040,12 +1040,10 @@
   "legal": {
     "impressum": {
       "h1": "البيانات القانونية",
-      "subtitle": "المعلومات وفقًا للمادة 5 من TMG.",
-      "l1": "VS Studio",
-      "l2": "Musterstrasse 10, 10115 Berlin, Deutschland",
-      "l3": "E-Mail: kontakt@vs-web-studio.de",
-      "l4": "Telefon: +49 30 1234567",
-      "l5": "الممثل: Vladyslav"
+      "subtitle": "المعلومات وفقًا للمادة 5 من قانون DDG.",
+      "status": "قيد التأسيس",
+      "emailLabel": "البريد الإلكتروني",
+      "phoneLabel": "الهاتف"
     },
     "datenschutz": {
       "h1": "سياسة الخصوصية",

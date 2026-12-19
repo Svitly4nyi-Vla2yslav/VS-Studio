@@ -1034,12 +1034,10 @@
   "legal": {
     "impressum": {
       "h1": "Yasal bilgiler",
-      "subtitle": "TMG § 5 uyarinca bilgiler.",
-      "l1": "VS Studio",
-      "l2": "Musterstrasse 10, 10115 Berlin, Almanya",
-      "l3": "E-Mail: kontakt@vs-web-studio.de",
-      "l4": "Telefon: +49 30 1234567",
-      "l5": "Temsilci: Vladyslav"
+      "subtitle": "DDG § 5 uyarınca bilgiler.",
+      "status": "kuruluş aşamasında",
+      "emailLabel": "E-posta",
+      "phoneLabel": "Telefon"
     },
     "datenschutz": {
       "h1": "Gizlilik bildirimi",

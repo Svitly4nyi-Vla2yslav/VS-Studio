@@ -960,13 +960,11 @@
   },
   "legal": {
     "impressum": {
-      "h1": "Impressum",
-      "subtitle": "Angaben gemÒ¤ÒŸ �\u001a§ 5 TMG.",
-      "l1": "VS Studio",
-      "l2": "MusterstraÒŸe 10, 10115 Berlin, Deutschland",
-      "l3": "E-Mail: kontakt@vs-web-studio.de",
-      "l4": "Telefon: +49 30 1234567",
-      "l5": "Vertreten durch: Vladyslav"
+      "h1": "Informazioni legali",
+      "subtitle": "Informazioni ai sensi del § 5 DDG.",
+      "status": "in fase di costituzione",
+      "emailLabel": "E-mail",
+      "phoneLabel": "Telefono"
     },
     "datenschutz": {
       "h1": "DatenschutzerklÒ¤rung",
