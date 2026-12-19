@@ -1,4 +1,5 @@
 import { useTranslation } from 'react-i18next';
+import { contactInfo } from '../../data/contactInfo';
 import { Card, HeroSection, PageContainer, PageRoot, Section } from '../shared/styles/PagePrimitives.styles';
 
 const Impressum: React.FC = () => {
@@ -13,11 +14,11 @@ const Impressum: React.FC = () => {
         </HeroSection>
         <Section>
           <Card>
-            <p>{t('legal.impressum.l1')}</p>
-            <p>{t('legal.impressum.l2')}</p>
-            <p>{t('legal.impressum.l3')}</p>
-            <p>{t('legal.impressum.l4')}</p>
-            <p>{t('legal.impressum.l5')}</p>
+            <p>{contactInfo.brandName} – {t('legal.impressum.status')}</p>
+            <p>{contactInfo.founderName}</p>
+            <p>{contactInfo.addressLine.replace(/^,\s*/, '')}, Deutschland</p>
+            <p>{t('legal.impressum.emailLabel')}: <a href={contactInfo.emailHref}>{contactInfo.email}</a></p>
+            <p>{t('legal.impressum.phoneLabel')}: <a href={contactInfo.phoneHref}>{contactInfo.phone}</a></p>
           </Card>
         </Section>
       </PageContainer>

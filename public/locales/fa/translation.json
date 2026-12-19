@@ -994,12 +994,10 @@
   "legal": {
     "impressum": {
       "h1": "اطلاعات حقوقی",
-      "subtitle": "اطلاعات طبق § 5 TMG.",
-      "l1": "VS Studio",
-      "l2": "Musterstraße 10, 10115 Berlin, Deutschland",
-      "l3": "ایمیل: kontakt@vs-web-studio.de",
-      "l4": "تلفن: +49 30 1234567",
-      "l5": "نماینده: Vladyslav"
+      "subtitle": "اطلاعات مطابق ماده ۵ قانون DDG.",
+      "status": "در حال تأسیس",
+      "emailLabel": "ایمیل",
+      "phoneLabel": "تلفن"
     },
     "datenschutz": {
       "h1": "سیاست حریم خصوصی",

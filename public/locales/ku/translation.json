@@ -1027,12 +1027,10 @@
   "legal": {
     "impressum": {
       "h1": "Agahiyên qanûnî",
-      "subtitle": "Agahiyên li gorî § 5 TMG.",
-      "l1": "VS Studio",
-      "l2": "Musterstraße 10, 10115 Berlin, Elmanya",
-      "l3": "E-Mail: kontakt@vs-web-studio.de",
-      "l4": "Telefon: +49 30 1234567",
-      "l5": "Vertreten durch: Vladyslav"
+      "subtitle": "Agahî li gorî § 5 DDG.",
+      "status": "di pêvajoya damezrandinê de",
+      "emailLabel": "E-name",
+      "phoneLabel": "Telefon"
     },
     "datenschutz": {
       "h1": "Daxuyaniya parastina daneyan",
