@@ -322,11 +322,13 @@ export const ContextField = styled(FieldIcon)`
     border: 0;
     background: transparent;
     color: #ffffff;
+    color-scheme: dark;
     outline: none;
   }
 
-  option {
-    color: #101321;
+  select option {
+    background-color: #17171b;
+    color: #f5f0e5;
   }
 
   &:focus-within {
