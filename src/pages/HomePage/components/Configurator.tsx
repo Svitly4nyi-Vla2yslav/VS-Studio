@@ -3,6 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { AI_MUSIC_PRICING, CONFIGURATOR_PRICING, WEBSITE_ABO_MIN_MONTHS, WEBSITE_PRICING_PACKAGES } from '../../../data/pricingCatalog';
 import Segmented from './Segmented';
+import { WizardActions, WizardReview, WizardStep, useWizardLabels } from '../../../components/Motion/WizardStep';
 import { segmentData } from './homePageData';
 import type { SegmentOption } from './types';
 
@@ -275,6 +276,13 @@ const first = (value: string[], fallback: string) => value[0] ?? fallback;
 
 const Configurator: React.FC = () => {
   const { t } = useTranslation();
+  const copy = useWizardLabels();
+  const [step, setStep] = useState(1);
+  const [direction, setDirection] = useState(1);
+  const goTo = (next: number) => {
+    setDirection(next > step ? 1 : -1);
+    setStep(next);
+  };
   const [service, setService] = useState<string[]>(['website']);
   const [goal, setGoal] = useState<string[]>([]);
   const [integration, setIntegration] = useState<string[]>([]);
@@ -298,6 +306,7 @@ const Configurator: React.FC = () => {
   const activeService = first(service, 'website');
 
   const resetAll = () => {
+    goTo(1);
     setGoal([]);
     setIntegration([]);
     setAds([]);
@@ -609,70 +618,206 @@ const Configurator: React.FC = () => {
     websiteOffer,
   ]);
 
-  return (
-    <div className='card configurator-card'>
+  const websiteSteps = [
+    ['service', 'goal'],
+    ['integrations', 'ads'],
+    ['pages', 'content', 'languages'],
+    ['hosting', 'domain'],
+    ['term', 'seo'],
+  ];
+  const musicSteps = [
+    ['service', 'songDuration'],
+    ['songLanguage', 'musicStyle'],
+    ['vocals', 'fileFormat'],
+    ['socialVersion', 'extraRevision'],
+    ['expressDelivery'],
+  ];
+  const selections: Record<string, string[]> = {
+    service, goal, integrations: integration, ads, term, content, languages,
+    hosting, domain, pages, seo, songDuration, songLanguage, musicStyle,
+    vocals, fileFormat, socialVersion, extraRevision, expressDelivery,
+  };
+  const steps = activeService === 'aiMusic' ? musicSteps : websiteSteps;
+  const currentGroups = steps[step - 1] ?? [];
+  const groupLabel = (group: string) => translate('home.configurator.labels.' + group, labelFallbacks[group]);
+  const canContinue = currentGroups.every(group => selections[group].length > 0) &&
+    (step !== 5 || activeService === 'aiMusic' || websiteOffer.isComplete);
+
+  const fields: Record<string, React.ReactNode> = {
+    service: (
       <Segmented
         label={translate('home.configurator.labels.service', labelFallbacks.service)}
         value={service}
         options={translatedServiceOptions}
         onChange={next => setService(getLastSelection(next, activeService))}
       />
-
-      {activeService === 'aiMusic' ? (
-        <>
-          <Segmented
+    ),
+    songDuration: (
+      <Segmented
             label={translate('home.configurator.labels.songDuration', labelFallbacks.songDuration)}
             value={songDuration}
             options={translatedSegmentData.songDuration}
             onChange={next => setSongDuration(getLastSelection(next, '15'))}
           />
-          <Segmented
+    ),
+    songLanguage: (
+      <Segmented
             label={translate('home.configurator.labels.songLanguage', labelFallbacks.songLanguage)}
             value={songLanguage}
             options={translatedSegmentData.songLanguage}
             onChange={next => setSongLanguage(getLastSelection(next, 'en'))}
           />
-          <Segmented
+    ),
+    musicStyle: (
+      <Segmented
             label={translate('home.configurator.labels.musicStyle', labelFallbacks.musicStyle)}
             value={musicStyle}
             options={translatedSegmentData.musicStyle}
             onChange={next => setMusicStyle(getLastSelection(next, 'pop'))}
           />
-          <Segmented
+    ),
+    vocals: (
+      <Segmented
             label={translate('home.configurator.labels.vocals', labelFallbacks.vocals)}
             value={vocals}
             options={translatedSegmentData.vocals}
             onChange={next => setVocals(getLastSelection(next, 'ai-vocal'))}
           />
-          <Segmented
+    ),
+    fileFormat: (
+      <Segmented
             label={translate('home.configurator.labels.fileFormat', labelFallbacks.fileFormat)}
             value={fileFormat}
             options={translatedSegmentData.fileFormat}
             onChange={next => setFileFormat(getLastSelection(next, 'mp3'))}
           />
-          <Segmented
+    ),
+    socialVersion: (
+      <Segmented
             label={translate('home.configurator.labels.socialVersion', labelFallbacks.socialVersion)}
             value={socialVersion}
             options={translatedSegmentData.socialVersion}
             onChange={next => setSocialVersion(getLastSelection(next, 'no'))}
           />
-          <Segmented
+    ),
+    extraRevision: (
+      <Segmented
             label={translate('home.configurator.labels.extraRevision', labelFallbacks.extraRevision)}
             value={extraRevision}
             options={translatedSegmentData.extraRevision}
             onChange={next => setExtraRevision(getLastSelection(next, 'no'))}
           />
-          <Segmented
+    ),
+    expressDelivery: (
+      <Segmented
             label={translate('home.configurator.labels.expressDelivery', labelFallbacks.expressDelivery)}
             value={expressDelivery}
             options={translatedSegmentData.expressDelivery}
             onChange={next => setExpressDelivery(getLastSelection(next, 'no'))}
           />
+    ),
+    goal: (
+      <Segmented
+            label={translate('home.configurator.labels.goal', labelFallbacks.goal)}
+            value={goal}
+            options={translatedSegmentData.goal}
+            onChange={setGoal}
+          />
+    ),
+    integrations: (
+      <Segmented
+            label={translate('home.configurator.labels.integrations', labelFallbacks.integrations)}
+            value={integration}
+            options={translatedSegmentData.integrations}
+            onChange={setIntegration}
+          />
+    ),
+    ads: (
+      <Segmented
+            label={translate('home.configurator.labels.ads', labelFallbacks.ads)}
+            value={ads}
+            options={translatedSegmentData.ads}
+            onChange={setAds}
+          />
+    ),
+    term: (
+      <Segmented
+            label={translate('home.configurator.labels.term', labelFallbacks.term)}
+            value={term}
+            options={translatedSegmentData.term}
+            onChange={setTerm}
+          />
+    ),
+    content: (
+      <Segmented
+            label={translate('home.configurator.labels.content', labelFallbacks.content)}
+            value={content}
+            options={translatedSegmentData.content}
+            onChange={setContent}
+          />
+    ),
+    languages: (
+      <Segmented
+            label={translate('home.configurator.labels.languages', labelFallbacks.languages)}
+            value={languages}
+            options={translatedSegmentData.languages}
+            onChange={setLanguages}
+          />
+    ),
+    hosting: (
+      <Segmented
+            label={translate('home.configurator.labels.hosting', labelFallbacks.hosting)}
+            value={hosting}
+            options={translatedSegmentData.hosting}
+            onChange={setHosting}
+          />
+    ),
+    domain: (
+      <Segmented
+            label={translate('home.configurator.labels.domain', labelFallbacks.domain)}
+            value={domain}
+            options={translatedSegmentData.domain}
+            onChange={setDomain}
+          />
+    ),
+    pages: (
+      <Segmented
+            label={translate('home.configurator.labels.pages', labelFallbacks.pages)}
+            value={pages}
+            options={translatedSegmentData.pages}
+            onChange={setPages}
+          />
+    ),
+    seo: (
+      <Segmented
+            label={translate('home.configurator.labels.seo', labelFallbacks.seo)}
+            value={seo}
+            options={translatedSegmentData.seo}
+            onChange={setSeo}
+          />
+    ),
+  };
 
-          <div className='offer'>
-            <button type='button' className='btn btn-secondary reset-btn' onClick={resetAll}>
-              {translate('home.configurator.reset', 'Alles zuruecksetzen')}
-            </button>
+  return (
+    <div className='card configurator-card'>
+      <WizardStep step={step} total={6} direction={direction} title={step === 6 ? copy.review : currentGroups.map(groupLabel).join(' · ')}>
+        {step < 6 ? (
+          <>
+            {currentGroups.map(group => <div key={group}>{fields[group]}</div>)}
+            {!canContinue && <p className='wizard-hint' role='status'>{copy.required}</p>}
+          </>
+        ) : (
+          <>
+            <WizardReview>
+              {steps.flat().map(group => (
+                <div key={group}>
+                  <dt>{groupLabel(group)}</dt>
+                  <dd>{getLabels(selections[group], group === 'service' ? translatedServiceOptions : translatedSegmentData[group as keyof typeof translatedSegmentData])}</dd>
+                </div>
+              ))}
+            </WizardReview>
+            {activeService === 'aiMusic' ? (
+              <div className='offer'>
             <div className='offer-title'>
               {translate('home.configurator.recommended', 'Empfohlen:')}{' '}
               <strong>{aiMusicOffer.packageName}</strong>
@@ -686,78 +831,13 @@ const Configurator: React.FC = () => {
                 <li key={bullet}>{bullet}</li>
               ))}
             </ul>
-            <NavLink to={aiMusicOffer.cta} state={{ prefillNeed: contactBrief }} className='btn btn-primary offer-cta'>
+            <NavLink to={aiMusicOffer.cta} state={{ prefillNeed: contactBrief, prefillService: activeService }} className='btn btn-primary offer-cta'>
               {translate('home.configurator.cta', 'Kontaktanfrage und exakter Kostenvoranschlag')}
             </NavLink>
           </div>
-        </>
-      ) : (
-        <>
-          <Segmented
-            label={translate('home.configurator.labels.goal', labelFallbacks.goal)}
-            value={goal}
-            options={translatedSegmentData.goal}
-            onChange={setGoal}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.integrations', labelFallbacks.integrations)}
-            value={integration}
-            options={translatedSegmentData.integrations}
-            onChange={setIntegration}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.ads', labelFallbacks.ads)}
-            value={ads}
-            options={translatedSegmentData.ads}
-            onChange={setAds}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.term', labelFallbacks.term)}
-            value={term}
-            options={translatedSegmentData.term}
-            onChange={setTerm}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.content', labelFallbacks.content)}
-            value={content}
-            options={translatedSegmentData.content}
-            onChange={setContent}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.languages', labelFallbacks.languages)}
-            value={languages}
-            options={translatedSegmentData.languages}
-            onChange={setLanguages}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.hosting', labelFallbacks.hosting)}
-            value={hosting}
-            options={translatedSegmentData.hosting}
-            onChange={setHosting}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.domain', labelFallbacks.domain)}
-            value={domain}
-            options={translatedSegmentData.domain}
-            onChange={setDomain}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.pages', labelFallbacks.pages)}
-            value={pages}
-            options={translatedSegmentData.pages}
-            onChange={setPages}
-          />
-          <Segmented
-            label={translate('home.configurator.labels.seo', labelFallbacks.seo)}
-            value={seo}
-            options={translatedSegmentData.seo}
-            onChange={setSeo}
-          />
 
-          <div className='offer'>
-            <button type='button' className='btn btn-secondary reset-btn' onClick={resetAll}>
-              {translate('home.configurator.reset', 'Alles zuruecksetzen')}
-            </button>
+            ) : (
+              <div className='offer'>
             {!websiteOffer.isComplete ? (
               <div className='offer-empty'>
                 {translate(
@@ -807,14 +887,27 @@ const Configurator: React.FC = () => {
                     <p>{translate('home.configurator.aboAfterYear', 'Nach 12 Monaten monatlich kündbar; Hosting und Betreuung enden mit dem Vertrag. Domain und Inhalte auf Wunsch übertragbar.')}</p>
                   </article>
                 </div>
-                <NavLink to={websiteOffer.cta} state={{ prefillNeed: contactBrief }} className='btn btn-primary offer-cta'>
+                <NavLink to={websiteOffer.cta} state={{ prefillNeed: contactBrief, prefillService: activeService }} className='btn btn-primary offer-cta'>
                   {translate('home.configurator.cta', 'Kontaktanfrage und exakter Kostenvoranschlag')}
                 </NavLink>
               </>
             )}
           </div>
-        </>
-      )}
+
+            )}
+          </>
+        )}
+      </WizardStep>
+      <WizardActions>
+        {step > 1 && <button type='button' className='btn btn-secondary' onClick={() => goTo(step - 1)}>← {copy.back}</button>}
+        {step < 6 ? (
+          <button type='button' className='btn btn-primary' disabled={!canContinue} onClick={() => canContinue && goTo(step + 1)}>
+            {step === 5 ? copy.review : copy.next} →
+          </button>
+        ) : (
+          <button type='button' className='btn btn-secondary' onClick={resetAll}>{translate('home.configurator.reset', 'Alles zurücksetzen')}</button>
+        )}
+      </WizardActions>
     </div>
   );
 };

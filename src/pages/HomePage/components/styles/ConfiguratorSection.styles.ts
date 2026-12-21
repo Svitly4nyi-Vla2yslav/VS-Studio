@@ -6,6 +6,8 @@ export const ConfiguratorSectionScope = styled.div`
     justify-items: center;
   }
 
+  .configurator > div:last-child { width: min(100%, 860px); }
+
   .configurator-card {
     border-radius: 20px;
     background: rgba(17, 18, 24, 0.62);
@@ -14,7 +16,8 @@ export const ConfiguratorSectionScope = styled.div`
     overflow: hidden;
     position: relative;
     display: grid;
-    gap: 12px;
+    gap: 16px;
+    padding: clamp(16px, 3vw, 28px);
     max-width: 860px;
     width: 100%;
   }
@@ -29,6 +32,12 @@ export const ConfiguratorSectionScope = styled.div`
     filter: blur(30px);
     opacity: 0.85;
     pointer-events: none;
+  }
+
+  .wizard-hint {
+    margin: 0;
+    font-size: 13px;
+    color: #e6ca82;
   }
 
   .seg {
@@ -50,7 +59,9 @@ export const ConfiguratorSectionScope = styled.div`
 
   .seg-btn {
     text-align: left;
-    padding: 12px 12px;
+    padding: 12px 38px 12px 12px;
+    min-height: 48px;
+    color: inherit;
     border-radius: 16px;
     background: rgba(255, 255, 255, 0.03);
     border: 1px solid rgba(255, 255, 255, 0.08);
@@ -120,6 +131,19 @@ export const ConfiguratorSectionScope = styled.div`
     transform: translateY(0) scale(0.985);
   }
 
+  .seg-btn:focus-visible {
+    outline: 2px solid #f6d365;
+    outline-offset: 3px;
+  }
+
+  .seg-btn.active .seg-title::after {
+    content: '✓';
+    position: absolute;
+    right: -25px;
+    top: 0;
+    color: #f6d365;
+  }
+
   .seg-btn.active {
     border-color: rgba(246, 211, 101, 0.35);
     background: rgba(246, 211, 101, 0.08);
@@ -165,6 +189,8 @@ export const ConfiguratorSectionScope = styled.div`
   .offer-price {
     margin: 0 0 10px;
     font-size: 18px;
+
+    strong { display: block; font-size: clamp(28px, 5vw, 44px); color: #f6d365; }
   }
 
   .offer-empty {
@@ -237,6 +263,11 @@ export const ConfiguratorSectionScope = styled.div`
     100% {
       background-position: 0% 50%;
     }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .seg-btn, .seg-btn::before, .seg-btn::after, .support-card { transition: none; animation: none; }
+    .seg-btn:hover, .seg-btn:active, .support-card:hover { transform: none; }
   }
 
   @media (max-width: 767px) {

@@ -329,9 +329,15 @@ export const ContextField = styled(FieldIcon)`
     color: #101321;
   }
 
+  &:focus-within {
+    border-color: #e6bd70;
+    box-shadow: 0 0 0 3px rgba(246, 211, 101, .12);
+  }
+
   textarea {
-    min-height: 82px;
-    max-height: 96px;
+    min-height: 110px;
+    max-height: 250px;
+    resize: vertical;
   }
 `;
 

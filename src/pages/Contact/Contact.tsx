@@ -18,6 +18,7 @@ import {
   FaUser,
   FaYoutube,
 } from 'react-icons/fa';
+import { WizardActions, WizardReview, WizardStep, useWizardLabels } from '../../components/Motion/WizardStep';
 import TerminalType from '../../components/Motion/TerminalType';
 import { contactInfo } from '../../data/contactInfo';
 import { getUtmAttribution, trackEvent } from '../../analytics/analytics';
@@ -37,10 +38,8 @@ import {
   ContactSecondarySection,
   ContextField,
   FieldGroup,
-  FieldHint,
   FieldLabel,
   FormCard,
-  FormIntro,
   FormStatusMessage,
   HeroCopyBlock,
   HeroLead,
@@ -116,12 +115,16 @@ const Contact: React.FC = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const formStarted = useRef(false);
-  const prefillNeed = (location.state as { prefillNeed?: string } | null)?.prefillNeed || '';
+  const prefill = location.state as { prefillNeed?: string; prefillService?: string } | null;
+  const prefillNeed = prefill?.prefillNeed || '';
+  const wizard = useWizardLabels();
+  const [step, setStep] = useState(1);
+  const [direction, setDirection] = useState(1);
   const [nameValue, setNameValue] = useState('');
   const [businessValue, setBusinessValue] = useState('');
   const [emailValue, setEmailValue] = useState('');
   const [phoneValue, setPhoneValue] = useState('');
-  const [serviceValue, setServiceValue] = useState('Website erstellen lassen');
+  const [serviceValue, setServiceValue] = useState(prefill?.prefillService === 'aiMusic' ? 'KI-Songs & Jingles' : 'Website erstellen lassen');
   const [needValue, setNeedValue] = useState(prefillNeed);
   const [websiteValue, setWebsiteValue] = useState('');
   const [honeypotValue, setHoneypotValue] = useState('');
@@ -134,7 +137,17 @@ const Contact: React.FC = () => {
     if (prefillNeed) {
       setNeedValue(prefillNeed);
     }
-  }, [prefillNeed]);
+    if (prefill?.prefillService) {
+      setServiceValue(prefill.prefillService === 'aiMusic' ? 'KI-Songs & Jingles' : 'Website erstellen lassen');
+    }
+  }, [prefillNeed, prefill?.prefillService]);
+
+  const goTo = (next: number) => {
+    setDirection(next > step ? 1 : -1);
+    setSubmitError(false);
+    setSubmitErrorMessage('');
+    setStep(next);
+  };
 
   const getContactEndpoints = () => {
     if (import.meta.env.DEV && window.location.port === '5173') {
@@ -146,15 +159,35 @@ const Contact: React.FC = () => {
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (isSubmitting) return;
+
+    const projectValid = Boolean(needValue.trim());
+    const contactValid = Boolean(nameValue.trim() && businessValue.trim() && emailPattern.test(emailValue.trim()));
+    const invalidField = !projectValid ? 'contact-message'
+      : !nameValue.trim() ? 'contact-name'
+      : !businessValue.trim() ? 'contact-business'
+      : !emailPattern.test(emailValue.trim()) ? 'contact-email' : '';
+
+    if ((step === 1 && !projectValid) || (step === 2 && !contactValid)) {
+      setSubmitError(true);
+      setSubmitErrorMessage(wizard.required);
+      document.getElementById(invalidField)?.focus();
+      return;
+    }
+    if (step < 3) {
+      goTo(step + 1);
+      return;
+    }
+    if (!projectValid || !contactValid) {
+      goTo(!projectValid ? 1 : 2);
+      setSubmitError(true);
+      setSubmitErrorMessage(wizard.required);
+      return;
+    }
+
     setSubmitSuccess(false);
     setSubmitError(false);
     setSubmitErrorMessage('');
-
-    if (!emailPattern.test(emailValue.trim())) {
-      setSubmitError(true);
-      setSubmitErrorMessage(t('contact.form.error', { defaultValue: copy.submitError }));
-      return;
-    }
 
     setIsSubmitting(true);
 
@@ -278,7 +311,6 @@ const Contact: React.FC = () => {
                 >
                   <CardEyebrow>VS Web Studio</CardEyebrow>
                   <CardTitle>{t('contact.form.title', { defaultValue: copy.formTitle })}</CardTitle>
-                  <FormIntro>{t('contact.form.intro', { defaultValue: copy.formIntro })}</FormIntro>
 
                   <VisuallyHiddenField aria-hidden='true'>
                     <label htmlFor='contact-website'>Website</label>
@@ -293,7 +325,65 @@ const Contact: React.FC = () => {
                     />
                   </VisuallyHiddenField>
 
-                  <FieldGroup>
+                  <WizardStep step={step} total={3} direction={direction} title={step === 1 ? wizard.project : step === 2 ? wizard.contact : wizard.review}>
+                    {step === 1 ? (
+                      <>
+                        <FieldGroup>
+                    <FieldLabel htmlFor='contact-service'>{t('contact.form.labels.service', { defaultValue: copy.labels.service })}</FieldLabel>
+                    <ContextField>
+                      <FaClipboardList />
+                      <select
+                        id='contact-service'
+                        name='service'
+                        value={serviceValue}
+                        onChange={event => setServiceValue(event.target.value)}
+                        aria-label={t('contact.form.labels.service', { defaultValue: copy.labels.service })}
+                      >
+                        <option>Website erstellen lassen</option>
+                        <option>Landingpage</option>
+                        <option>SEO-Grundstruktur</option>
+                        <option>Lead-System</option>
+                        <option>Website modernisieren</option>
+                        <option value='KI-Songs & Jingles'>{t('home.configurator.options.service.aiMusic', { defaultValue: 'KI-Songs & Jingles' })}</option>
+                        <option>Sonstiges</option>
+                      </select>
+                    </ContextField>
+                  </FieldGroup>
+<FieldGroup>
+                    <FieldLabel htmlFor='contact-visible-website'>{t('contact.form.labels.website', { defaultValue: copy.labels.website })}</FieldLabel>
+                    <ContextField>
+                      <FaGlobe />
+                      <input
+                        id='contact-visible-website'
+                        type='url'
+                        name='visibleWebsite'
+                        value={websiteValue}
+                        onChange={event => setWebsiteValue(event.target.value)}
+                        placeholder='https://'
+                        aria-label={t('contact.form.labels.website', { defaultValue: copy.labels.website })}
+                        autoComplete='url'
+                      />
+                    </ContextField>
+                  </FieldGroup>
+<FieldGroup>
+                    <FieldLabel htmlFor='contact-message'>{t('contact.form.labels.message', { defaultValue: copy.labels.message })}</FieldLabel>
+                    <ContextField>
+                      <FaCommentDots />
+                      <textarea
+                        id='contact-message'
+                        name='message'
+                        placeholder={t('contact.form.need', { defaultValue: copy.labels.message })}
+                        value={needValue}
+                        onChange={event => setNeedValue(event.target.value)}
+                        aria-label={t('contact.form.labels.message', { defaultValue: copy.labels.message })}
+                        required
+                      />
+                    </ContextField>
+                  </FieldGroup>
+                      </>
+                    ) : step === 2 ? (
+                      <>
+                        <FieldGroup>
                     <FieldLabel htmlFor='contact-name'>{t('contact.form.labels.name', { defaultValue: copy.labels.name })}</FieldLabel>
                     <ContextField>
                       <FaUser />
@@ -301,6 +391,7 @@ const Contact: React.FC = () => {
                         id='contact-name'
                         type='text'
                         name='name'
+                        autoComplete='name'
                         value={nameValue}
                         onChange={event => setNameValue(event.target.value)}
                         placeholder={t('contact.form.name', { defaultValue: copy.labels.name })}
@@ -309,8 +400,7 @@ const Contact: React.FC = () => {
                       />
                     </ContextField>
                   </FieldGroup>
-
-                  <FieldGroup>
+<FieldGroup>
                     <FieldLabel htmlFor='contact-business'>{t('contact.form.labels.business', { defaultValue: copy.labels.business })}</FieldLabel>
                     <ContextField>
                       <FaBuilding />
@@ -318,6 +408,7 @@ const Contact: React.FC = () => {
                         id='contact-business'
                         type='text'
                         name='business'
+                        autoComplete='organization'
                         value={businessValue}
                         onChange={event => setBusinessValue(event.target.value)}
                         placeholder={t('contact.form.business', { defaultValue: copy.labels.business })}
@@ -326,8 +417,7 @@ const Contact: React.FC = () => {
                       />
                     </ContextField>
                   </FieldGroup>
-
-                  <FieldGroup>
+<FieldGroup>
                     <FieldLabel htmlFor='contact-email'>{t('contact.form.labels.email', { defaultValue: copy.labels.email })}</FieldLabel>
                     <ContextField>
                       <FaEnvelope />
@@ -344,8 +434,7 @@ const Contact: React.FC = () => {
                       />
                     </ContextField>
                   </FieldGroup>
-
-                  <FieldGroup>
+<FieldGroup>
                     <FieldLabel htmlFor='contact-phone'>{t('contact.form.labels.phone', { defaultValue: copy.labels.phone })}</FieldLabel>
                     <ContextField>
                       <FaPhone />
@@ -361,62 +450,21 @@ const Contact: React.FC = () => {
                       />
                     </ContextField>
                   </FieldGroup>
-
-                  <FieldGroup>
-                    <FieldLabel htmlFor='contact-visible-website'>{t('contact.form.labels.website', { defaultValue: copy.labels.website })}</FieldLabel>
-                    <ContextField>
-                      <FaGlobe />
-                      <input
-                        id='contact-visible-website'
-                        type='url'
-                        name='visibleWebsite'
-                        value={websiteValue}
-                        onChange={event => setWebsiteValue(event.target.value)}
-                        placeholder='https://'
-                        aria-label={t('contact.form.labels.website', { defaultValue: copy.labels.website })}
-                        autoComplete='url'
-                      />
-                    </ContextField>
-                  </FieldGroup>
-
-                  <FieldGroup>
-                    <FieldLabel htmlFor='contact-service'>{t('contact.form.labels.service', { defaultValue: copy.labels.service })}</FieldLabel>
-                    <ContextField>
-                      <FaClipboardList />
-                      <select
-                        id='contact-service'
-                        name='service'
-                        value={serviceValue}
-                        onChange={event => setServiceValue(event.target.value)}
-                        aria-label={t('contact.form.labels.service', { defaultValue: copy.labels.service })}
-                      >
-                        <option>Website erstellen lassen</option>
-                        <option>Landingpage</option>
-                        <option>SEO-Grundstruktur</option>
-                        <option>Lead-System</option>
-                        <option>Website modernisieren</option>
-                        <option>Sonstiges</option>
-                      </select>
-                    </ContextField>
-                  </FieldGroup>
-
-                  <FieldGroup>
-                    <FieldLabel htmlFor='contact-message'>{t('contact.form.labels.message', { defaultValue: copy.labels.message })}</FieldLabel>
-                    <ContextField>
-                      <FaCommentDots />
-                      <textarea
-                        id='contact-message'
-                        name='message'
-                        placeholder={t('contact.form.need', { defaultValue: copy.labels.message })}
-                        value={needValue}
-                        onChange={event => setNeedValue(event.target.value)}
-                        aria-label={t('contact.form.labels.message', { defaultValue: copy.labels.message })}
-                        required
-                      />
-                    </ContextField>
-                  </FieldGroup>
-
-                  <FieldHint>{t('contact.form.help', { defaultValue: copy.formHelp })}</FieldHint>
+                      </>
+                    ) : (
+                      <WizardReview>
+                        {([
+                          ['service', serviceValue], ['website', websiteValue], ['message', needValue],
+                          ['name', nameValue], ['business', businessValue], ['email', emailValue], ['phone', phoneValue],
+                        ] as const).filter(([, value]) => value.trim()).map(([label, value]) => (
+                          <div key={label}>
+                            <dt>{t('contact.form.labels.' + label, { defaultValue: copy.labels[label] })}</dt>
+                            <dd>{value}</dd>
+                          </div>
+                        ))}
+                      </WizardReview>
+                    )}
+                  </WizardStep>
 
                   {submitSuccess ? (
                     <FormStatusMessage $tone='success' role='status' aria-live='polite'>
@@ -430,12 +478,19 @@ const Contact: React.FC = () => {
                     </FormStatusMessage>
                   ) : null}
 
-                  <SubmitButton type='submit' disabled={isSubmitting} aria-busy={isSubmitting}>
-                    <FaEnvelope />
-                    {isSubmitting
-                      ? t('contact.form.submitLoading', { defaultValue: copy.submitLoading })
-                      : t('contact.form.submit', { defaultValue: 'Projekt anfragen' })}
-                  </SubmitButton>
+                  <WizardActions>
+                    {step > 1 && <SubmitButton className='wizard-back' type='button' disabled={isSubmitting} onClick={() => goTo(step - 1)}>← {wizard.back}</SubmitButton>}
+                    {step < 3 ? (
+                      <SubmitButton type='submit'>{step === 2 ? wizard.review : wizard.next} →</SubmitButton>
+                    ) : (
+                      <SubmitButton type='submit' disabled={isSubmitting} aria-busy={isSubmitting}>
+                        <FaEnvelope />
+                        {isSubmitting
+                          ? t('contact.form.submitLoading', { defaultValue: copy.submitLoading })
+                          : t('contact.form.submit', { defaultValue: 'Projekt anfragen' })}
+                      </SubmitButton>
+                    )}
+                  </WizardActions>
                 </FormCard>
 
                 <HeroVisualColumn>
