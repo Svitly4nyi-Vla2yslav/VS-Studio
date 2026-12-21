@@ -363,7 +363,7 @@ const applySeoToHtml = (template, route) => {
   html = replaceMeta(html, 'property', 'og:url', route.absoluteUrl);
   html = replaceMeta(html, 'property', 'og:image', site.defaultImage);
   html = replaceMeta(html, 'property', 'og:image:secure_url', site.defaultImage);
-  html = replaceMeta(html, 'property', 'og:image:type', 'image/png');
+  html = replaceMeta(html, 'property', 'og:image:type', 'image/jpeg');
   html = replaceMeta(html, 'property', 'og:image:width', '1200');
   html = replaceMeta(html, 'property', 'og:image:height', '630');
   html = replaceMeta(html, 'property', 'og:image:alt', site.defaultImageAlt);

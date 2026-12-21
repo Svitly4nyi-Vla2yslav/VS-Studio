@@ -104,7 +104,7 @@ const SeoHead: React.FC = () => {
     ensureMeta('property', 'og:url', route.absoluteUrl);
     ensureMeta('property', 'og:image', siteSeo.defaultImage);
     ensureMeta('property', 'og:image:secure_url', siteSeo.defaultImage);
-    ensureMeta('property', 'og:image:type', 'image/png');
+    ensureMeta('property', 'og:image:type', 'image/jpeg');
     ensureMeta('property', 'og:image:width', '1200');
     ensureMeta('property', 'og:image:height', '630');
     ensureMeta('property', 'og:image:alt', siteSeo.defaultImageAlt);

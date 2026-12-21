@@ -4,7 +4,7 @@
 
 - Projekt ist React + Vite mit `react-router-dom`.
 - Es gibt bereits Layout, Header, Footer, Kontaktseite, Legal-Seiten, SEO-Head-Management und einen SEO-Asset-Generator.
-- `public/robots.txt`, `public/sitemap.xml`, Open Graph Bild (`public/og.png`) und Favicons existieren.
+- `public/robots.txt`, `public/sitemap.xml`, Open Graph Bild (`public/og-vs-web-studio.jpg`) und Favicons existieren.
 - Fonts werden lokal per `@font-face` mit `font-display: swap` eingebunden.
 - Kontaktformular nutzt echte Netlify/API-Endpunkte und keine Fake-URL.
 
@@ -37,7 +37,7 @@
 - Impressum und Datenschutzerklärung müssen rechtlich final ergänzt/geprüft werden.
 - Offizielle Adresse, Rechtsform, USt-ID, Steuerdaten und Anbieterkennzeichnung fehlen weiterhin.
 - Einige Assets sind groß; Vite meldet große Chunks und mehrere Bilder/Videos über 1 MB. Bild-/Video-Komprimierung und weiteres Code-Splitting bleiben Performance-TODO.
-- `og-image.jpg` existiert nicht; verwendet wird das vorhandene `public/og.png`.
+- Als Open-Graph-Bild wird `public/og-vs-web-studio.jpg` verwendet (1200 × 630, JPEG).
 - Pricing-/Assistant-Daten enthalten in manchen nicht-deutschen internen Datenquellen noch historische Preislogik; sichtbare deutsche Pricing-Texte wurden entschärft.
 - Google Ranking für `vs web studio` kann nicht garantiert werden. TODO außerhalb des Codes: Google Search Console einrichten, Domain Property verifizieren, Sitemap einreichen, Indexierung prüfen, Google Business Profile und Social Profiles konsistent mit exakt `VS Web Studio` benennen, erste echte Backlinks/Brand Mentions aufbauen.
 
