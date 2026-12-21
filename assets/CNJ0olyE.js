@@ -1,10 +1,10 @@
-import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as fe,t as h,v as ve,w as we,x as o,a as ye,y as A,z as je,T as ke,A as $e,D as Ve,J as G,K as Se,L as ze,N as Ce,O as _,Q as Le,R as b,U as Fe,V as Me,W as Ee,X as Ie,d as Re,Y as Te}from"./BaOUx-5Z.js";const Ye="/assets/D23lH-wW.webp",He=t.div`
+import{g as t,o as X,p as le,E as n,C as ze,q as Ce,r as Le,u as de,j as e,s as Fe,t as C,v as Me,w as Ee,x as o,y as Ie,a as Re,z as O,A as Te,T as We,W as Ye,D as Pe,J as Xe,K as Be,L as He,N as Ne,O as Z,Q as De,R as _e,U as Q,V as qe,X as $,Y as Ae,Z as Ge,_ as Ke,$ as Je,d as Ue,a0 as Oe}from"./BIQkjNSF.js";const Ze="/assets/D23lH-wW.webp",Qe=t.div`
   padding: 0 0 84px;
 
   @media (max-width: 991px) {
     padding: 0 0 72px;
   }
-`,Pe=t(S.section)`
+`,ea=t(X.section)`
   position: relative;
   display: grid;
   justify-items: center;
@@ -20,7 +20,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   background:
     linear-gradient(90deg, rgba(4, 7, 13, 0.9) 0%, rgba(4, 7, 13, 0.74) 42%, rgba(4, 7, 13, 0.34) 76%, rgba(4, 7, 13, 0.7) 100%),
     linear-gradient(180deg, rgba(4, 7, 13, 0.28) 0%, rgba(4, 7, 13, 0.18) 48%, rgba(4, 7, 13, 0.86) 100%),
-    url(${Ye});
+    url(${Ze});
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -33,7 +33,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     min-height: calc(100svh - 66px);
     padding: 18px 0;
   }
-`,We=t.div`
+`,aa=t.div`
   position: relative;
   overflow: hidden;
   min-height: calc(100svh - 112px);
@@ -83,7 +83,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     padding: 20px;
     border-radius: 24px;
   }
-`,Xe=t.div`
+`,ta=t.div`
   display: grid;
   min-height: 100%;
   grid-template-columns: 1fr;
@@ -99,7 +99,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     min-height: auto;
     gap: 24px;
   }
-`,Ne=t.div`
+`,ra=t.div`
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -109,7 +109,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   max-width: 1240px;
   margin: 0 auto;
   padding: 10px 0 0;
-`,Be=t.div`
+`,ia=t.div`
   position: relative;
   overflow: hidden;
   display: grid;
@@ -142,11 +142,11 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     gap: 16px;
     padding: 12px;
   }
-`,De=t.div`
+`,na=t.div`
   align-self: stretch;
   position: relative;
   z-index: 1;
-`,Ae=t.div`
+`,oa=t.div`
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -160,7 +160,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   font-size: var(--type-small);
   font-weight: 600;
   line-height: 1.4;
-`,Ge=t.h1`
+`,sa=t.h1`
   width: min(100%, 48ch);
   margin: 0;
   margin-inline: auto;
@@ -177,7 +177,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 767px) {
     max-width: 12ch;
   }
-`,_e=t.p`
+`,la=t.p`
   max-width: 620px;
   margin: 0;
   margin-bottom: 0;
@@ -188,7 +188,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 767px) {
     max-width: 52ch;
   }
-`,te=ee`
+`,ce=le`
   padding: 24px;
   border-radius: 28px;
   border-color: rgba(255, 255, 255, 0.09);
@@ -202,10 +202,10 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 767px) {
     padding: 24px;
   }
-`,qe=t(be)`
-  ${te}
-`,Ke=t(S.form)`
-  ${te}
+`,da=t(ze)`
+  ${ce}
+`,ca=t(X.form)`
+  ${ce}
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -214,10 +214,10 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   position: relative;
   z-index: 1;
   backdrop-filter: blur(20px);
-`,q=t(qe)`
+`,ee=t(da)`
   display: grid;
   gap: 14px;
-`,V=t.span`
+`,P=t.span`
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -228,25 +228,25 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-`,K=t.h2`
+`,ae=t.h2`
   margin: 0 0 10px;
   font-size: clamp(24px, 2.4vw, 34px);
   line-height: 1.02;
-`,Ue=t.p`
+`;t.p`
   margin: 0 0 12px;
   color: rgba(255, 255, 255, 0.72);
   font-size: 12px;
   line-height: 1.35;
-`,g=t.div`
+`;const b=t.div`
   display: grid;
   gap: 4px;
-`,x=t.label`
+`,m=t.label`
   color: rgba(255, 255, 255, 0.72);
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.02em;
   margin-bottom: 6px;
-`,u=t(me)`
+`,h=t(Ce)`
   gap: 8px;
   min-height: 46px;
   padding: 7px 12px;
@@ -286,27 +286,33 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     color: #101321;
   }
 
-  textarea {
-    min-height: 82px;
-    max-height: 96px;
+  &:focus-within {
+    border-color: #e6bd70;
+    box-shadow: 0 0 0 3px rgba(246, 211, 101, .12);
   }
-`,Oe=t.p`
+
+  textarea {
+    min-height: 110px;
+    max-height: 250px;
+    resize: vertical;
+  }
+`;t.p`
   margin: 6px 0 0;
   color: rgba(255, 255, 255, 0.58);
   max-width: 36ch;
   font-size: 11px;
   line-height: 1.35;
-`,U=t.p`
+`;const te=t.p`
   margin: 8px 0 0;
   padding: 10px 12px;
   border-radius: 14px;
   border: 1px solid
-    ${({$tone:e})=>e==="success"?"rgba(104, 211, 145, 0.35)":"rgba(255, 150, 150, 0.32)"};
-  background: ${({$tone:e})=>e==="success"?"rgba(104, 211, 145, 0.12)":"rgba(255, 120, 120, 0.12)"};
-  color: ${({$tone:e})=>e==="success"?"#bef7d0":"#ffd0d0"};
+    ${({$tone:a})=>a==="success"?"rgba(104, 211, 145, 0.35)":"rgba(255, 150, 150, 0.32)"};
+  background: ${({$tone:a})=>a==="success"?"rgba(104, 211, 145, 0.12)":"rgba(255, 120, 120, 0.12)"};
+  color: ${({$tone:a})=>a==="success"?"#bef7d0":"#ffd0d0"};
   font-size: 12px;
   line-height: 1.45;
-`,Je=t.div`
+`,pa=t.div`
   position: absolute;
   width: 1px;
   height: 1px;
@@ -316,7 +322,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border: 0;
-`,Ze=t(he)`
+`,W=t(Le)`
   width: fit-content;
   min-height: auto;
   padding: 12px 18px;
@@ -336,7 +342,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 767px) {
     width: 100%;
   }
-`,Qe=t.div`
+`,ga=t.div`
   display: flex;
   align-items: center;
   gap: 10px;
@@ -347,10 +353,10 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   color: #ffd8ab;
   font-weight: 600;
   line-height: 1.5;
-`,ea=t.div`
+`,xa=t.div`
   display: grid;
   gap: 8px;
-`,re=ee`
+`,pe=le`
   display: grid;
   grid-template-columns: 18px 1fr;
   gap: 12px;
@@ -384,9 +390,9 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     line-height: 1.45;
   }
 `;t.div`
-  ${re}
-`;const $=t.a`
-  ${re}
+  ${pe}
+`;const Y=t.a`
+  ${pe}
   text-decoration: none;
 
   &:hover,
@@ -395,11 +401,11 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     border-color: rgba(255, 180, 80, 0.3);
     background: rgba(255, 255, 255, 0.07);
   }
-`,aa=t.div`
+`,ua=t.div`
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-`,ta=t.span`
+`,ba=t.span`
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -414,9 +420,9 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   svg {
     color: #ffcf94;
   }
-`,ra=t(S.section)`
+`,ma=t(X.section)`
   padding-top: 8px;
-`,na=t.div`
+`,ha=t.div`
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
@@ -424,21 +430,21 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 991px) {
     grid-template-columns: 1fr;
   }
-`,ia=t(V)`
+`,fa=t(P)`
   color: rgba(255, 211, 148, 0.88);
-`,oa=t.h3`
+`,va=t.h3`
   margin: 0;
   font-size: clamp(22px, 2.8vw, 30px);
   line-height: 1.12;
-`,sa=t.p`
+`,wa=t.p`
   margin: 0;
   color: rgba(255, 255, 255, 0.7);
   font-size: 15px;
   line-height: 1.55;
-`,la=t.div`
+`,ya=t.div`
   display: grid;
   gap: 10px;
-`,da=t.div`
+`,ja=t.div`
   display: grid;
   grid-template-columns: 42px 1fr;
   gap: 12px;
@@ -467,7 +473,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     font-size: 14px;
     line-height: 1.5;
   }
-`,ne=i`
+`,ge=n`
   0%, 100% {
     transform: translate3d(0, 0, 0) scale(1);
   }
@@ -480,7 +486,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   70% {
     transform: translate3d(7px, -4px, 0) scale(1.025);
   }
-`,ca=i`
+`,ka=n`
   0%, 100% {
     transform: perspective(1200px) rotateX(0deg) rotateY(0deg) translateY(0) scale(1);
   }
@@ -496,7 +502,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   74% {
     transform: perspective(1200px) rotateX(0.7deg) rotateY(1.1deg) translateY(-2px) scale(1.004);
   }
-`,pa=i`
+`,$a=n`
   0%, 100% {
     transform: scaleX(0.18);
     opacity: 0.42;
@@ -505,7 +511,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: scaleX(1);
     opacity: 1;
   }
-`,ga=i`
+`,Sa=n`
   0%, 100% {
     transform: translateY(0) scale(1);
     opacity: 0.72;
@@ -514,7 +520,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translateY(-2px) scale(1.06);
     opacity: 1;
   }
-`,xa=i`
+`,Va=n`
   0% {
     background-position: 0% 50%;
     opacity: 0.28;
@@ -527,7 +533,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     background-position: 0% 50%;
     opacity: 0.28;
   }
-`,ua=i`
+`,za=n`
   0% {
     transform: translateX(0) scale(0.84);
     opacity: 0;
@@ -543,7 +549,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translateX(var(--beam-width)) scale(0.92);
     opacity: 0;
   }
-`,ba=i`
+`,Ca=n`
   0% {
     transform: translate(-50%, -50%) scale(0.64);
     opacity: 0;
@@ -555,14 +561,14 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translate(-50%, -50%) scale(1.76);
     opacity: 0;
   }
-`,ma=i`
+`,La=n`
   0%, 100% {
     transform: translate(-50%, -50%) scale(0.92);
   }
   50% {
     transform: translate(-50%, -50%) scale(1.28);
   }
-`,ha=i`
+`,Fa=n`
   0% {
     transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
     opacity: 0.96;
@@ -591,7 +597,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translate3d(var(--move-three-x), var(--move-three-y), 0) scale(1.02) rotate(var(--rotate-three));
     opacity: 0.98;
   }
-`,ie=i`
+`,xe=n`
   0%, 100% {
     transform: translateX(-160%) skewX(-18deg);
     opacity: 0;
@@ -608,14 +614,14 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   100% {
     transform: translateX(220%) skewX(-18deg);
   }
-`,fa=i`
+`,Ma=n`
   0%, 100% {
     transform: scale(1);
   }
   50% {
     transform: scale(1.1);
   }
-`,va=t.div`
+`,Ea=t.div`
   position: relative;
   overflow: hidden;
   height: 100%;
@@ -631,56 +637,56 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     0 22px 52px rgba(2, 8, 22, 0.28);
   isolation: isolate;
   backdrop-filter: blur(18px);
-`,oe=t.div`
+`,ue=t.div`
   position: absolute;
   border-radius: 999px;
   pointer-events: none;
   filter: blur(64px);
   opacity: 0.26;
   z-index: 0;
-`,wa=t(oe)`
+`,Ia=t(ue)`
   width: 240px;
   height: 180px;
   top: 4%;
   left: 8%;
   background: radial-gradient(circle, rgba(255, 190, 98, 0.54), rgba(255, 190, 98, 0));
-  animation: ${ne} 12s ease-in-out infinite;
-`,ya=t(oe)`
+  animation: ${ge} 12s ease-in-out infinite;
+`,Ra=t(ue)`
   width: 280px;
   height: 220px;
   right: 0;
   bottom: 6%;
   background: radial-gradient(circle, rgba(68, 120, 255, 0.46), rgba(68, 120, 255, 0));
-  animation: ${ne} 14s ease-in-out infinite reverse;
-`,ja=t.div`
+  animation: ${ge} 14s ease-in-out infinite reverse;
+`,Ta=t.div`
   position: relative;
   z-index: 1;
   display: grid;
   gap: 3px;
   margin-bottom: 12px;
-`,ka=t.span`
+`,Wa=t.span`
   color: rgba(255, 208, 148, 0.78);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-`,$a=t.p`
+`,Ya=t.p`
   margin: 0;
   max-width: 24ch;
   color: rgba(255, 255, 255, 0.88);
   font-size: 12px;
   line-height: 1.3;
-`,Va=t.div`
+`,Pa=t.div`
   position: relative;
   z-index: 1;
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
   align-items: start;
-`,Sa=t.div`
+`,Xa=t.div`
   display: grid;
   gap: 8px;
-`,za=t.div`
+`,Ba=t.div`
   display: grid;
   grid-template-columns: minmax(0, 1fr) 34px minmax(98px, 0.78fr);
   gap: 8px;
@@ -693,7 +699,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   @media (max-width: 767px) {
     grid-template-columns: minmax(0, 1fr) 30px minmax(96px, 0.86fr);
   }
-`,O=t.div`
+`,re=t.div`
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -701,15 +707,15 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   padding: 0 12px;
   border-radius: 12px;
   border: 1px solid
-    ${({$tone:e})=>{switch(e){case"blue":return"rgba(102, 156, 255, 0.24)";case"green":return"rgba(84, 219, 174, 0.24)";case"gold":default:return"rgba(255, 188, 97, 0.24)"}}};
+    ${({$tone:a})=>{switch(a){case"blue":return"rgba(102, 156, 255, 0.24)";case"green":return"rgba(84, 219, 174, 0.24)";case"gold":default:return"rgba(255, 188, 97, 0.24)"}}};
   background:
-    ${({$tone:e})=>{switch(e){case"blue":return"linear-gradient(180deg, rgba(55, 96, 176, 0.18), rgba(18, 27, 45, 0.74))";case"green":return"linear-gradient(180deg, rgba(28, 118, 89, 0.18), rgba(18, 27, 45, 0.74))";case"gold":default:return"linear-gradient(180deg, rgba(143, 102, 34, 0.18), rgba(18, 27, 45, 0.74))"}}};
+    ${({$tone:a})=>{switch(a){case"blue":return"linear-gradient(180deg, rgba(55, 96, 176, 0.18), rgba(18, 27, 45, 0.74))";case"green":return"linear-gradient(180deg, rgba(28, 118, 89, 0.18), rgba(18, 27, 45, 0.74))";case"gold":default:return"linear-gradient(180deg, rgba(143, 102, 34, 0.18), rgba(18, 27, 45, 0.74))"}}};
   color: rgba(255, 255, 255, 0.92);
   font-size: 12px;
   font-weight: 700;
   line-height: 1.25;
   text-align: center;
-`,Ca=t.div`
+`,Ha=t.div`
   position: relative;
   height: 3px;
   border-radius: 999px;
@@ -726,7 +732,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     border-right: 2px solid rgba(88, 145, 255, 0.9);
     transform: translateY(-50%) rotate(45deg);
   }
-`,La=t.div`
+`,Na=t.div`
   position: relative;
   overflow: hidden;
   display: grid;
@@ -740,26 +746,26 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.04),
     0 24px 56px rgba(3, 9, 20, 0.24);
-`,Fa=t.span`
+`,Da=t.span`
   color: rgba(255, 211, 148, 0.82);
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-`,Ma=t.strong`
+`,_a=t.strong`
   color: rgba(255, 255, 255, 0.96);
   font-size: 18px;
   line-height: 1.05;
-`,Ea=t.p`
+`,qa=t.p`
   margin: 0;
   color: rgba(255, 255, 255, 0.66);
   font-size: 11px;
   line-height: 1.3;
-`,Ia=t.div`
+`,Aa=t.div`
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-`,J=t.span`
+`,ie=t.span`
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -770,11 +776,11 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   color: rgba(255, 255, 255, 0.78);
   font-size: 11px;
   line-height: 1.3;
-`,Ra=t.div`
+`,Ga=t.div`
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 6px;
-`,Ta=t.div`
+`,Ka=t.div`
   display: grid;
   gap: 2px;
   padding: 8px 10px;
@@ -797,7 +803,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   position: relative;
   min-height: 346px;
   z-index: 1;
-  animation: ${ca} 12.6s ease-in-out infinite;
+  animation: ${ka} 12.6s ease-in-out infinite;
   transform-style: preserve-3d;
 `;t.div`
   display: grid;
@@ -849,7 +855,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   color: #ffd59d;
   font-size: 11px;
   font-weight: 700;
-  animation: ${ga} 1.8s ease-in-out infinite;
+  animation: ${Sa} 1.8s ease-in-out infinite;
 `;t.div`
   display: grid;
   gap: 10px;
@@ -863,24 +869,24 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
 `;t.div`
   position: absolute;
   inset: 0 auto 0 0;
-  width: ${({$width:e})=>`${e}%`};
+  width: ${({$width:a})=>`${a}%`};
   border-radius: inherit;
   transform-origin: left center;
-  background: ${({$tone:e})=>{switch(e){case"blue":return"linear-gradient(90deg, rgba(72, 129, 255, 0.18), rgba(108, 183, 255, 0.62))";case"green":return"linear-gradient(90deg, rgba(42, 189, 141, 0.18), rgba(88, 227, 178, 0.62))";case"gold":default:return"linear-gradient(90deg, rgba(255, 184, 87, 0.16), rgba(255, 214, 144, 0.62))"}}};
-  animation: ${pa} 1.6s ease-in-out infinite;
-  animation-delay: ${({$delay:e})=>`${e}s`};
+  background: ${({$tone:a})=>{switch(a){case"blue":return"linear-gradient(90deg, rgba(72, 129, 255, 0.18), rgba(108, 183, 255, 0.62))";case"green":return"linear-gradient(90deg, rgba(42, 189, 141, 0.18), rgba(88, 227, 178, 0.62))";case"gold":default:return"linear-gradient(90deg, rgba(255, 184, 87, 0.16), rgba(255, 214, 144, 0.62))"}}};
+  animation: ${$a} 1.6s ease-in-out infinite;
+  animation-delay: ${({$delay:a})=>`${a}s`};
 `;t.div`
-  --beam-width: ${({$width:e})=>`${e}px`};
+  --beam-width: ${({$width:a})=>`${a}px`};
   position: absolute;
-  width: ${({$width:e})=>`${e}px`};
+  width: ${({$width:a})=>`${a}px`};
   height: 4px;
   border-radius: 999px;
-  transform: rotate(${({$rotate:e})=>`${e}deg`});
+  transform: rotate(${({$rotate:a})=>`${a}deg`});
   transform-origin: left center;
   background: linear-gradient(90deg, rgba(255, 188, 97, 0.08), rgba(87, 147, 255, 0.84), rgba(255, 188, 97, 0.08));
   background-size: 200% 100%;
-  animation: ${xa} ${({$duration:e})=>`${e}s`} ease-in-out infinite;
-  animation-delay: ${({$delay:e})=>`${e}s`};
+  animation: ${Va} ${({$duration:a})=>`${a}s`} ease-in-out infinite;
+  animation-delay: ${({$delay:a})=>`${a}s`};
   pointer-events: none;
   opacity: 0.44;
 
@@ -895,13 +901,13 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     background: radial-gradient(circle, rgba(255, 220, 168, 1), rgba(255, 184, 87, 0.2));
     box-shadow: 0 0 18px rgba(255, 205, 126, 0.56);
     transform: translateY(-50%);
-    animation: ${ua} ${({$duration:e})=>`${Math.max(e-.4,1.2)}s`} linear infinite;
-    animation-delay: ${({$delay:e})=>`${e*.5}s`};
+    animation: ${za} ${({$duration:a})=>`${Math.max(a-.4,1.2)}s`} linear infinite;
+    animation-delay: ${({$delay:a})=>`${a*.5}s`};
   }
 `;t.div`
   position: absolute;
-  width: ${({$size:e})=>`${e}px`};
-  height: ${({$size:e})=>`${e}px`};
+  width: ${({$size:a})=>`${a}px`};
+  height: ${({$size:a})=>`${a}px`};
   pointer-events: none;
 
   &::before,
@@ -917,8 +923,8 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     inset: 0;
     border: 1px solid rgba(98, 160, 255, 0.3);
     box-shadow: 0 0 20px rgba(98, 160, 255, 0.14);
-    animation: ${ba} ${({$duration:e})=>`${e}s`} ease-out infinite;
-    animation-delay: ${({$delay:e})=>`${e}s`};
+    animation: ${Ca} ${({$duration:a})=>`${a}s`} ease-out infinite;
+    animation-delay: ${({$delay:a})=>`${a}s`};
   }
 
   &::after {
@@ -926,19 +932,19 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     height: 10px;
     background: radial-gradient(circle, rgba(255, 220, 168, 1), rgba(255, 178, 80, 0.2));
     box-shadow: 0 0 18px rgba(255, 200, 120, 0.58);
-    animation: ${ma} ${({$duration:e})=>`${Math.max(e-.4,1.1)}s`} ease-in-out infinite;
-    animation-delay: ${({$delay:e})=>`${(e*.5).toFixed(2)}s`};
+    animation: ${La} ${({$duration:a})=>`${Math.max(a-.4,1.1)}s`} ease-in-out infinite;
+    animation-delay: ${({$delay:a})=>`${(a*.5).toFixed(2)}s`};
   }
 `;t.div`
-  --move-one-x: ${({$x1:e})=>`${e}px`};
-  --move-one-y: ${({$y1:e})=>`${e}px`};
-  --move-two-x: ${({$x2:e})=>`${e}px`};
-  --move-two-y: ${({$y2:e})=>`${e}px`};
-  --move-three-x: ${({$x3:e})=>`${e}px`};
-  --move-three-y: ${({$y3:e})=>`${e}px`};
-  --rotate-one: ${({$r1:e})=>`${e}deg`};
-  --rotate-two: ${({$r2:e})=>`${e}deg`};
-  --rotate-three: ${({$r3:e})=>`${e}deg`};
+  --move-one-x: ${({$x1:a})=>`${a}px`};
+  --move-one-y: ${({$y1:a})=>`${a}px`};
+  --move-two-x: ${({$x2:a})=>`${a}px`};
+  --move-two-y: ${({$y2:a})=>`${a}px`};
+  --move-three-x: ${({$x3:a})=>`${a}px`};
+  --move-three-y: ${({$y3:a})=>`${a}px`};
+  --rotate-one: ${({$r1:a})=>`${a}deg`};
+  --rotate-two: ${({$r2:a})=>`${a}deg`};
+  --rotate-three: ${({$r3:a})=>`${a}deg`};
   position: absolute;
   overflow: hidden;
   display: grid;
@@ -953,8 +959,8 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   box-shadow:
     0 22px 44px rgba(3, 9, 20, 0.28),
     inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  animation: ${ha} ${({$duration:e})=>`${e}s`} cubic-bezier(0.42, 0.08, 0.58, 0.92) infinite alternate both;
-  animation-delay: ${({$delay:e})=>`${e}s`};
+  animation: ${Fa} ${({$duration:a})=>`${a}s`} cubic-bezier(0.42, 0.08, 0.58, 0.92) infinite alternate both;
+  animation-delay: ${({$delay:a})=>`${a}s`};
   will-change: transform, opacity;
 
   &::after {
@@ -965,8 +971,8 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     width: 34%;
     background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0));
     filter: blur(6px);
-    animation: ${ie} ${({$duration:e})=>`${Math.max(e-.4,1.4)}s`} linear infinite;
-    animation-delay: ${({$delay:e})=>`${e}s`};
+    animation: ${xe} ${({$duration:a})=>`${Math.max(a-.4,1.4)}s`} linear infinite;
+    animation-delay: ${({$delay:a})=>`${a}s`};
     pointer-events: none;
   }
 `;t.span`
@@ -977,9 +983,9 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   height: 40px;
   border-radius: 12px;
   color: #fff;
-  background: ${({$tone:e})=>{switch(e){case"blue":return"linear-gradient(135deg, rgba(66, 132, 255, 0.88), rgba(92, 181, 255, 0.7))";case"green":return"linear-gradient(135deg, rgba(52, 211, 153, 0.88), rgba(96, 230, 188, 0.66))";case"violet":return"linear-gradient(135deg, rgba(117, 92, 255, 0.84), rgba(173, 110, 255, 0.66))";case"gold":default:return"linear-gradient(135deg, rgba(255, 188, 97, 0.92), rgba(255, 211, 136, 0.7))"}}}; 
+  background: ${({$tone:a})=>{switch(a){case"blue":return"linear-gradient(135deg, rgba(66, 132, 255, 0.88), rgba(92, 181, 255, 0.7))";case"green":return"linear-gradient(135deg, rgba(52, 211, 153, 0.88), rgba(96, 230, 188, 0.66))";case"violet":return"linear-gradient(135deg, rgba(117, 92, 255, 0.84), rgba(173, 110, 255, 0.66))";case"gold":default:return"linear-gradient(135deg, rgba(255, 188, 97, 0.92), rgba(255, 211, 136, 0.7))"}}}; 
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
-  animation: ${fa} 2.4s ease-in-out infinite;
+  animation: ${Ma} 2.4s ease-in-out infinite;
 `;t.div`
   display: grid;
   gap: 3px;
@@ -992,14 +998,14 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   color: rgba(255, 255, 255, 0.6);
   font-size: 12px;
   line-height: 1.35;
-`;const Ya=i`
+`;const Ja=n`
   from {
     transform: translate3d(calc(-50% - (var(--lane-gap) / 2)), 0, 0);
   }
   to {
     transform: translate3d(0, 0, 0);
   }
-`,Ha=i`
+`,Ua=n`
   0%, 100% {
     opacity: 0.24;
     transform: scaleX(0.92);
@@ -1008,21 +1014,21 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     opacity: 0.54;
     transform: scaleX(1);
   }
-`,Pa=i`
+`,Oa=n`
   0%, 100% {
     transform: translate3d(0, 0, 0);
   }
   50% {
     transform: translate3d(0, -3px, 0);
   }
-`,Wa=i`
+`,Za=n`
   0%, 100% {
     transform: translateY(0) scale(1);
   }
   50% {
     transform: translateY(-6px) scale(1.01);
   }
-`,Z=i`
+`,ne=n`
   0% {
     transform: translate(-50%, -50%) scale(0.88);
     opacity: 0.18;
@@ -1035,7 +1041,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translate(-50%, -50%) scale(1.42);
     opacity: 0;
   }
-`,Xa=i`
+`,Qa=n`
   0%, 100% {
     transform: translateY(0);
     border-color: rgba(255, 255, 255, 0.08);
@@ -1044,7 +1050,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     transform: translateY(-3px);
     border-color: rgba(255, 188, 97, 0.18);
   }
-`,Na=i`
+`,et=n`
   0%, 100% {
     transform: translateY(0);
   }
@@ -1072,7 +1078,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     linear-gradient(180deg, rgba(16, 21, 36, 0.78), rgba(10, 14, 24, 0.84)),
     radial-gradient(circle at left center, rgba(255, 188, 97, 0.08), transparent 44%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
-  animation: ${Pa} 6.2s ease-in-out infinite;
+  animation: ${Oa} 6.2s ease-in-out infinite;
   will-change: transform;
 
   &::before {
@@ -1083,7 +1089,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     bottom: 12px;
     height: 1px;
     background: linear-gradient(90deg, rgba(255, 188, 97, 0), rgba(255, 188, 97, 0.36), rgba(71, 133, 255, 0));
-    animation: ${Ha} 3.4s ease-in-out infinite;
+    animation: ${Ua} 3.4s ease-in-out infinite;
     pointer-events: none;
   }
 `;t.div`
@@ -1131,8 +1137,8 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   gap: var(--lane-gap);
   width: max-content;
   transform: translate3d(calc(-50% - (var(--lane-gap) / 2)), 0, 0);
-  animation: ${Ya} ${({$duration:e})=>`${e}s`} linear infinite;
-  animation-delay: ${({$delay:e})=>`${e}s`};
+  animation: ${Ja} ${({$duration:a})=>`${a}s`} linear infinite;
+  animation-delay: ${({$delay:a})=>`${a}s`};
   will-change: transform;
 `;t.div`
   display: flex;
@@ -1154,7 +1160,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   box-shadow:
     0 16px 32px rgba(3, 9, 20, 0.22),
     inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  animation: ${Na} 3.6s ease-in-out infinite;
+  animation: ${et} 3.6s ease-in-out infinite;
 
   &::after {
     content: '';
@@ -1162,7 +1168,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     inset: 0;
     background: linear-gradient(120deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0));
     transform: translateX(-120%);
-    animation: ${ie} 6.8s linear infinite;
+    animation: ${xe} 6.8s linear infinite;
     pointer-events: none;
   }
 `;t.span`
@@ -1173,7 +1179,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   height: 34px;
   border-radius: 11px;
   color: #fff;
-  background: ${({$tone:e})=>{switch(e){case"blue":return"linear-gradient(135deg, rgba(66, 132, 255, 0.92), rgba(92, 181, 255, 0.72))";case"green":return"linear-gradient(135deg, rgba(52, 211, 153, 0.92), rgba(96, 230, 188, 0.68))";case"violet":return"linear-gradient(135deg, rgba(117, 92, 255, 0.88), rgba(173, 110, 255, 0.68))";case"gold":default:return"linear-gradient(135deg, rgba(255, 188, 97, 0.94), rgba(255, 211, 136, 0.72))"}}};
+  background: ${({$tone:a})=>{switch(a){case"blue":return"linear-gradient(135deg, rgba(66, 132, 255, 0.92), rgba(92, 181, 255, 0.72))";case"green":return"linear-gradient(135deg, rgba(52, 211, 153, 0.92), rgba(96, 230, 188, 0.68))";case"violet":return"linear-gradient(135deg, rgba(117, 92, 255, 0.88), rgba(173, 110, 255, 0.68))";case"gold":default:return"linear-gradient(135deg, rgba(255, 188, 97, 0.94), rgba(255, 211, 136, 0.72))"}}};
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
 `;t.div`
   display: grid;
@@ -1202,7 +1208,7 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.04),
     0 24px 56px rgba(3, 9, 20, 0.24);
-  animation: ${Wa} 8.6s ease-in-out infinite;
+  animation: ${Za} 8.6s ease-in-out infinite;
 
   &::before,
   &::after {
@@ -1218,14 +1224,14 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
     width: 112px;
     height: 112px;
     border: 1px solid rgba(255, 188, 97, 0.14);
-    animation: ${Z} 4.8s ease-out infinite;
+    animation: ${ne} 4.8s ease-out infinite;
   }
 
   &::after {
     width: 152px;
     height: 152px;
     border: 1px solid rgba(76, 134, 255, 0.12);
-    animation: ${Z} 5.8s ease-out infinite;
+    animation: ${ne} 5.8s ease-out infinite;
     animation-delay: 1.1s;
   }
 `;t.span`
@@ -1278,8 +1284,8 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   background: rgba(255, 255, 255, 0.04);
-  animation: ${Xa} 3.8s ease-in-out infinite;
-  animation-delay: ${({$delay:e})=>`${e}s`};
+  animation: ${Qa} 3.8s ease-in-out infinite;
+  animation-delay: ${({$delay:a})=>`${a}s`};
 `;t.strong`
   color: rgba(255, 255, 255, 0.95);
   font-size: 15px;
@@ -1289,4 +1295,4 @@ import{g as t,o as S,p as ee,E as i,C as be,q as me,r as he,u as ae,j as a,s as 
   color: rgba(255, 255, 255, 0.58);
   font-size: 12px;
   line-height: 1.35;
-`;const d={eyebrow:"Lead Flow",title:"Website, Ads und Calls gehen direkt in den CRM-Flow.",lanes:[{source:"Website",target:"Lead",tone:"gold"},{source:"Ads",target:"Lead",tone:"blue"},{source:"Calls",target:"Lead",tone:"green"}],routerEyebrow:"CRM Hub",routerTitle:"CRM Router",routerMeta:"Capture, Routing und Rueckmeldung.",miniMeta:["1-2h Antwort","Live in CRM"],stats:[{value:"1-2h",label:"Response"},{value:"Live",label:"Assigned in CRM"}]},Ba=()=>{const{t:e}=ae();return a.jsxs(va,{"aria-hidden":"true",children:[a.jsx(wa,{}),a.jsx(ya,{}),a.jsxs(ja,{children:[a.jsx(ka,{children:e("contact.visual.eyebrow",{defaultValue:d.eyebrow})}),a.jsx($a,{children:e("contact.visual.title",{defaultValue:d.title})})]}),a.jsxs(Va,{children:[a.jsx(Sa,{children:d.lanes.map((l,p)=>a.jsxs(za,{children:[a.jsx(O,{$tone:l.tone,children:e(`contact.visual.lanes.${p}.source`,{defaultValue:l.source})}),a.jsx(Ca,{}),a.jsx(O,{children:e(`contact.visual.lanes.${p}.target`,{defaultValue:l.target})})]},l.source))}),a.jsxs(La,{children:[a.jsx(Fa,{children:e("contact.visual.routerEyebrow",{defaultValue:d.routerEyebrow})}),a.jsx(Ma,{children:e("contact.visual.routerTitle",{defaultValue:d.routerTitle})}),a.jsx(Ea,{children:e("contact.visual.routerMeta",{defaultValue:d.routerMeta})}),a.jsxs(Ia,{children:[a.jsxs(J,{children:[a.jsx(fe,{}),e("contact.visual.miniMeta.0",{defaultValue:d.miniMeta[0]})]}),a.jsxs(J,{children:[a.jsx(h,{}),e("contact.visual.miniMeta.1",{defaultValue:d.miniMeta[1]})]})]}),a.jsx(Ra,{children:d.stats.map((l,p)=>a.jsxs(Ta,{children:[a.jsx("strong",{children:e(`contact.visual.stats.${p}.value`,{defaultValue:l.value})}),a.jsx("span",{children:e(`contact.visual.stats.${p}.label`,{defaultValue:l.label})})]},l.label))})]})]})]})},Q={hidden:{opacity:0,y:20},show:{opacity:1,y:0}},r={headline:"Erzaehlen Sie uns von Ihrem Projekt",responseTime:"Durchschnittliche Antwortzeit: 1-2h",subtitle:"Kurz beschreiben, was Sie planen. Sie erhalten schnell eine Ersteinschaetzung und den nächsten Schritt.",quickContacts:"Direkter Kontakt",responseNote:"Antwort meist innerhalb von 1-2 Stunden",formTitle:"Projektanfrage",formIntro:"Drei Angaben reichen für den Start.",formHelp:"Name, Unternehmen und Ziel genuegen.",nextStepsTitle:"So geht es weiter",nextStepsLead:"Nach Ihrer Anfrage sehen Sie sofort, wie der erste Kontakt, die Priorisierung und die Rueckmeldung organisiert sind.",labels:{name:"Ihr Name",business:"Unternehmen",email:"E-Mail",phone:"Telefon optional",website:"Website optional",service:"Gewünschte Leistung",message:"Projekt oder Ziel"},submitLoading:"Wird gesendet...",submitSuccess:"Vielen Dank. Ihre Anfrage wurde erfolgreich versendet.",submitError:"Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",contactMeta:{email:"Projektanfragen per E-Mail",phone:"Kurzes Erstgespraech oder Rueckruf"},trustItems:["Direkte Kommunikation","Klare Ersteinschaetzung","Schnelle Rueckmeldung"],nextSteps:["Ihre Anfrage landet direkt im Intake-Flow.","Wir melden uns meist innerhalb von 1-2 Stunden zurueck.","Sie erhalten einen klaren nächsten Schritt statt langer Rückfragen."]},Da=/^[^\s@]+@[^\s@]+\.[^\s@]+$/,Aa={linkedin:Ie,facebook:Ee,instagram:Me,youtube:Fe},_a=()=>{var D;const{t:e}=ae(),l=ve(),p=we(),z=o.useRef(!1),m=((D=l.state)==null?void 0:D.prefillNeed)||"",[C,L]=o.useState(""),[F,M]=o.useState(""),[f,E]=o.useState(""),[I,R]=o.useState(""),[T,Y]=o.useState("Website erstellen lassen"),[H,v]=o.useState(m),[P,W]=o.useState(""),[X,N]=o.useState(""),[w,y]=o.useState(!1),[se,B]=o.useState(!1),[le,j]=o.useState(!1),[de,k]=o.useState("");o.useEffect(()=>{m&&v(m)},[m]);const ce=()=>["/.netlify/functions/contact","/api/contact"],pe=async n=>{if(n.preventDefault(),B(!1),j(!1),k(""),!Da.test(f.trim())){j(!0),k(e("contact.form.error",{defaultValue:r.submitError}));return}if(y(!0),X.trim()){y(!1);return}try{const s=crypto.randomUUID(),ge=JSON.stringify({name:C.trim(),business:F.trim(),email:f.trim(),phone:I.trim(),service:T.trim(),message:H.trim(),website:P.trim(),attribution:Te(),conversionId:s}),xe=ce();let c=null;for(const ue of xe)if(c=await fetch(ue,{method:"POST",headers:{"Content-Type":"application/json"},body:ge}),c.ok||c.status!==404)break;if(!c||!c.ok)throw new Error(`Request failed with status ${(c==null?void 0:c.status)??"unknown"}`);L(""),M(""),E(""),R(""),Y("Website erstellen lassen"),v(""),W(""),N(""),B(!0),_("generate_lead",{lead_source:"contact_form",form_id:"contact-form",page_location:window.location.href},s),p("/danke",{replace:!0,state:{confirmedSubmission:!0}})}catch(s){console.error("Contact form submit failed",s),j(!0),k(e("contact.form.error",{defaultValue:r.submitError}))}finally{y(!1)}};return a.jsx(He,{children:a.jsxs(ye,{children:[a.jsx(Pe,{initial:"hidden",animate:"show",variants:Q,transition:{duration:.62,ease:A},children:a.jsx(We,{children:a.jsxs(Xe,{children:[a.jsxs(Ne,{children:[a.jsxs(Ae,{children:[a.jsx(je,{}),a.jsx("span",{children:e("contact.responseTime",{defaultValue:r.responseTime})})]}),a.jsx(Ge,{children:a.jsx(ke,{text:e("contact.h1",{defaultValue:r.headline}),durationMs:2200,storageKey:"kontakt_h1_once"})}),a.jsx(_e,{children:e("contact.subtitle",{defaultValue:r.subtitle})})]}),a.jsxs(Be,{children:[a.jsxs(Ke,{id:"contact-form",onSubmit:pe,onFocusCapture:()=>{z.current||(z.current=!0,_("form_start",{lead_source:"contact_form",form_id:"contact-form",page_location:window.location.href}))},noValidate:!0,children:[a.jsx(V,{children:"VS Web Studio"}),a.jsx(K,{children:e("contact.form.title",{defaultValue:r.formTitle})}),a.jsx(Ue,{children:e("contact.form.intro",{defaultValue:r.formIntro})}),a.jsxs(Je,{"aria-hidden":"true",children:[a.jsx("label",{htmlFor:"contact-website",children:"Website"}),a.jsx("input",{id:"contact-website",type:"text",name:"website",value:X,onChange:n=>N(n.target.value),tabIndex:-1,autoComplete:"off"})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-name",children:e("contact.form.labels.name",{defaultValue:r.labels.name})}),a.jsxs(u,{children:[a.jsx($e,{}),a.jsx("input",{id:"contact-name",type:"text",name:"name",value:C,onChange:n=>L(n.target.value),placeholder:e("contact.form.name",{defaultValue:r.labels.name}),"aria-label":e("contact.form.labels.name",{defaultValue:r.labels.name}),required:!0})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-business",children:e("contact.form.labels.business",{defaultValue:r.labels.business})}),a.jsxs(u,{children:[a.jsx(Ve,{}),a.jsx("input",{id:"contact-business",type:"text",name:"business",value:F,onChange:n=>M(n.target.value),placeholder:e("contact.form.business",{defaultValue:r.labels.business}),"aria-label":e("contact.form.labels.business",{defaultValue:r.labels.business}),required:!0})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-email",children:e("contact.form.labels.email",{defaultValue:r.labels.email})}),a.jsxs(u,{children:[a.jsx(h,{}),a.jsx("input",{id:"contact-email",type:"email",name:"email",value:f,onChange:n=>E(n.target.value),placeholder:e("contact.form.email",{defaultValue:r.labels.email}),"aria-label":e("contact.form.labels.email",{defaultValue:r.labels.email}),autoComplete:"email",required:!0})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-phone",children:e("contact.form.labels.phone",{defaultValue:r.labels.phone})}),a.jsxs(u,{children:[a.jsx(G,{}),a.jsx("input",{id:"contact-phone",type:"tel",name:"phone",value:I,onChange:n=>R(n.target.value),placeholder:e("contact.form.phone",{defaultValue:r.labels.phone}),"aria-label":e("contact.form.labels.phone",{defaultValue:r.labels.phone}),autoComplete:"tel"})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-visible-website",children:e("contact.form.labels.website",{defaultValue:r.labels.website})}),a.jsxs(u,{children:[a.jsx(Se,{}),a.jsx("input",{id:"contact-visible-website",type:"url",name:"visibleWebsite",value:P,onChange:n=>W(n.target.value),placeholder:"https://","aria-label":e("contact.form.labels.website",{defaultValue:r.labels.website}),autoComplete:"url"})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-service",children:e("contact.form.labels.service",{defaultValue:r.labels.service})}),a.jsxs(u,{children:[a.jsx(ze,{}),a.jsxs("select",{id:"contact-service",name:"service",value:T,onChange:n=>Y(n.target.value),"aria-label":e("contact.form.labels.service",{defaultValue:r.labels.service}),children:[a.jsx("option",{children:"Website erstellen lassen"}),a.jsx("option",{children:"Landingpage"}),a.jsx("option",{children:"SEO-Grundstruktur"}),a.jsx("option",{children:"Lead-System"}),a.jsx("option",{children:"Website modernisieren"}),a.jsx("option",{children:"Sonstiges"})]})]})]}),a.jsxs(g,{children:[a.jsx(x,{htmlFor:"contact-message",children:e("contact.form.labels.message",{defaultValue:r.labels.message})}),a.jsxs(u,{children:[a.jsx(Ce,{}),a.jsx("textarea",{id:"contact-message",name:"message",placeholder:e("contact.form.need",{defaultValue:r.labels.message}),value:H,onChange:n=>v(n.target.value),"aria-label":e("contact.form.labels.message",{defaultValue:r.labels.message}),required:!0})]})]}),a.jsx(Oe,{children:e("contact.form.help",{defaultValue:r.formHelp})}),se?a.jsx(U,{$tone:"success",role:"status","aria-live":"polite",children:e("contact.form.success",{defaultValue:r.submitSuccess})}):null,le?a.jsx(U,{$tone:"error",role:"alert",children:de||e("contact.form.error",{defaultValue:r.submitError})}):null,a.jsxs(Ze,{type:"submit",disabled:w,"aria-busy":w,children:[a.jsx(h,{}),w?e("contact.form.submitLoading",{defaultValue:r.submitLoading}):e("contact.form.submit",{defaultValue:"Projekt anfragen"})]})]}),a.jsx(De,{children:a.jsx(Ba,{})})]})]})})}),a.jsx(ra,{initial:"hidden",whileInView:"show",viewport:{once:!0,amount:.18},variants:Q,transition:{duration:.52,ease:A},children:a.jsxs(na,{children:[a.jsxs(q,{children:[a.jsx(V,{children:"VS Web Studio"}),a.jsx(K,{children:e("contact.quickContacts",{defaultValue:r.quickContacts})}),a.jsxs(Qe,{children:[a.jsx(Le,{}),a.jsx("span",{children:e("contact.responseNote",{defaultValue:r.responseNote})})]}),a.jsxs(ea,{children:[a.jsxs($,{href:b.emailHref,children:[a.jsx(h,{}),a.jsxs("div",{children:[a.jsx("strong",{children:b.email}),a.jsx("span",{children:e("contact.contactMeta.email",{defaultValue:r.contactMeta.email})})]})]}),a.jsxs($,{href:b.phoneHref,children:[a.jsx(G,{}),a.jsxs("div",{children:[a.jsx("strong",{children:b.phone}),a.jsx("span",{children:e("contact.contactMeta.phone",{defaultValue:r.contactMeta.phone})})]})]}),b.socialLinks.map(n=>{const s=Aa[n.id];return a.jsxs($,{href:n.url,target:"_blank",rel:"me noopener noreferrer",children:[a.jsx(s,{}),a.jsxs("div",{children:[a.jsx("strong",{children:n.label}),a.jsx("span",{children:"VS Web Studio"})]})]},n.id)})]}),a.jsx(aa,{children:r.trustItems.map((n,s)=>a.jsxs(ta,{children:[a.jsx(Re,{}),e(`contact.trustItems.${s}`,{defaultValue:n})]},n))})]}),a.jsxs(q,{children:[a.jsx(ia,{children:e("contact.nextStepsEyebrow",{defaultValue:"Lead Intake"})}),a.jsx(oa,{children:e("contact.nextStepsTitle",{defaultValue:r.nextStepsTitle})}),a.jsx(sa,{children:e("contact.nextStepsLead",{defaultValue:r.nextStepsLead})}),a.jsx(la,{children:r.nextSteps.map((n,s)=>a.jsxs(da,{children:[a.jsxs("span",{children:["0",s+1]}),a.jsx("p",{children:e(`contact.nextSteps.${s}`,{defaultValue:n})})]},n))})]})]})})]})})};export{_a as default};
+`;const p={eyebrow:"Lead Flow",title:"Website, Ads und Calls gehen direkt in den CRM-Flow.",lanes:[{source:"Website",target:"Lead",tone:"gold"},{source:"Ads",target:"Lead",tone:"blue"},{source:"Calls",target:"Lead",tone:"green"}],routerEyebrow:"CRM Hub",routerTitle:"CRM Router",routerMeta:"Capture, Routing und Rueckmeldung.",miniMeta:["1-2h Antwort","Live in CRM"],stats:[{value:"1-2h",label:"Response"},{value:"Live",label:"Assigned in CRM"}]},at=()=>{const{t:a}=de();return e.jsxs(Ea,{"aria-hidden":"true",children:[e.jsx(Ia,{}),e.jsx(Ra,{}),e.jsxs(Ta,{children:[e.jsx(Wa,{children:a("contact.visual.eyebrow",{defaultValue:p.eyebrow})}),e.jsx(Ya,{children:a("contact.visual.title",{defaultValue:p.title})})]}),e.jsxs(Pa,{children:[e.jsx(Xa,{children:p.lanes.map((c,u)=>e.jsxs(Ba,{children:[e.jsx(re,{$tone:c.tone,children:a(`contact.visual.lanes.${u}.source`,{defaultValue:c.source})}),e.jsx(Ha,{}),e.jsx(re,{children:a(`contact.visual.lanes.${u}.target`,{defaultValue:c.target})})]},c.source))}),e.jsxs(Na,{children:[e.jsx(Da,{children:a("contact.visual.routerEyebrow",{defaultValue:p.routerEyebrow})}),e.jsx(_a,{children:a("contact.visual.routerTitle",{defaultValue:p.routerTitle})}),e.jsx(qa,{children:a("contact.visual.routerMeta",{defaultValue:p.routerMeta})}),e.jsxs(Aa,{children:[e.jsxs(ie,{children:[e.jsx(Fe,{}),a("contact.visual.miniMeta.0",{defaultValue:p.miniMeta[0]})]}),e.jsxs(ie,{children:[e.jsx(C,{}),a("contact.visual.miniMeta.1",{defaultValue:p.miniMeta[1]})]})]}),e.jsx(Ga,{children:p.stats.map((c,u)=>e.jsxs(Ka,{children:[e.jsx("strong",{children:a(`contact.visual.stats.${u}.value`,{defaultValue:c.value})}),e.jsx("span",{children:a(`contact.visual.stats.${u}.label`,{defaultValue:c.label})})]},c.label))})]})]})]})},oe={hidden:{opacity:0,y:20},show:{opacity:1,y:0}},i={headline:"Erzaehlen Sie uns von Ihrem Projekt",responseTime:"Durchschnittliche Antwortzeit: 1-2h",subtitle:"Kurz beschreiben, was Sie planen. Sie erhalten schnell eine Ersteinschaetzung und den nächsten Schritt.",quickContacts:"Direkter Kontakt",responseNote:"Antwort meist innerhalb von 1-2 Stunden",formTitle:"Projektanfrage",nextStepsTitle:"So geht es weiter",nextStepsLead:"Nach Ihrer Anfrage sehen Sie sofort, wie der erste Kontakt, die Priorisierung und die Rueckmeldung organisiert sind.",labels:{name:"Ihr Name",business:"Unternehmen",email:"E-Mail",phone:"Telefon optional",website:"Website optional",service:"Gewünschte Leistung",message:"Projekt oder Ziel"},submitLoading:"Wird gesendet...",submitSuccess:"Vielen Dank. Ihre Anfrage wurde erfolgreich versendet.",submitError:"Beim Senden ist ein Fehler aufgetreten. Bitte versuchen Sie es erneut.",contactMeta:{email:"Projektanfragen per E-Mail",phone:"Kurzes Erstgespraech oder Rueckruf"},trustItems:["Direkte Kommunikation","Klare Ersteinschaetzung","Schnelle Rueckmeldung"],nextSteps:["Ihre Anfrage landet direkt im Intake-Flow.","Wir melden uns meist innerhalb von 1-2 Stunden zurueck.","Sie erhalten einen klaren nächsten Schritt statt langer Rückfragen."]},se=/^[^\s@]+@[^\s@]+\.[^\s@]+$/,tt={linkedin:Je,facebook:Ke,instagram:Ge,youtube:Ae},it=()=>{const{t:a}=de(),c=Me(),u=Ee(),B=o.useRef(!1),l=c.state,S=(l==null?void 0:l.prefillNeed)||"",g=Ie(),[s,be]=o.useState(1),[me,he]=o.useState(1),[f,H]=o.useState(""),[v,N]=o.useState(""),[w,D]=o.useState(""),[L,_]=o.useState(""),[F,M]=o.useState((l==null?void 0:l.prefillService)==="aiMusic"?"KI-Songs & Jingles":"Website erstellen lassen"),[V,E]=o.useState(S),[I,q]=o.useState(""),[A,G]=o.useState(""),[y,R]=o.useState(!1),[fe,K]=o.useState(!1),[ve,j]=o.useState(!1),[we,k]=o.useState("");o.useEffect(()=>{S&&E(S),l!=null&&l.prefillService&&M(l.prefillService==="aiMusic"?"KI-Songs & Jingles":"Website erstellen lassen")},[S,l==null?void 0:l.prefillService]);const T=r=>{he(r>s?1:-1),j(!1),k(""),be(r)},ye=()=>["/.netlify/functions/contact","/api/contact"],je=async r=>{var U;if(r.preventDefault(),y)return;const d=!!V.trim(),J=!!(f.trim()&&v.trim()&&se.test(w.trim())),ke=d?f.trim()?v.trim()?se.test(w.trim())?"":"contact-email":"contact-business":"contact-name":"contact-message";if(s===1&&!d||s===2&&!J){j(!0),k(g.required),(U=document.getElementById(ke))==null||U.focus();return}if(s<3){T(s+1);return}if(!d||!J){T(d?2:1),j(!0),k(g.required);return}if(K(!1),j(!1),k(""),R(!0),A.trim()){R(!1);return}try{const z=crypto.randomUUID(),$e=JSON.stringify({name:f.trim(),business:v.trim(),email:w.trim(),phone:L.trim(),service:F.trim(),message:V.trim(),website:I.trim(),attribution:Oe(),conversionId:z}),Se=ye();let x=null;for(const Ve of Se)if(x=await fetch(Ve,{method:"POST",headers:{"Content-Type":"application/json"},body:$e}),x.ok||x.status!==404)break;if(!x||!x.ok)throw new Error(`Request failed with status ${(x==null?void 0:x.status)??"unknown"}`);H(""),N(""),D(""),_(""),M("Website erstellen lassen"),E(""),q(""),G(""),K(!0),Q("generate_lead",{lead_source:"contact_form",form_id:"contact-form",page_location:window.location.href},z),u("/danke",{replace:!0,state:{confirmedSubmission:!0}})}catch(z){console.error("Contact form submit failed",z),j(!0),k(a("contact.form.error",{defaultValue:i.submitError}))}finally{R(!1)}};return e.jsx(Qe,{children:e.jsxs(Re,{children:[e.jsx(ea,{initial:"hidden",animate:"show",variants:oe,transition:{duration:.62,ease:O},children:e.jsx(aa,{children:e.jsxs(ta,{children:[e.jsxs(ra,{children:[e.jsxs(oa,{children:[e.jsx(Te,{}),e.jsx("span",{children:a("contact.responseTime",{defaultValue:i.responseTime})})]}),e.jsx(sa,{children:e.jsx(We,{text:a("contact.h1",{defaultValue:i.headline}),durationMs:2200,storageKey:"kontakt_h1_once"})}),e.jsx(la,{children:a("contact.subtitle",{defaultValue:i.subtitle})})]}),e.jsxs(ia,{children:[e.jsxs(ca,{id:"contact-form",onSubmit:je,onFocusCapture:()=>{B.current||(B.current=!0,Q("form_start",{lead_source:"contact_form",form_id:"contact-form",page_location:window.location.href}))},noValidate:!0,children:[e.jsx(P,{children:"VS Web Studio"}),e.jsx(ae,{children:a("contact.form.title",{defaultValue:i.formTitle})}),e.jsxs(pa,{"aria-hidden":"true",children:[e.jsx("label",{htmlFor:"contact-website",children:"Website"}),e.jsx("input",{id:"contact-website",type:"text",name:"website",value:A,onChange:r=>G(r.target.value),tabIndex:-1,autoComplete:"off"})]}),e.jsx(Ye,{step:s,total:3,direction:me,title:s===1?g.project:s===2?g.contact:g.review,children:s===1?e.jsxs(e.Fragment,{children:[e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-service",children:a("contact.form.labels.service",{defaultValue:i.labels.service})}),e.jsxs(h,{children:[e.jsx(Pe,{}),e.jsxs("select",{id:"contact-service",name:"service",value:F,onChange:r=>M(r.target.value),"aria-label":a("contact.form.labels.service",{defaultValue:i.labels.service}),children:[e.jsx("option",{children:"Website erstellen lassen"}),e.jsx("option",{children:"Landingpage"}),e.jsx("option",{children:"SEO-Grundstruktur"}),e.jsx("option",{children:"Lead-System"}),e.jsx("option",{children:"Website modernisieren"}),e.jsx("option",{value:"KI-Songs & Jingles",children:a("home.configurator.options.service.aiMusic",{defaultValue:"KI-Songs & Jingles"})}),e.jsx("option",{children:"Sonstiges"})]})]})]}),e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-visible-website",children:a("contact.form.labels.website",{defaultValue:i.labels.website})}),e.jsxs(h,{children:[e.jsx(Xe,{}),e.jsx("input",{id:"contact-visible-website",type:"url",name:"visibleWebsite",value:I,onChange:r=>q(r.target.value),placeholder:"https://","aria-label":a("contact.form.labels.website",{defaultValue:i.labels.website}),autoComplete:"url"})]})]}),e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-message",children:a("contact.form.labels.message",{defaultValue:i.labels.message})}),e.jsxs(h,{children:[e.jsx(Be,{}),e.jsx("textarea",{id:"contact-message",name:"message",placeholder:a("contact.form.need",{defaultValue:i.labels.message}),value:V,onChange:r=>E(r.target.value),"aria-label":a("contact.form.labels.message",{defaultValue:i.labels.message}),required:!0})]})]})]}):s===2?e.jsxs(e.Fragment,{children:[e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-name",children:a("contact.form.labels.name",{defaultValue:i.labels.name})}),e.jsxs(h,{children:[e.jsx(He,{}),e.jsx("input",{id:"contact-name",type:"text",name:"name",autoComplete:"name",value:f,onChange:r=>H(r.target.value),placeholder:a("contact.form.name",{defaultValue:i.labels.name}),"aria-label":a("contact.form.labels.name",{defaultValue:i.labels.name}),required:!0})]})]}),e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-business",children:a("contact.form.labels.business",{defaultValue:i.labels.business})}),e.jsxs(h,{children:[e.jsx(Ne,{}),e.jsx("input",{id:"contact-business",type:"text",name:"business",autoComplete:"organization",value:v,onChange:r=>N(r.target.value),placeholder:a("contact.form.business",{defaultValue:i.labels.business}),"aria-label":a("contact.form.labels.business",{defaultValue:i.labels.business}),required:!0})]})]}),e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-email",children:a("contact.form.labels.email",{defaultValue:i.labels.email})}),e.jsxs(h,{children:[e.jsx(C,{}),e.jsx("input",{id:"contact-email",type:"email",name:"email",value:w,onChange:r=>D(r.target.value),placeholder:a("contact.form.email",{defaultValue:i.labels.email}),"aria-label":a("contact.form.labels.email",{defaultValue:i.labels.email}),autoComplete:"email",required:!0})]})]}),e.jsxs(b,{children:[e.jsx(m,{htmlFor:"contact-phone",children:a("contact.form.labels.phone",{defaultValue:i.labels.phone})}),e.jsxs(h,{children:[e.jsx(Z,{}),e.jsx("input",{id:"contact-phone",type:"tel",name:"phone",value:L,onChange:r=>_(r.target.value),placeholder:a("contact.form.phone",{defaultValue:i.labels.phone}),"aria-label":a("contact.form.labels.phone",{defaultValue:i.labels.phone}),autoComplete:"tel"})]})]})]}):e.jsx(De,{children:[["service",F],["website",I],["message",V],["name",f],["business",v],["email",w],["phone",L]].filter(([,r])=>r.trim()).map(([r,d])=>e.jsxs("div",{children:[e.jsx("dt",{children:a("contact.form.labels."+r,{defaultValue:i.labels[r]})}),e.jsx("dd",{children:d})]},r))})}),fe?e.jsx(te,{$tone:"success",role:"status","aria-live":"polite",children:a("contact.form.success",{defaultValue:i.submitSuccess})}):null,ve?e.jsx(te,{$tone:"error",role:"alert",children:we||a("contact.form.error",{defaultValue:i.submitError})}):null,e.jsxs(_e,{children:[s>1&&e.jsxs(W,{className:"wizard-back",type:"button",disabled:y,onClick:()=>T(s-1),children:["← ",g.back]}),s<3?e.jsxs(W,{type:"submit",children:[s===2?g.review:g.next," →"]}):e.jsxs(W,{type:"submit",disabled:y,"aria-busy":y,children:[e.jsx(C,{}),y?a("contact.form.submitLoading",{defaultValue:i.submitLoading}):a("contact.form.submit",{defaultValue:"Projekt anfragen"})]})]})]}),e.jsx(na,{children:e.jsx(at,{})})]})]})})}),e.jsx(ma,{initial:"hidden",whileInView:"show",viewport:{once:!0,amount:.18},variants:oe,transition:{duration:.52,ease:O},children:e.jsxs(ha,{children:[e.jsxs(ee,{children:[e.jsx(P,{children:"VS Web Studio"}),e.jsx(ae,{children:a("contact.quickContacts",{defaultValue:i.quickContacts})}),e.jsxs(ga,{children:[e.jsx(qe,{}),e.jsx("span",{children:a("contact.responseNote",{defaultValue:i.responseNote})})]}),e.jsxs(xa,{children:[e.jsxs(Y,{href:$.emailHref,children:[e.jsx(C,{}),e.jsxs("div",{children:[e.jsx("strong",{children:$.email}),e.jsx("span",{children:a("contact.contactMeta.email",{defaultValue:i.contactMeta.email})})]})]}),e.jsxs(Y,{href:$.phoneHref,children:[e.jsx(Z,{}),e.jsxs("div",{children:[e.jsx("strong",{children:$.phone}),e.jsx("span",{children:a("contact.contactMeta.phone",{defaultValue:i.contactMeta.phone})})]})]}),$.socialLinks.map(r=>{const d=tt[r.id];return e.jsxs(Y,{href:r.url,target:"_blank",rel:"me noopener noreferrer",children:[e.jsx(d,{}),e.jsxs("div",{children:[e.jsx("strong",{children:r.label}),e.jsx("span",{children:"VS Web Studio"})]})]},r.id)})]}),e.jsx(ua,{children:i.trustItems.map((r,d)=>e.jsxs(ba,{children:[e.jsx(Ue,{}),a(`contact.trustItems.${d}`,{defaultValue:r})]},r))})]}),e.jsxs(ee,{children:[e.jsx(fa,{children:a("contact.nextStepsEyebrow",{defaultValue:"Lead Intake"})}),e.jsx(va,{children:a("contact.nextStepsTitle",{defaultValue:i.nextStepsTitle})}),e.jsx(wa,{children:a("contact.nextStepsLead",{defaultValue:i.nextStepsLead})}),e.jsx(ya,{children:i.nextSteps.map((r,d)=>e.jsxs(ja,{children:[e.jsxs("span",{children:["0",d+1]}),e.jsx("p",{children:a(`contact.nextSteps.${d}`,{defaultValue:r})})]},r))})]})]})})]})})};export{it as default};
